@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Libre+Baskerville:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-meta"><span>ADA 2026 · EPFL</span><span>Team completementfADA</span></div>
+    <h1>{{ site.title }}</h1>
+    <p class="tagline">{{ site.description }}</p>
+  </header>
+  <main>{{ content }}</main>
+  <footer>Team completementfADA · Data: New Yorker Caption Contest (<a href="https://arxiv.org/abs/2406.10522">Zhang et al., 2024</a>)</footer>
+</body>
+</html>
