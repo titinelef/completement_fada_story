@@ -73,7 +73,20 @@ Some jokes split the room. A caption is divisive when it gets many "funny" and m
 
 <div class="columns" markdown="1">
 
-*(To write once Part 3 is done.)* We compare AI-written captions with human ones, and build a model that predicts how the crowd would rate a new caption.
+Can a machine tell what makes us laugh? We trained a model on the crowd's votes, then showed it two captions for a cartoon it had never seen. It picks the one the crowd preferred 62% of the time, and 75% of the time when the crowd's verdict was clear-cut. Far from perfect, but humor is hard: even the crowd rarely agrees.
+
+We then asked four open AI models to write captions for 33 new cartoons. Their first attempts are about as funny as an average human caption. Given 90 seconds to write hundreds of captions and keep the best ones according to our model, they climb well above average. With an evolutionary search that keeps rewriting the best captions, the best model reaches, on average, the level of the top 5% of human captions, according to our model.
+
+</div>
+
+<div class="figure">
+  <iframe style="height: 480px" src="{{ '/assets/plots/part3_search.html' | relative_url }}"></iframe>
+  <p class="caption">Funniness of AI captions as judged by our model, compared with the human captions of the same cartoon (0 = average human caption).</p>
+</div>
+
+<div class="columns" markdown="1">
+
+But is our model simply fooled? A search that optimizes a score can learn to please the judge rather than to be funny. To find out, we judged the captions ourselves, blind. *(Results of the human evaluation to come.)*
 
 </div>
 
