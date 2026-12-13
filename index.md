@@ -2,20 +2,38 @@
 layout: default
 ---
 
-## So what does it take to make thousands of readers think a caption is funny?
+## One week, 9,250 people tried to be funny. Five of them had the same joke. {#intro}
+
+<p class="lede">Every week, the New Yorker publishes a cartoon without a caption. Readers send a caption. Other readers vote: funny, somewhat funny, or not funny. Here are the five best captions of contest 651, ranked by the crowd.</p>
+
+<ol class="top-captions">
+  <li><span class="text">"No need to panic: a reptile dysfunction is common for men of your age."</span><span class="score">score 1.77</span></li>
+  <li><span class="text">"I usually don't say this to men.....How far apart are the contractions?"</span><span class="score">score 1.77</span></li>
+  <li><span class="text">"You have a reptile dysfunction."</span><span class="score">score 1.75</span></li>
+  <li><span class="text">"I'm afraid you have a reptile dysfunction."</span><span class="score">score 1.73</span></li>
+  <li><span class="text">"What we have here is a reptile dysfuntion."</span><span class="score">score 1.72</span></li>
+</ol>
 
 <div class="columns" markdown="1">
 
-Every week, the New Yorker publishes a cartoon without a caption. Readers submit captions, and other readers vote on which ones are funny. Over eight years, the contest has collected more than 2 million captions and almost 300 million votes.
+Four of the five best captions are the same pun. Even the winner got more "not funny" votes than "funny" ones. This is not unusual: in 6 contests out of 10, the most common vote for the winning caption is "not funny".
+
+Over eight years, the contest has collected more than 2 million captions and almost 300 million votes. We use them to ask three questions. What makes a caption win? Does the news change what we laugh at? And can a machine be funny?
 
 </div>
 
-<div class="figure">
-  <iframe src="{{ '/assets/plots/captions_per_contest.html' | relative_url }}"></iframe>
-  <p class="caption">Number of captions submitted to each contest (kept contests).</p>
+<div class="in-this-issue" markdown="1">
+
+### In this issue
+
+1. [What makes a winning caption?](#part-1)
+2. [How do world events change the captions?](#part-2)
+3. [How funny are modern language models?](#part-3)
+4. [Puzzles & games: guess the funniest caption](#games)
+
 </div>
 
-## Part 1 – What makes a winning caption?
+## Part 1 – What makes a winning caption? {#part-1}
 
 <div class="columns" markdown="1">
 
@@ -23,7 +41,7 @@ Every week, the New Yorker publishes a cartoon without a caption. Readers submit
 
 </div>
 
-## Part 2 – How do worldwide events affect captions and submitted cartoons?
+## Part 2 – How do worldwide events affect captions and submitted cartoons? {#part-2}
 
 <div class="columns" markdown="1">
 
@@ -69,7 +87,7 @@ Some jokes split the room. A caption is divisive when it gets many "funny" and m
   <p class="caption">The most and least divisive topics found by BERTopic, with 95% intervals.</p>
 </div>
 
-## Part 3 – How funny are modern language models?
+## Part 3 – How funny are modern language models? {#part-3}
 
 <div class="columns" markdown="1">
 
@@ -90,7 +108,7 @@ But is our model simply fooled? A search that optimizes a score can learn to ple
 
 </div>
 
-## Puzzles & Games – Guess the funniest caption
+## Puzzles & Games – Guess the funniest caption {#games}
 
 <div class="columns" markdown="1">
 
