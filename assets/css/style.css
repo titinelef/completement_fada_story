@@ -83,3 +83,28 @@ footer { max-width: 680px; margin: 100px auto 0; padding: 18px 16px 48px; border
 
 /* ---------- Placeholder text for parts that are not written yet ---------- */
 .todo { font-style: italic; color: var(--ink-soft); text-align: center; }
+
+/* ---------- Puzzles & Games: "Human or machine?" ---------- */
+.game [hidden] { display: none !important; }   /* hidden elements stay hidden, whatever their display */
+.game { border-top: 3px double var(--rule); border-bottom: 3px double var(--rule); padding: 20px 0; margin: 32px 0; }
+.game-progress { font-variant: small-caps; letter-spacing: .1em; text-align: center; margin: 0 0 16px; }
+/* The cartoon, described in words, inside a frame like a drawing on the page */
+.game-cartoon { border: 1px solid var(--rule); padding: 28px 24px; text-align: center; margin: 0 0 18px; }
+.game-scene { font-size: 1.1rem; margin: 0; }
+.game-contest { font-variant: small-caps; letter-spacing: .08em; color: var(--ink-soft); font-size: .85rem; margin: 10px 0 0; }
+.game-question { text-align: center; font-style: italic; }
+/* The two captions, printed like cartoon captions: centred, italic */
+.game-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 640px) { .game-choices { grid-template-columns: 1fr; } }
+.game-choice { font: italic 1.08rem/1.5 var(--text); color: var(--ink); background: transparent;
+               border: 1px solid var(--rule); padding: 18px 16px; cursor: pointer; text-align: center; }
+.game-choice:hover:not(:disabled) { background: #f3f0e8; }
+.game-choice:disabled { cursor: default; }
+/* After the answer: who wrote each caption, in small capitals under it */
+.game-choice[data-label]::after { content: attr(data-label); display: block; margin-top: 10px; font-style: normal;
+                                  font-variant: small-caps; letter-spacing: .08em; font-size: .85rem; }
+.game-choice.is-human { border-width: 3px; }
+.game-choice.is-machine { color: var(--ink-soft); }
+.game-feedback { text-align: center; font-size: 1.15rem; min-height: 1.6em; margin: 18px 0 8px; }
+.game-next { display: block; margin: 0 auto; font: 1rem var(--text); font-variant: small-caps; letter-spacing: .1em;
+             background: var(--ink); color: var(--paper); border: 0; padding: 10px 22px; cursor: pointer; }

@@ -119,6 +119,26 @@ But is our model simply fooled? A search that optimizes a score can learn to ple
 
 <p class="rubric">Puzzles &amp; Games</p>
 
+## Human or machine? {#games}
+
+<p class="deck">One caption is a reader's, one is an AI's. Can you tell?</p>
+
+<div id="game" class="game" data-rounds="{{ '/assets/game/rounds.json' | relative_url }}">
+  <p class="game-progress"></p>
+  <div class="game-cartoon">
+    <p class="game-scene"></p>
+    <p class="game-contest"></p>
+  </div>
+  <p class="game-question">One caption was written by a reader, the other by an AI. Which one is human?</p>
+  <div class="game-choices">
+    <button class="game-choice" type="button"></button>
+    <button class="game-choice" type="button"></button>
+  </div>
+  <p class="game-feedback" aria-live="polite"></p>
+  <button class="game-next" type="button" hidden>Next cartoon</button>
+</div>
+<script src="{{ '/assets/js/game.js' | relative_url }}"></script>
+
 ## Guess the funniest caption {#games}
 
 <p class="deck">Your turn.</p>
