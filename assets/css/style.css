@@ -1,46 +1,85 @@
-:root { --ink: #1a1a1a; --paper: #f7f3ea; --rule: #1a1a1a; }
-body { background: var(--paper); color: var(--ink); margin: 0;
-       font-family: "Libre Baskerville", Georgia, serif; line-height: 1.6; }
-main, .masthead, footer { max-width: 1000px; margin: 0 auto; padding: 0 16px; }
+/* ---------- Colours and fonts: black on white paper, Caslon everywhere ---------- */
+:root {
+  --ink: #111111;          /* text and rules */
+  --ink-soft: #5a5a5a;     /* bylines, credits */
+  --paper: #fffefb;        /* white paper */
+  --rule: #111111;
+  --text: "Libre Caslon Text", Georgia, serif;        /* body text */
+  --display: "Libre Caslon Display", Georgia, serif;  /* titles, drop caps */
+}
+body { margin: 0; background: var(--paper); color: var(--ink);
+       font-family: var(--text); font-size: 1.08rem; line-height: 1.75; }
+a { color: inherit; }
 
-.masthead { text-align: center; border-bottom: 4px double var(--rule); padding-bottom: 12px; }
-.masthead-meta { display: flex; justify-content: space-between; font-size: .75rem;
-                 border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 4px 0; margin-top: 16px; }
-.masthead h1 { font-family: "Playfair Display", serif; font-weight: 900;
-               font-size: clamp(2.5rem, 8vw, 5.5rem); margin: 12px 0 0; letter-spacing: -1px; }
-.tagline { font-style: italic; margin: 4px 0 0; }
+/* ---------- Top of the page ---------- */
+/* Section links: small capitals on one line, no boxes */
+.sections { max-width: 1040px; margin: 0 auto; padding: 8px 16px; display: flex; flex-wrap: wrap;
+            justify-content: center; gap: 6px 28px; border-bottom: 3px double var(--rule);
+            font-variant: small-caps; letter-spacing: .1em; }
+.sections a { text-decoration: none; }
+.sections a:hover { text-decoration: underline; }
 
-h2 { font-family: "Playfair Display", serif; font-size: clamp(1.8rem, 4vw, 2.8rem);
-     line-height: 1.1; border-top: 1px solid var(--rule); padding-top: 16px; margin-top: 48px; }
-h3 { font-family: "Playfair Display", serif; text-transform: uppercase; letter-spacing: 1px; font-size: 1rem; }
+/* ---------- Article: one centred column ---------- */
+main { max-width: 680px; margin: 0 auto; padding: 0 16px; }
+/* Department label above each title, in spaced small capitals */
+.rubric { font-variant: small-caps; letter-spacing: .14em; text-align: center; margin: 96px 0 12px; }
+h2 { font-family: var(--display); font-weight: 400; font-size: clamp(2.1rem, 5.5vw, 3.4rem);
+     line-height: 1.08; text-align: center; margin: 0 0 16px; }
+.deck { font-style: italic; font-size: 1.3rem; line-height: 1.45; text-align: center; margin: 0 0 18px; }
+.byline { font-variant: small-caps; letter-spacing: .1em; text-align: center; margin: 0 0 40px; }
+h3 { font-variant: small-caps; letter-spacing: .1em; font-weight: 400; font-size: 1.15rem; margin: 40px 0 6px; }
 
-.columns { column-count: 2; column-gap: 32px; column-rule: 1px solid #ccc; }
-.columns > p:first-of-type::first-letter { -webkit-initial-letter: 3; initial-letter: 3;
-       font-family: "Playfair Display", serif; font-weight: 900; margin-right: 6px; }
-@media (max-width: 700px) { .columns { column-count: 1; } }
+/* One column of text (the class name is kept so index.md does not change) */
+.columns { column-count: 1; }
+/* First paragraph of a part: a tall drop cap, then the first line in small capitals */
+.columns > p:first-of-type::first-letter { -webkit-initial-letter: 4; initial-letter: 4;
+       font-family: var(--display); margin-right: 10px; }
+.columns > p:first-of-type::first-line { font-variant: small-caps; letter-spacing: .05em; }
+/* End of a part: a small diamond after the last word */
+.end::after { content: " \2666"; font-size: .75em; }
 
-.figure { margin: 32px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 12px 0; }
-.figure iframe { width: 100%; height: 480px; border: 0; }
-.caption { font-size: .85rem; font-style: italic; }
+/* ---------- Figures: wider than the text, with a credit line ---------- */
+.figure { width: min(960px, 100vw - 32px); margin: 44px 0 44px 50%; transform: translateX(-50%); }
+.figure iframe { width: 100%; height: 480px; border: 0; display: block; }
+.caption { font-size: .9rem; line-height: 1.5; margin: 8px 0 0; }
+.caption::after { content: "Chart by Team completementfADA"; display: block; font-variant: small-caps;
+                  letter-spacing: .08em; color: var(--ink-soft); font-size: .85rem; margin-top: 2px; }
 
-footer { border-top: 4px double var(--rule); margin-top: 64px; padding: 16px; font-size: .8rem; text-align: center; }
+/* ---------- A caption shown the way cartoon captions are printed ---------- */
+.cartoon { text-align: center; margin: 44px auto; max-width: 520px; }
+.cartoon img { max-width: 100%; }
+.cartoon p { font-style: italic; margin: 12px 0 0; }
 
-/* Opening paragraph: larger text, like the lede of a newspaper article */
-.lede { font-size: 1.2rem; line-height: 1.6; }
+/* ---------- Opening: lede and the five best captions ---------- */
+.lede { font-size: 1.2rem; }
+.top-captions { list-style: none; counter-reset: rank; padding: 0; margin: 32px 0; }
+.top-captions li { counter-increment: rank; text-align: center; font-style: italic; font-size: 1.15rem;
+                   padding: 14px 0; border-bottom: 1px solid #e3e0d8; }
+.top-captions li:first-child { border-top: 1px solid #e3e0d8; }
+.top-captions li::before { content: counter(rank, upper-roman) ". "; font-style: normal; font-variant: small-caps; }
+.top-captions .score { display: block; font-style: normal; font-variant: small-caps; letter-spacing: .08em;
+                       font-size: .85rem; color: var(--ink-soft); }
+.in-this-issue { display: none; }   /* the section links at the top already play this role */
 
-/* The five best captions of one contest, shown as a numbered list */
-.top-captions { list-style: none; counter-reset: rank; padding: 0; margin: 24px 0;
-                border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
-.top-captions li { counter-increment: rank; display: flex; gap: 16px; align-items: baseline;
-                   padding: 10px 0; border-bottom: 1px dotted #bbb; }
-.top-captions li:last-child { border-bottom: 0; }
-.top-captions li::before { content: counter(rank); font-family: "Playfair Display", serif;
-                           font-weight: 900; font-size: 1.6rem; min-width: 1.5rem; }
-.top-captions .text { flex: 1; font-style: italic; }
-.top-captions .score { font-size: .85rem; white-space: nowrap; }
+/* ---------- Footer ---------- */
+footer { max-width: 680px; margin: 100px auto 0; padding: 18px 16px 48px; border-top: 1px solid var(--rule);
+         font-size: .85rem; color: var(--ink-soft); text-align: center; }
 
-/* "In this issue": the table of contents, like the index on a front page */
-.in-this-issue { border: 1px solid var(--rule); padding: 12px 20px; margin: 32px 0; }
-.in-this-issue h3 { margin: 0 0 8px; }
-.in-this-issue ol { margin: 0; padding-left: 20px; }
-.in-this-issue a { color: var(--ink); }
+/* ---------- Cover: the first screen, like the front of a weekly magazine ---------- */
+.cover { width: min(680px, 100% - 32px); margin: 24px auto 40px; }
+.cover-strip { display: flex; justify-content: space-between; font-variant: small-caps; letter-spacing: .08em;
+               font-size: .9rem; border-bottom: 1px solid var(--rule); padding-bottom: 4px; }
+.cover-title { font-family: var(--display); font-weight: 400; text-align: center;
+               font-size: clamp(2.4rem, 8vw, 4.6rem); line-height: 1.02; margin: 14px 0 16px; }
+/* The illustration: portrait format (3 wide for 4 high), filled by the image */
+.cover-art { aspect-ratio: 3 / 4; background: #ece7dc center / cover no-repeat; }
+.cover-credit { font-variant: small-caps; letter-spacing: .08em; font-size: .85rem; color: var(--ink-soft); margin: 6px 0 0; }
+.cover-next { display: block; text-align: center; margin-top: 18px; font-variant: small-caps;
+              letter-spacing: .1em; text-decoration: none; }
+
+/* ---------- Pull quote: one key sentence, large, between two rules ---------- */
+.pullquote { font-family: var(--display); font-size: 1.7rem; line-height: 1.3; text-align: center;
+             border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 18px 0; margin: 40px 0; }
+
+/* ---------- Placeholder text for parts that are not written yet ---------- */
+.todo { font-style: italic; color: var(--ink-soft); text-align: center; }

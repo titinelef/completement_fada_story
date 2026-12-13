@@ -2,16 +2,21 @@
 layout: default
 ---
 
+<p class="rubric">The Opening</p>
+
 ## One week, 9,250 people tried to be funny. Five of them had the same joke. {#intro}
+
+<p class="deck">What eight years of crowd votes say about humor.</p>
+<p class="byline">By Team completementfADA</p>
 
 <p class="lede">Every week, the New Yorker publishes a cartoon without a caption. Readers send a caption. Other readers vote: funny, somewhat funny, or not funny. Here are the five best captions of contest 651, ranked by the crowd.</p>
 
 <ol class="top-captions">
-  <li><span class="text">"No need to panic: a reptile dysfunction is common for men of your age."</span><span class="score">score 1.77</span></li>
-  <li><span class="text">"I usually don't say this to men.....How far apart are the contractions?"</span><span class="score">score 1.77</span></li>
-  <li><span class="text">"You have a reptile dysfunction."</span><span class="score">score 1.75</span></li>
-  <li><span class="text">"I'm afraid you have a reptile dysfunction."</span><span class="score">score 1.73</span></li>
-  <li><span class="text">"What we have here is a reptile dysfuntion."</span><span class="score">score 1.72</span></li>
+  <li>"No need to panic: a reptile dysfunction is common for men of your age."<span class="score">score 1.77</span></li>
+  <li>"I usually don't say this to men.....How far apart are the contractions?"<span class="score">score 1.77</span></li>
+  <li>"You have a reptile dysfunction."<span class="score">score 1.75</span></li>
+  <li>"I'm afraid you have a reptile dysfunction."<span class="score">score 1.73</span></li>
+  <li>"What we have here is a reptile dysfuntion."<span class="score">score 1.72</span></li>
 </ol>
 
 <div class="columns" markdown="1">
@@ -19,29 +24,23 @@ layout: default
 Four of the five best captions are the same pun. Even the winner got more "not funny" votes than "funny" ones. This is not unusual: in 6 contests out of 10, the most common vote for the winning caption is "not funny".
 
 Over eight years, the contest has collected more than 2 million captions and almost 300 million votes. We use them to ask three questions. What makes a caption win? Does the news change what we laugh at? And can a machine be funny?
+{: .end}
 
 </div>
 
-<div class="in-this-issue" markdown="1">
+<p class="rubric">Dept. of Wordplay</p>
 
-### In this issue
+## What makes a winning caption? {#part-1}
 
-1. [What makes a winning caption?](#part-1)
-2. [How do world events change the captions?](#part-2)
-3. [How funny are modern language models?](#part-3)
-4. [Puzzles & games: guess the funniest caption](#games)
+<p class="deck">What the winning captions have in common.</p>
 
-</div>
+<p class="todo">This part is being written.</p>
 
-## Part 1 – What makes a winning caption? {#part-1}
+<p class="rubric">Dept. of Current Events</p>
 
-<div class="columns" markdown="1">
+## How do worldwide events affect captions? {#part-2}
 
-*(To write once Part 1 is done.)* We start from simple statistics such as length and wording, then look at point of view and the cartoon itself.
-
-</div>
-
-## Part 2 – How do worldwide events affect captions and submitted cartoons? {#part-2}
+<p class="deck">The pandemic made readers write. Politics made them argue.</p>
 
 <div class="columns" markdown="1">
 
@@ -56,9 +55,11 @@ When the pandemic hit, readers started writing. In the 26 weeks after the WHO de
 
 <div class="columns" markdown="1">
 
-What readers joke about follows the news, with a delay. COVID captions follow Google searches for the virus, but outlast them: people stopped searching long before they stopped joking about masks, Zoom and vaccines. AI captions follow searches for ChatGPT about three months behind. Political captions, on the other hand, follow the president rather than the vote: they peak at Trump's inauguration in January 2017, not on election day.
+What readers joke about follows the news, with a delay. COVID captions follow Google searches for the virus, but outlast them. AI captions follow searches for ChatGPT about three months behind. Political captions, on the other hand, follow the president rather than the vote: they peak at Trump's inauguration in January 2017, not on election day.
 
 </div>
+
+<p class="pullquote">People stopped searching for the virus long before they stopped joking about masks, Zoom and vaccines.</p>
 
 <div class="figure">
   <iframe style="height: 780px" src="{{ '/assets/plots/part2_trends.html' | relative_url }}"></iframe>
@@ -79,6 +80,7 @@ The calendar gets into the captions too. Christmas is mentioned 13 times more of
 <div class="columns" markdown="1">
 
 Some jokes split the room. A caption is divisive when it gets many "funny" and many "not funny" votes at once. Politics divides the crowd the most: captions about Trump, immigration, vaccines or "fake news" get more extreme votes than captions of similar score. Everyday situations, like getting lost or cutting in line, are the least divisive: readers agree on what is funny. And no topic goes stale: topical captions do worse while their topic is everywhere, when everyone makes the obvious joke, and recover afterwards.
+{: .end}
 
 </div>
 
@@ -87,7 +89,11 @@ Some jokes split the room. A caption is divisive when it gets many "funny" and m
   <p class="caption">The most and least divisive topics found by BERTopic, with 95% intervals.</p>
 </div>
 
-## Part 3 – How funny are modern language models? {#part-3}
+<p class="rubric">Dept. of Machines</p>
+
+## How funny are modern language models? {#part-3}
+
+<p class="deck">Four AI models try to win the contest.</p>
 
 <div class="columns" markdown="1">
 
@@ -104,14 +110,17 @@ We then asked four open AI models to write captions for 33 new cartoons. Their f
 
 <div class="columns" markdown="1">
 
-But is our model simply fooled? A search that optimizes a score can learn to please the judge rather than to be funny. To find out, we judged the captions ourselves, blind. *(Results of the human evaluation to come.)*
+But is our model simply fooled? A search that optimizes a score can learn to please the judge rather than to be funny. To find out, we judged the captions ourselves, blind.
+{: .end}
 
 </div>
 
-## Puzzles & Games – Guess the funniest caption {#games}
+<p class="todo">The results of our blind evaluation are being computed.</p>
 
-<div class="columns" markdown="1">
+<p class="rubric">Puzzles &amp; Games</p>
 
-*(To build.)* Pick the caption you find funniest, and see how the crowd voted.
+## Guess the funniest caption {#games}
 
-</div>
+<p class="deck">Your turn.</p>
+
+<p class="todo">The game is being built.</p>
