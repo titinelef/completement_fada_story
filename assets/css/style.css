@@ -109,8 +109,9 @@ footer { max-width: 680px; margin: 100px auto 0; padding: 18px 16px 48px; border
 /* After the answer: who wrote each caption, in small capitals under it */
 .game-choice[data-label]::after { content: attr(data-label); display: block; margin-top: 10px; font-style: normal;
                                   font-variant: small-caps; letter-spacing: .08em; font-size: .85rem; }
-.game-choice.is-human { border-width: 3px; }
-.game-choice.is-machine { color: var(--ink-soft); }
+.game-choice.is-human, .game-choice.is-preferred { border-width: 3px; }
+.game-choice.is-machine, .game-choice.is-other { color: var(--ink-soft); }
+.game-title { font-family: var(--display); font-size: 1.9rem; line-height: 1.2; text-align: center; margin: 4px 0 12px; }
 .game-feedback { text-align: center; font-size: 1.15rem; min-height: 1.6em; margin: 18px 0 8px; }
 .game-next { display: block; margin: 0 auto; font: 1rem var(--text); font-variant: small-caps; letter-spacing: .1em;
              background: var(--ink); color: var(--paper); border: 0; padding: 10px 22px; cursor: pointer; }

@@ -116,6 +116,28 @@ Some jokes split the room. A caption is divisive when it gets many "funny" and m
 
 Can a machine tell what makes us laugh? We trained a model on the crowd's votes, then showed it two captions for a cartoon it had never seen. It picks the one the crowd preferred 62% of the time, and 75% of the time when the crowd's verdict was clear-cut. Far from perfect, but humor is hard: even the crowd rarely agrees.
 
+</div>
+
+<div id="duel" class="game" data-rounds="{{ '/assets/game/duels.json' | relative_url }}"
+     data-cartoons="{{ '/assets/cartoons/' | relative_url }}">
+  <p class="game-title">Can you beat our model?</p>
+  <p class="game-progress"></p>
+  <div class="game-cartoon">
+    <img class="game-image" src="" alt="">
+    <p class="game-contest"></p>
+  </div>
+  <p class="game-question">Both captions were written by readers. Which one did the crowd prefer?</p>
+  <div class="game-choices">
+    <button class="game-choice" type="button"></button>
+    <button class="game-choice" type="button"></button>
+  </div>
+  <p class="game-feedback" aria-live="polite"></p>
+  <button class="game-next" type="button" hidden>Next cartoon</button>
+</div>
+<script src="{{ '/assets/js/duel.js' | relative_url }}"></script>
+
+<div class="columns" markdown="1">
+
 We then asked four open AI models to write captions for 33 new cartoons. Their first attempts are about as funny as an average human caption. Given 90 seconds to write hundreds of captions and keep the best ones according to our model, they climb well above average. With an evolutionary search that keeps rewriting the best captions, the best model reaches, on average, the level of the top 5% of human captions, according to our model.
 
 </div>

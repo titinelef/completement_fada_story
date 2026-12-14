@@ -1,0 +1,1190 @@
+[
+ {
+  "contest_id": 531,
+  "description": "Two giraffes are in a house. One is on the couch watching TV.",
+  "pairs": [
+   {
+    "preferred": {
+     "text": "Seriously? You really think you need the remote control?",
+     "score": 1.37
+    },
+    "other": {
+     "text": "We should hang this higher up on the wall.",
+     "score": 1.14
+    }
+   },
+   {
+    "preferred": {
+     "text": "Can you adjust the vertical?",
+     "score": 1.4
+    },
+    "other": {
+     "text": "How are we going to get out of that door.",
+     "score": 1.17
+    }
+   },
+   {
+    "preferred": {
+     "text": "I say we switch to portrait view.",
+     "score": 1.37
+    },
+    "other": {
+     "text": "No, the figures on the screen don't get taller if you turn the TV to vertical.",
+     "score": 1.15
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 570,
+  "description": "Two men are on a bench. One man is being attacked by birds. The other man is reading and stares at him.",
+  "pairs": [
+   {
+    "preferred": {
+     "text": "Your tweet went viral",
+     "score": 1.26
+    },
+    "other": {
+     "text": "Birds of a feather surely flock together!!",
+     "score": 1.0
+    }
+   },
+   {
+    "preferred": {
+     "text": "Good thing they aren't woodpeckers.",
+     "score": 1.57
+    },
+    "other": {
+     "text": "Says here you should probably cut back on the gluten.",
+     "score": 1.09
+    }
+   },
+   {
+    "preferred": {
+     "text": "Apparently there aren't spam filters for carrier pigeons",
+     "score": 1.23
+    },
+    "other": {
+     "text": "You're in luck.",
+     "score": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 572,
+  "description": "Some people are around a pool. The pool is filled with a giant beachball.",
+  "pairs": [
+   {
+    "preferred": {
+     "text": "I can't shake the feeling their 'new' dad seems determined to win them over.",
+     "score": 1.38
+    },
+    "other": {
+     "text": "the lifeguard said no splashing",
+     "score": 1.04
+    }
+   },
+   {
+    "preferred": {
+     "text": "It's right there on the label: May expand when wet.",
+     "score": 1.61
+    },
+    "other": {
+     "text": "A pin maybe.",
+     "score": 1.13
+    }
+   },
+   {
+    "preferred": {
+     "text": "Trust me. The pool is a LOT cleaner this way.",
+     "score": 1.4
+    },
+    "other": {
+     "text": "The new club management Company is Beach Ball LLC",
+     "score": 1.04
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 580,
+  "description": "Two knights are standing guard in a throne room. one is in a hammock put up between two pillars.",
+  "pairs": [
+   {
+    "preferred": {
+     "text": "Don't give me that look... You know how long he takes on his other throne.",
+     "score": 1.36
+    },
+    "other": {
+     "text": "They don't make mattresses like they used to",
+     "score": 1.13
+    }
+   },
+   {
+    "preferred": {
+     "text": "It's in our union contract.",
+     "score": 1.31
+    },
+    "other": {
+     "text": "Are you enjoying your working vacation?",
+     "score": 1.0
+    }
+   },
+   {
+    "preferred": {
+     "text": "Now let me try one of those standing desks",
+     "score": 1.17
+    },
+    "other": {
+     "text": "I was just pretending to be hammock king.",
+     "score": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 588,
+  "description": null,
+  "pairs": [
+   {
+    "preferred": {
+     "text": "Nothing much, you?",
+     "score": 1.42
+    },
+    "other": {
+     "text": "Hold on, I'm having a deja vu.",
+     "score": 1.06
+    }
+   },
+   {
+    "preferred": {
+     "text": "No, it doesn't ring a bell.",
+     "score": 1.37
+    },
+    "other": {
+     "text": "It's your mother. She says you need to drink more water.",
+     "score": 1.03
+    }
+   },
+   {
+    "preferred": {
+     "text": "I'm not sure how but he improves my cellphone reception.",
+     "score": 1.34
+    },
+    "other": {
+     "text": "Can you smell me now?",
+     "score": 1.06
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 598,
+  "description": "Two men stand at the top of a mountain. The man on the right is sitting on a green yoga ball.",
+  "pairs": [
+   {
+    "preferred": {
+     "text": "I give hard core advice.",
+     "score": 1.28
+    },
+    "other": {
+     "text": "You came all the way up to find what?",
+     "score": 1.0
+    }
+   },
+   {
+    "preferred": {
+     "text": "It's all about the core.",
+     "score": 1.21
+    },
+    "other": {
+     "text": "Want to do some core work with me?",
+     "score": 1.03
+    }
+   },
+   {
+    "preferred": {
+     "text": "Engage your core and the rest will follow.",
+     "score": 1.4
+    },
+    "other": {
+     "text": "It's really helped with my asceticism.",
+     "score": 1.15
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 614,
+  "description": "A man with a long beard is on a large mountain with a grand piano. Another man wearing a huge backpack is talking to him.",
+  "pairs": [
+   {
+    "preferred": {
+     "text": "Sounds like you've peaked.",
+     "score": 1.43
+    },
+    "other": {
+     "text": "A lot of people have trouble resolving the dominant seventh at this altitude.",
+     "score": 1.22
+    }
+   },
+   {
+    "preferred": {
+     "text": "Your lesson was an hour ago.",
+     "score": 1.53
+    },
+    "other": {
+     "text": "Damn, another false summit!",
+     "score": 1.19
+    }
+   },
+   {
+    "preferred": {
+     "text": "I didn't hire a piano tuner.",
+     "score": 1.27
+    },
+    "other": {
+     "text": "What moving company did you use?",
+     "score": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 615,
+  "description": null,
+  "pairs": [
+   {
+    "preferred": {
+     "text": "I'm trying to lure a mermaid.",
+     "score": 1.27
+    },
+    "other": {
+     "text": "Hmmm, what do you think; could this have something to do with that cruise ship that went down in this area?",
+     "score": 1.06
+    }
+   },
+   {
+    "preferred": {
+     "text": "That's the same one you threw back last month.",
+     "score": 1.34
+    },
+    "other": {
+     "text": "I feel cramped in my one-level bungalow.",
+     "score": 1.0
+    }
+   },
+   {
+    "preferred": {
+     "text": "If you think that is good, you should see the bait I was using.",
+     "score": 1.21
+    },
+    "other": {
+     "text": "My wife prefers modern. Is your wife into vintage?",
+     "score": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 625,
+  "description": "A caveman with a large club is facing an umpire on a baseball field. The caveman and umpire is on the batter base but the caveman is facing the wrong way.",
+  "pairs": [
+   {
+    "preferred": {
+     "text": "What’s your bashing average?",
+     "score": 1.37
+    },
+    "other": {
+     "text": "Not nearly as easy as GEICO.",
+     "score": 1.21
+    }
+   },
+   {
+    "preferred": {
+     "text": "It's three on and two out in bottom of the ninth, not that you can count.",
+     "score": 1.35
+    },
+    "other": {
+     "text": "Sorry, but the DH is only in the American League. This is the National League, and pitchers have to bat.",
+     "score": 1.1
+    }
+   },
+   {
+    "preferred": {
+     "text": "Just so you understand ... it's the ball you hit ... ok ?",
+     "score": 1.37
+    },
+    "other": {
+     "text": "What's next...a fig leaf?",
+     "score": 1.18
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 671,
+  "description": "Two woolly mammoths are talking in a cave. One of them has cavemen on top in a battle.",
+  "pairs": [
+   {
+    "preferred": {
+     "text": "Don't you know anything about Global Warming. You need to reduce your footprint by ridesharing.",
+     "score": 1.29
+    },
+    "other": {
+     "text": "We need to call Schwarzenegger, the ex-terminator.",
+     "score": 1.06
+    }
+   },
+   {
+    "preferred": {
+     "text": "I never even knew I was a \"people\" person.",
+     "score": 1.56
+    },
+    "other": {
+     "text": "Pesky, yes, but doomed.",
+     "score": 1.26
+    }
+   },
+   {
+    "preferred": {
+     "text": "Cheap labor to keep the gnat off!",
+     "score": 1.23
+    },
+    "other": {
+     "text": "Picky, picky, picky",
+     "score": 1.04
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 681,
+  "description": "A couple is walking down the street. The woman looks upset, and the man has colored claws.",
+  "pairs": [
+   {
+    "preferred": {
+     "text": "It isn't gonna work Jim, but i appreciated the help with the jars.",
+     "score": 1.49
+    },
+    "other": {
+     "text": "How many times did I tell you I'm kosher?",
+     "score": 1.16
+    }
+   },
+   {
+    "preferred": {
+     "text": "I told you - that’s how I roll!",
+     "score": 1.24
+    },
+    "other": {
+     "text": "You’re just not someone I can turn to when I am in a pinch.",
+     "score": 1.05
+    }
+   },
+   {
+    "preferred": {
+     "text": "Who is she trying to impress with all that butter and lemon?",
+     "score": 1.33
+    },
+    "other": {
+     "text": "Geez Gary, you watch one episode of Friends and now this is who you are?",
+     "score": 1.05
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 706,
+  "description": "Two explorers are hiking through nature. They come across two subway cars in the brush.",
+  "pairs": [
+   {
+    "preferred": {
+     "text": "Yeah, and it's only been since March.",
+     "score": 1.37
+    },
+    "other": {
+     "text": "So this is what the Duke warned would happen if we missed the train...",
+     "score": 1.15
+    }
+   },
+   {
+    "preferred": {
+     "text": "I told you Billy Strayhorn used to have his summer home in these woods.",
+     "score": 1.22
+    },
+    "other": {
+     "text": "Everyone is getting involved now.",
+     "score": 1.03
+    }
+   },
+   {
+    "preferred": {
+     "text": "It’s a nice day. Let’s just walk.",
+     "score": 1.36
+    },
+    "other": {
+     "text": "Don't worry! They can't move fast when they're full.",
+     "score": 1.15
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 722,
+  "description": "A man and a woman are standing on the sidewalk staring at their destroyed home. A piano the size of a house has crashed into the home and completely destroyed it.",
+  "pairs": [
+   {
+    "preferred": {
+     "text": "We could dwell on this forever! But does there really have to be an explanation?",
+     "score": 1.27
+    },
+    "other": {
+     "text": "The movers said they would drop by.",
+     "score": 1.1
+    }
+   },
+   {
+    "preferred": {
+     "text": "His piano concerto always brings the house down",
+     "score": 1.34
+    },
+    "other": {
+     "text": "That's the LAST time I'll ever offer to teach how to play the Rachmaninoff 3 at home!",
+     "score": 1.12
+    }
+   },
+   {
+    "preferred": {
+     "text": "I can’t remember how I got it in the other house.",
+     "score": 1.3
+    },
+    "other": {
+     "text": "When you try to play classical piano, but your neighbor plays metal rock.",
+     "score": 1.08
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 726,
+  "description": "A woman is being attacked by human-sized mosquitoes. A man stares at her. They are outside.",
+  "pairs": [
+   {
+    "preferred": {
+     "text": "I'll never buy organic bug spray again.",
+     "score": 1.3
+    },
+    "other": {
+     "text": "I tried to warn you about ‘the fly in the ointment’ term but nooooooo!",
+     "score": 1.08
+    }
+   },
+   {
+    "preferred": {
+     "text": "Don't worry. When it cools down, they'll go away.",
+     "score": 1.38
+    },
+    "other": {
+     "text": "Relax. It's 2020; anything goes. Didn't you get the memo?",
+     "score": 1.05
+    }
+   },
+   {
+    "preferred": {
+     "text": "My life insurance rep is never going to believe this.",
+     "score": 1.36
+    },
+    "other": {
+     "text": "Just social distance out of this one Huh! giant flies fake news.",
+     "score": 1.05
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 735,
+  "description": "A man is staring at a wedding cake. The cake has a smiley face on it. There is a couple on the cake.",
+  "pairs": [
+   {
+    "preferred": {
+     "text": "You’re much taller in person",
+     "score": 1.49
+    },
+    "other": {
+     "text": "Hey! Later when I get smushed into your face. Don't take it personal?",
+     "score": 1.23
+    }
+   },
+   {
+    "preferred": {
+     "text": "'Run like hell'",
+     "score": 1.36
+    },
+    "other": {
+     "text": "Looks like the little Mrs is gonna have a little romance.",
+     "score": 1.14
+    }
+   },
+   {
+    "preferred": {
+     "text": "I'm a whole lotta cake for a Zoom-only wedding.",
+     "score": 1.45
+    },
+    "other": {
+     "text": "It’s too late to call it off!",
+     "score": 1.23
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 740,
+  "description": "A bull is in a China shop and is inspecting some cup. A woman looks on as do two other people.",
+  "pairs": [
+   {
+    "preferred": {
+     "text": "His last job was in public relations at the White House.",
+     "score": 1.64
+    },
+    "other": {
+     "text": "Now that's some bull right there.",
+     "score": 1.23
+    }
+   },
+   {
+    "preferred": {
+     "text": "I just wish he’d finally stop leaning on the glass.",
+     "score": 1.31
+    },
+    "other": {
+     "text": "I’m sorry, this money is only accepted in a bear market.",
+     "score": 1.06
+    }
+   },
+   {
+    "preferred": {
+     "text": "He worked his way up from the stockroom.",
+     "score": 1.55
+    },
+    "other": {
+     "text": "What would a China shop be without a few bowls?",
+     "score": 1.2
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 757,
+  "description": "A couple is having a picnic in a park, along with others. Some threatening storm clouds are approaching.",
+  "pairs": [
+   {
+    "preferred": {
+     "text": "Let's go. I think the weather is about to turn nasty.",
+     "score": 1.56
+    },
+    "other": {
+     "text": "I'll explain those stratocumulus clouds in a sec, but first I've got to know: Is that the cheese or your feet?",
+     "score": 1.17
+    }
+   },
+   {
+    "preferred": {
+     "text": "I'm sure it will just blow over",
+     "score": 1.44
+    },
+    "other": {
+     "text": "Are you concerned because I am a Vegan?",
+     "score": 1.12
+    }
+   },
+   {
+    "preferred": {
+     "text": "Cumulus, Cirrus, Nimbus - looks more like a Threatenus.",
+     "score": 1.52
+    },
+    "other": {
+     "text": "It’s his post-Twitter blog.",
+     "score": 1.31
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 761,
+  "description": "Death is giving some food to a man. He is saying something to a woman off to the side.",
+  "pairs": [
+   {
+    "preferred": {
+     "text": "I had not realized that my vitamin C deficiency had gotten this bad.",
+     "score": 1.42
+    },
+    "other": {
+     "text": "I thought that it was any abstract concept, but if you insist, I'll make a pie instead.",
+     "score": 1.11
+    }
+   },
+   {
+    "preferred": {
+     "text": "Want one? Could be your last chance.",
+     "score": 1.66
+    },
+    "other": {
+     "text": "I have no frame of reference for this.",
+     "score": 1.21
+    }
+   },
+   {
+    "preferred": {
+     "text": "Making lemonade would be a grave mistake.",
+     "score": 1.53
+    },
+    "other": {
+     "text": "When life (?) Gives you lemons…",
+     "score": 1.16
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 780,
+  "description": null,
+  "pairs": [
+   {
+    "preferred": {
+     "text": "So that's what they call drowning in paperwork.",
+     "score": 1.34
+    },
+    "other": {
+     "text": "Stan never went digital. Now he is drowning in paperwork.",
+     "score": 1.12
+    }
+   },
+   {
+    "preferred": {
+     "text": "Apparently it saves a bundle on severance pay.",
+     "score": 1.51
+    },
+    "other": {
+     "text": "That’s what crocodile tears get you!",
+     "score": 1.19
+    }
+   },
+   {
+    "preferred": {
+     "text": "wow, this truly is a sink or swim business",
+     "score": 1.43
+    },
+    "other": {
+     "text": "Don't mind Herb. He's always been a bit dramatic about his self-doubt.",
+     "score": 1.19
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 788,
+  "description": null,
+  "pairs": [
+   {
+    "preferred": {
+     "text": "At last I can call myself a tailor to the stars!",
+     "score": 1.38
+    },
+    "other": {
+     "text": "you have anything smaller? there's a lot of space in here",
+     "score": 1.11
+    }
+   },
+   {
+    "preferred": {
+     "text": "I'm glad I could work out a little something to go with the moon boots.",
+     "score": 1.32
+    },
+    "other": {
+     "text": "You are sure to get the job now, fake it ‘till you make it",
+     "score": 1.07
+    }
+   },
+   {
+    "preferred": {
+     "text": "I'll give you a few seconds to think about it. 10, 9, 8....",
+     "score": 1.74
+    },
+    "other": {
+     "text": "If you were a Wordle, you'd be: SWANK.",
+     "score": 1.23
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 790,
+  "description": null,
+  "pairs": [
+   {
+    "preferred": {
+     "text": "It’s a rental. I learned to drive in one just like it.",
+     "score": 1.47
+    },
+    "other": {
+     "text": "Tesla drivers are so defensive.",
+     "score": 1.21
+    }
+   },
+   {
+    "preferred": {
+     "text": "That’s him mom.",
+     "score": 1.44
+    },
+    "other": {
+     "text": "An amusing way to promote EVs while bumping into friends.",
+     "score": 1.13
+    }
+   },
+   {
+    "preferred": {
+     "text": "This the punk that bumped into you,Timmy?",
+     "score": 1.44
+    },
+    "other": {
+     "text": "This is the real bumper to bumper car",
+     "score": 1.09
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 803,
+  "description": null,
+  "pairs": [
+   {
+    "preferred": {
+     "text": "One owner. Never smoked in. Only driven in the driveway after nap time.",
+     "score": 1.32
+    },
+    "other": {
+     "text": "This model was only ever driven on the set of 'The Wizard of Oz.'",
+     "score": 1.09
+    }
+   },
+   {
+    "preferred": {
+     "text": "Just give me your ID to make sure you're 3+ years of age, and we'll finish up the paperwork.",
+     "score": 1.31
+    },
+    "other": {
+     "text": "It's self driving- no matter where you try to steer it, it'll take you to the nearest McDonald's drive-thru.",
+     "score": 1.04
+    }
+   },
+   {
+    "preferred": {
+     "text": "Zero emissions, two sippy cup holders, child's play to park.",
+     "score": 1.45
+    },
+    "other": {
+     "text": "Motorless eco-drive. Once you’re in traffic, the jam moves it along!",
+     "score": 1.12
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 819,
+  "description": null,
+  "pairs": [
+   {
+    "preferred": {
+     "text": "You didn't have a problem with Joseph's amazing technicolor dreamcoat.",
+     "score": 1.34
+    },
+    "other": {
+     "text": "Now I lay me down to rest, I pray to my plaid paints to keep.....right?",
+     "score": 1.15
+    }
+   },
+   {
+    "preferred": {
+     "text": "Supply chain issues.",
+     "score": 1.41
+    },
+    "other": {
+     "text": "Nice try, but Plad Day was last week. This is Suspenders Day.",
+     "score": 1.09
+    }
+   },
+   {
+    "preferred": {
+     "text": "I wanted to stand out in the cloud.",
+     "score": 1.39
+    },
+    "other": {
+     "text": "Since when is 'bad taste' a deadly sin?",
+     "score": 1.16
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 822,
+  "description": null,
+  "pairs": [
+   {
+    "preferred": {
+     "text": "Once upon a solar system . . .",
+     "score": 1.23
+    },
+    "other": {
+     "text": "I don’t know why we can’t just watch Ancient Aliens 👽",
+     "score": 1.07
+    }
+   },
+   {
+    "preferred": {
+     "text": "And when she woke up nobody believed her. The end.",
+     "score": 1.71
+    },
+    "other": {
+     "text": "And E.T. ghosted Elliott. The End",
+     "score": 1.15
+    }
+   },
+   {
+    "preferred": {
+     "text": "Your parents wanted to expose you to other cultures.",
+     "score": 1.38
+    },
+    "other": {
+     "text": "It says staying in bed too long causes hallucinations",
+     "score": 1.11
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 828,
+  "description": null,
+  "pairs": [
+   {
+    "preferred": {
+     "text": "They're returning your lost ball.",
+     "score": 1.55
+    },
+    "other": {
+     "text": "Y'know, if this new Golf-Roomba doesn't move with warp-speed, I'm gonna putt it into outer space!",
+     "score": 1.2
+    }
+   },
+   {
+    "preferred": {
+     "text": "Did you say ‘you’re on the green, man’ or‘ you’re on the green man?’",
+     "score": 1.66
+    },
+    "other": {
+     "text": "They want to know what a leaderboard is.",
+     "score": 1.25
+    }
+   },
+   {
+    "preferred": {
+     "text": "The lengths you’ll go to to distract my put.",
+     "score": 1.46
+    },
+    "other": {
+     "text": "I wonder if they found any of the balls I lost somewhere in space.",
+     "score": 1.18
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 832,
+  "description": null,
+  "pairs": [
+   {
+    "preferred": {
+     "text": "Ready the tennis ball!",
+     "score": 1.43
+    },
+    "other": {
+     "text": "Oh my gosh, a giant dog, for our giant dog bones!",
+     "score": 1.14
+    }
+   },
+   {
+    "preferred": {
+     "text": "He wants us to re-treat!",
+     "score": 1.21
+    },
+    "other": {
+     "text": "Hurry up! Look at them their eyes!",
+     "score": 1.06
+    }
+   },
+   {
+    "preferred": {
+     "text": "Now, quick, the one with her medication!",
+     "score": 1.56
+    },
+    "other": {
+     "text": "I told you not to play with the catapult near the neighbor's fence.",
+     "score": 1.09
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 835,
+  "description": null,
+  "pairs": [
+   {
+    "preferred": {
+     "text": "Captain Kidd in a candy store I presume?",
+     "score": 1.32
+    },
+    "other": {
+     "text": "Er, we don’t accept booty.",
+     "score": 1.17
+    }
+   },
+   {
+    "preferred": {
+     "text": "I'm sorry, we don't take booty.",
+     "score": 1.2
+    },
+    "other": {
+     "text": "Oh sorry...we're fresh out of Aaarrggh.",
+     "score": 1.09
+    }
+   },
+   {
+    "preferred": {
+     "text": "I brought the dowry for the mermaid on the cup… where she be?",
+     "score": 1.5
+    },
+    "other": {
+     "text": "Okay, you don’t have to tip but you still need to sign the screen.",
+     "score": 1.17
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 863,
+  "description": null,
+  "pairs": [
+   {
+    "preferred": {
+     "text": "You’re an interesting candidate, but we’ll need to fill in some more details.",
+     "score": 1.39
+    },
+    "other": {
+     "text": "Has anyone ever described you as “shallow”?",
+     "score": 1.09
+    }
+   },
+   {
+    "preferred": {
+     "text": "You don’t seem to have much substance.",
+     "score": 1.28
+    },
+    "other": {
+     "text": "Like you, your resume lacks depth.",
+     "score": 1.1
+    }
+   },
+   {
+    "preferred": {
+     "text": "Here's an interesting position you can fill. Pipe cleaner.",
+     "score": 1.39
+    },
+    "other": {
+     "text": "I'm here for the diet commercial interview",
+     "score": 1.15
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 867,
+  "description": null,
+  "pairs": [
+   {
+    "preferred": {
+     "text": "I’m getting a place at the boardroom table! Oh, wait. Did they say “as”?",
+     "score": 1.55
+    },
+    "other": {
+     "text": "I found a way to keep my dignity during the fall season.",
+     "score": 1.25
+    }
+   },
+   {
+    "preferred": {
+     "text": "Hey, you any good with knots?",
+     "score": 1.48
+    },
+    "other": {
+     "text": "I swear I'm knot trunk!",
+     "score": 1.12
+    }
+   },
+   {
+    "preferred": {
+     "text": "I put on a tie for Zooms, but stay in my trunks.",
+     "score": 1.28
+    },
+    "other": {
+     "text": "I don't want to settle for being a box, I'm aiming for office copier supplies.",
+     "score": 1.1
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 874,
+  "description": null,
+  "pairs": [
+   {
+    "preferred": {
+     "text": "I would use the term ‘unidentified’ rather than ‘undocumented’.",
+     "score": 1.36
+    },
+    "other": {
+     "text": "When the aliens came to Earth to clean, and you didn't get the memo!",
+     "score": 1.16
+    }
+   },
+   {
+    "preferred": {
+     "text": "We miss the smell of burning leaves in the fall on Earth.",
+     "score": 1.26
+    },
+    "other": {
+     "text": "We are seeking jobs that no one else wants.",
+     "score": 1.07
+    }
+   },
+   {
+    "preferred": {
+     "text": "Would either of you know where we can get leaf bags?",
+     "score": 1.53
+    },
+    "other": {
+     "text": "We were raised to leave things better than we found them.",
+     "score": 1.34
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 882,
+  "description": null,
+  "pairs": [
+   {
+    "preferred": {
+     "text": "Pa, if it's alright with you, I won't be going off to college like Luke done.",
+     "score": 1.64
+    },
+    "other": {
+     "text": "Nine. His spurs flew off.",
+     "score": 1.19
+    }
+   },
+   {
+    "preferred": {
+     "text": "Nice form, but he never gets anywhere.",
+     "score": 1.38
+    },
+    "other": {
+     "text": "Not real bright, but he sure knows how to handle a horse.",
+     "score": 1.16
+    }
+   },
+   {
+    "preferred": {
+     "text": "Never buy a horse on the internet.",
+     "score": 1.51
+    },
+    "other": {
+     "text": "He seems to be stuck on the dismount",
+     "score": 1.28
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 886,
+  "description": null,
+  "pairs": [
+   {
+    "preferred": {
+     "text": "Look, maybe travel writing is just not a work-from-home kind of job.",
+     "score": 1.47
+    },
+    "other": {
+     "text": "What’s a seven-letter word for ‘legal separation’? Third letter is D.",
+     "score": 1.12
+    }
+   },
+   {
+    "preferred": {
+     "text": "Don’t get too comfortable, Jimmy Buffett. It’s your turn to shovel the driveway.",
+     "score": 1.68
+    },
+    "other": {
+     "text": "You're missing the concept of separate vacations.",
+     "score": 1.22
+    }
+   },
+   {
+    "preferred": {
+     "text": "I warned you ... They'll find the fries anywhere!",
+     "score": 1.46
+    },
+    "other": {
+     "text": "I'm guessing that you paid the flood insurance bill.",
+     "score": 1.14
+    }
+   }
+  ]
+ },
+ {
+  "contest_id": 891,
+  "description": null,
+  "pairs": [
+   {
+    "preferred": {
+     "text": "What do you mean, “I’m not giving you signs”?",
+     "score": 1.37
+    },
+    "other": {
+     "text": "This would be far more effective in an elevator.",
+     "score": 1.08
+    }
+   },
+   {
+    "preferred": {
+     "text": "I’ve seen lots of good pitches in here, but you’re next level.",
+     "score": 1.31
+    },
+    "other": {
+     "text": "Randy, for the last time, I cannot defend you against accusations of avian manslaughter",
+     "score": 1.12
+    }
+   },
+   {
+    "preferred": {
+     "text": "Sorry Cole, we've decided to go with the lefty.",
+     "score": 1.49
+    },
+    "other": {
+     "text": "Your elevator pitch was enough",
+     "score": 1.2
+    }
+   }
+  ]
+ }
+]
