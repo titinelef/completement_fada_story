@@ -43,9 +43,54 @@ Over eight years, the contest has collected more than 2 million captions and alm
 
 ## What makes a winning caption? {#part-1}
 
-<p class="deck">What the winning captions have in common.</p>
+<p class="deck">Simple rules can spot a weak caption. They cannot find the winner.</p>
 
-<p class="todo">This part is being written.</p>
+<div class="columns" markdown="1">
+
+Look again at contest 651. The fifth-best caption has a typo: "dysfuntion". Do typos cost points? Does length matter? We checked on 2.1 million captions. We only compared captions written for the same cartoon.
+
+Captions with a typo or an unknown word score the lowest. Captions of 17 words or more come next. Then come captions with an exclamation mark. On average, captions of 4 to 11 words score the highest.
+
+</div>
+
+<div class="figure">
+  <iframe scrolling="no" style="height: 540px" src="{{ '/assets/plots/part1_features.html' | relative_url }}"></iframe>
+  <p class="caption">Difference in score for captions with each feature, with 95% intervals. Lengths are compared with captions of 4 to 7 words.</p>
+</div>
+
+<div class="columns" markdown="1">
+
+Naming what is in the cartoon does not help either. These captions score lower than the others. Maybe readers do not need to be told what they already see.
+
+But all the features in the figure explain only 1.5% of the differences between captions of the same contest. The other 98.5% is somewhere else. "Dysfuntion" broke the rule and still finished fifth out of 9,250.
+
+</div>
+
+{% comment %}
+TODO Part 1, when the labels are ready: one paragraph on who speaks (section E.3) and one on the complexity of the cartoon (section E.4).
+{% endcomment %}
+
+<p class="pullquote">The crowd put “reptile dysfunction” at the top. The editors did not pick it once.</p>
+
+<div class="columns" markdown="1">
+
+The crowd does not choose the winner alone. First, the editors of the magazine pick three finalists. In contest 651, one of their picks was "Yeah, it's going around." The crowd ranked it 319th.
+
+Contest 651 is not an exception. The crowd's favourite is a finalist in only 13% of the contests. But the editors do not pick bad captions. Half of their finalists are in the crowd's top 23, out of thousands of captions.
+
+</div>
+
+<div class="figure">
+  <iframe scrolling="no" style="height: 406px" src="{{ '/assets/plots/part1_finalists.html' | relative_url }}"></iframe>
+  <p class="caption">Crowd rank of 774 finalists from 269 contests. Rank 1 is the crowd's favourite. The groups do not have the same size.</p>
+</div>
+
+<div class="columns" markdown="1">
+
+So the length and the punctuation do not tell us who wins. Even the editors and the crowd disagree. Can a machine see what our rules miss? We come back to this in the Dept. of Machines.
+{: .end}
+
+</div>
 
 <p class="rubric">Dept. of Current Events</p>
 
