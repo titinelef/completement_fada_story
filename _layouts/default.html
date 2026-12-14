@@ -9,14 +9,18 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
-   <!-- Cover: a mosaic of the cartoons, with the title, the date and the author on it -->
-   <section class="cover">
-    <div class="cover-art" role="img" aria-label="Mosaic of 108 cartoons of the contest, from 2016 to 2024"
+  <!-- Cover: a grid of panels with the cartoons; title, date and author in the empty top rows -->
+  <section class="cover">
+    <div class="cover-art" role="img" aria-label="Grid of 81 cartoons of the contest, from 2016 to 2024"
          style="background-image: url('{{ '/assets/img/cover.jpg' | relative_url }}')">
-      <h1 class="cover-title"><span class="small">Who Gets the</span><span class="big">Last Laugh?</span></h1>
-      <p class="cover-meta"><span>December 18, 2026</span><span>By Team completementfADA</span></p>
+      <p class="cover-head">
+        <span class="author">By Team completementfADA</span>
+        <span class="small">Who Gets the</span>
+        <span class="date">December 18, 2026</span>
+      </p>
+      <h1 class="cover-title" aria-label="Last Laugh?"><span>L</span><span>a</span><span>s</span><span>t</span> <span>L</span><span>a</span><span>u</span><span>g</span><span>h</span><span>?</span></h1>
     </div>
-    <p class="cover-credit">Cover: 108 cartoons of the contest, one per tile, from 2016 (top left) to 2024 (bottom right). Cartoons © their artists and The New Yorker / Condé Nast.</p>
+    <p class="cover-credit">Cover: 81 cartoons of the contest, one per panel, from 2016 (top left) to 2024 (bottom right). Cartoons © their artists and The New Yorker / Condé Nast.</p>
     <a class="cover-next" href="#intro">Read the issue &darr;</a>
   </section>
   <!-- Section links -->
