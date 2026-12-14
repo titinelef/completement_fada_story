@@ -139,8 +139,3 @@ But is our model simply fooled? A search that optimizes a score can learn to ple
 </div>
 <script src="{{ '/assets/js/game.js' | relative_url }}"></script>
 
-## Guess the funniest caption {#games}
-
-<p class="deck">Your turn.</p>
-
-<p class="todo">The game is being built.</p>
