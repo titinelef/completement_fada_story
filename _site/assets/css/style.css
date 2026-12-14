@@ -1,0 +1,125 @@
+/* ---------- Colours and fonts: black on white paper, Caslon everywhere ---------- */
+:root {
+  --ink: #111111;          /* text and rules */
+  --ink-soft: #5a5a5a;     /* bylines, credits */
+  --paper: #fffefb;        /* white paper */
+  --rule: #111111;
+  --text: "Libre Caslon Text", Georgia, serif;        /* body text */
+  --display: "Libre Caslon Display", Georgia, serif;  /* titles, drop caps */
+}
+body { margin: 0; background: var(--paper); color: var(--ink);
+       font-family: var(--text); font-size: 1.08rem; line-height: 1.75; }
+a { color: inherit; }
+
+/* ---------- Top of the page ---------- */
+/* Section links: small capitals on one line, no boxes */
+.sections { max-width: 1040px; margin: 0 auto; padding: 8px 16px; display: flex; flex-wrap: wrap;
+            justify-content: center; gap: 6px 28px; border-bottom: 3px double var(--rule);
+            font-variant: small-caps; letter-spacing: .1em; }
+.sections a { text-decoration: none; }
+.sections a:hover { text-decoration: underline; }
+
+/* ---------- Article: one centred column ---------- */
+main { max-width: 680px; margin: 0 auto; padding: 0 16px; }
+/* Department label above each title, in spaced small capitals */
+.rubric { font-variant: small-caps; letter-spacing: .14em; text-align: center; margin: 96px 0 12px; }
+h2 { font-family: var(--display); font-weight: 400; font-size: clamp(2.1rem, 5.5vw, 3.4rem);
+     line-height: 1.08; text-align: center; margin: 0 0 16px; }
+.deck { font-style: italic; font-size: 1.3rem; line-height: 1.45; text-align: center; margin: 0 0 18px; }
+.byline { font-variant: small-caps; letter-spacing: .1em; text-align: center; margin: 0 0 40px; }
+h3 { font-variant: small-caps; letter-spacing: .1em; font-weight: 400; font-size: 1.15rem; margin: 40px 0 6px; }
+
+/* One column of text (the class name is kept so index.md does not change) */
+.columns { column-count: 1; }
+/* First paragraph of a part: a tall drop cap, then the first line in small capitals */
+.columns > p:first-of-type::first-letter { -webkit-initial-letter: 4; initial-letter: 4;
+       font-family: var(--display); margin-right: 10px; }
+.columns > p:first-of-type::first-line { font-variant: small-caps; letter-spacing: .05em; }
+/* End of a part: a small diamond after the last word */
+.end::after { content: " \2666"; font-size: .75em; }
+
+/* ---------- Figures: wider than the text, with a credit line ---------- */
+.figure { width: min(960px, 100vw - 32px); margin: 44px 0 44px 50%; transform: translateX(-50%); }
+.figure iframe { width: 100%; height: 480px; border: 0; display: block; }
+.caption { font-size: .9rem; line-height: 1.5; margin: 8px 0 0; }
+.caption::after { content: "Chart by Team completementfADA"; display: block; font-variant: small-caps;
+                  letter-spacing: .08em; color: var(--ink-soft); font-size: .85rem; margin-top: 2px; }
+
+/* ---------- A caption shown the way cartoon captions are printed ---------- */
+.cartoon { text-align: center; margin: 44px auto; max-width: 520px; }
+.cartoon img { max-width: 100%; }
+.cartoon p { font-style: italic; margin: 12px 0 0; }
+
+/* ---------- Opening: lede and the five best captions ---------- */
+.lede { font-size: 1.2rem; }
+.top-captions { list-style: none; counter-reset: rank; padding: 0; margin: 32px 0; }
+.top-captions li { counter-increment: rank; text-align: center; font-style: italic; font-size: 1.15rem;
+                   padding: 14px 0; border-bottom: 1px solid #e3e0d8; }
+.top-captions li:first-child { border-top: 1px solid #e3e0d8; }
+.top-captions li::before { content: counter(rank, upper-roman) ". "; font-style: normal; font-variant: small-caps; }
+.top-captions .score { display: block; font-style: normal; font-variant: small-caps; letter-spacing: .08em;
+                       font-size: .85rem; color: var(--ink-soft); }
+.in-this-issue { display: none; }   /* the section links at the top already play this role */
+
+/* ---------- Footer ---------- */
+footer { max-width: 680px; margin: 100px auto 0; padding: 18px 16px 48px; border-top: 1px solid var(--rule);
+         font-size: .85rem; color: var(--ink-soft); text-align: center; }
+
+/* ---------- Cover: a grid of panels with the cartoons, the title in the empty top rows ---------- */
+.cover { width: min(720px, 100% - 32px, 72vh); margin: 24px auto 40px; }
+/* The cover: 3 wide for 4 high, the panels as background, a coloured spine on the left */
+.cover-art { position: relative; aspect-ratio: 3 / 4; background: #ece7dc center / 100% 100% no-repeat;
+       overflow: hidden; container-type: inline-size; }
+/* Top line: author on the left, small first words of the title in the middle, date on the right */
+.cover-head { position: absolute; top: 2.2%; left: 3.5%; right: 3.5%; display: grid; grid-template-columns: 1fr auto 1fr;
+              align-items: baseline; font-style: italic; font-size: 2.2cqw; color: var(--ink); white-space: nowrap; }
+.cover-head .author { text-align: left; }
+.cover-head .date { text-align: right; }
+.cover-head .small { font-family: var(--display); font-style: normal; text-transform: uppercase; letter-spacing: .06em; font-size: 4cqw; padding: 0 2cqw; }
+/* The big title across the whole cover, each letter in one of four colours */
+.cover-title { position: absolute; top: 8%; left: 0; right: 0; margin: 0; text-align: center;
+               font-family: var(--display); font-weight: 400; font-size: 19cqw; line-height: 1; letter-spacing: -.01em; }
+.cover-credit { font-variant: small-caps; letter-spacing: .08em; font-size: .8rem; color: var(--ink-soft); margin: 8px 0 0; }
+.cover-next { display: block; text-align: center; margin-top: 18px; font-variant: small-caps;
+              letter-spacing: .1em; text-decoration: none; }
+                       
+/* ---------- Pull quote: one key sentence, large, between two rules ---------- */
+.pullquote { font-family: var(--display); font-size: 1.7rem; line-height: 1.3; text-align: center;
+             border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 18px 0; margin: 40px 0; }
+
+/* ---------- Placeholder text for parts that are not written yet ---------- */
+.todo { font-style: italic; color: var(--ink-soft); text-align: center; }
+
+/* ---------- Puzzles & Games: "Human or machine?" ---------- */
+.game [hidden] { display: none !important; }   /* hidden elements stay hidden, whatever their display */
+.game { border-top: 3px double var(--rule); border-bottom: 3px double var(--rule); padding: 20px 0; margin: 32px 0; }
+.game-progress { font-variant: small-caps; letter-spacing: .1em; text-align: center; margin: 0 0 16px; }
+/* The cartoon, described in words, inside a frame like a drawing on the page */
+.game-cartoon { border: 1px solid var(--rule); padding: 28px 24px; text-align: center; margin: 0 0 18px; }
+.game-scene { font-size: 1.1rem; margin: 0; }
+.game-contest { font-variant: small-caps; letter-spacing: .08em; color: var(--ink-soft); font-size: .85rem; margin: 10px 0 0; }
+.game-question { text-align: center; font-style: italic; }
+/* The two captions, printed like cartoon captions: centred, italic */
+.game-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 640px) { .game-choices { grid-template-columns: 1fr; } }
+.game-choice { font: italic 1.08rem/1.5 var(--text); color: var(--ink); background: transparent;
+               border: 1px solid var(--rule); padding: 18px 16px; cursor: pointer; text-align: center; }
+.game-choice:hover:not(:disabled) { background: #f3f0e8; }
+.game-choice:disabled { cursor: default; }
+/* After the answer: who wrote each caption, in small capitals under it */
+.game-choice[data-label]::after { content: attr(data-label); display: block; margin-top: 10px; font-style: normal;
+                                  font-variant: small-caps; letter-spacing: .08em; font-size: .85rem; }
+.game-choice.is-human { border-width: 3px; }
+.game-choice.is-machine { color: var(--ink-soft); }
+.game-feedback { text-align: center; font-size: 1.15rem; min-height: 1.6em; margin: 18px 0 8px; }
+.game-next { display: block; margin: 0 auto; font: 1rem var(--text); font-variant: small-caps; letter-spacing: .1em;
+             background: var(--ink); color: var(--paper); border: 0; padding: 10px 22px; cursor: pointer; }
+
+/* ---------- Cartoons: the drawing, centred, with a small credit line ---------- */
+.cartoon { text-align: center; margin: 36px auto; max-width: 560px; }
+.cartoon img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+.cartoon-credit { font-variant: small-caps; letter-spacing: .08em; font-size: .8rem; color: var(--ink-soft); margin: 8px 0 0; }
+/* In the game: the drawing inside the frame, at most 420 px high */
+.game-image { display: block; max-width: 100%; max-height: 420px; margin: 0 auto 10px; }
+/* Copyright note under the game */
+.rights { font-size: .8rem; line-height: 1.5; color: var(--ink-soft); text-align: center; margin: 24px 0 0; }

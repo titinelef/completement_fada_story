@@ -49,7 +49,7 @@ Over eight years, the contest has collected more than 2 million captions and alm
 
 <div class="columns" markdown="1">
 
-When the pandemic hit, readers started writing. In the 26 weeks after the WHO declared COVID-19 a pandemic, contests received 48% more captions than in the 26 weeks before, jumping from about 5,500 to about 9,500 per contest in May 2020 and staying high until mid-2021. It is the largest change we see in eight years, although with few comparison dates we cannot fully rule out chance. No other event, not the elections and not ChatGPT, changed how many people took part.
+When the pandemic hit, readers started writing. In the 26 weeks after the WHO declared COVID-19 a pandemic, contests received 48% more captions than in the 26 weeks before, and the median went from about 5,200 to about 8,400 captions per contest. It is the largest change we see in eight years, although with few comparison dates we cannot fully rule out chance. No other event, not the elections and not ChatGPT, changed how many people took part.
 
 </div>
 
@@ -84,7 +84,7 @@ The calendar gets into the captions too. Christmas is mentioned 13 times more of
 
 <div class="columns" markdown="1">
 
-Some jokes split the room. A caption is divisive when it gets many "funny" and many "not funny" votes at once. Politics divides the crowd the most: captions about Trump, immigration, vaccines or "fake news" get more extreme votes than captions of similar score. Everyday situations, like getting lost or cutting in line, are the least divisive: readers agree on what is funny. And no topic goes stale: topical captions do worse while their topic is everywhere, when everyone makes the obvious joke, and recover afterwards.
+Some jokes split the room. A caption is divisive when it gets many "funny" and many "not funny" votes at once. Politics divides the crowd the most: captions about Trump, immigration, vaccines or "fake news" get more extreme votes than captions of similar score. Everyday situations, like getting lost or cutting in line, are the least divisive: readers agree on what is funny. Politics is also a gamble: political captions land more often in the top 5% of their contest, but also in the bottom 5%.
 {: .end}
 
 </div>
