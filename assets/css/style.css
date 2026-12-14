@@ -66,26 +66,19 @@ footer { max-width: 680px; margin: 100px auto 0; padding: 18px 16px 48px; border
          font-size: .85rem; color: var(--ink-soft); text-align: center; }
 
 /* ---------- Cover: a grid of panels with the cartoons, the title in the empty top rows ---------- */
-.cover { width: min(560px, 100% - 32px, 66vh); margin: 24px auto 40px; }
+.cover { width: min(720px, 100% - 32px, 72vh); margin: 24px auto 40px; }
 /* The cover: 3 wide for 4 high, the panels as background, a coloured spine on the left */
 .cover-art { position: relative; aspect-ratio: 3 / 4; background: #ece7dc center / 100% 100% no-repeat;
        overflow: hidden; container-type: inline-size; }
-/* The coloured spine on the left, with a thin paper line inside, like the edge of a printed magazine */
-.cover-art::before { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 4.5cqw; background: #2a7a78; }
-.cover-art::after { content: ""; position: absolute; top: 0; bottom: 0; left: 1.9cqw; width: .6cqw; background: var(--paper); }
 /* Top line: author on the left, small first words of the title in the middle, date on the right */
-.cover-head { position: absolute; top: 2.2%; left: 7%; right: 3.5%; display: grid; grid-template-columns: 1fr auto 1fr;
+.cover-head { position: absolute; top: 2.2%; left: 3.5%; right: 3.5%; display: grid; grid-template-columns: 1fr auto 1fr;
               align-items: baseline; font-style: italic; font-size: 2.2cqw; color: var(--ink); white-space: nowrap; }
 .cover-head .author { text-align: left; }
 .cover-head .date { text-align: right; }
 .cover-head .small { font-family: var(--display); font-style: normal; text-transform: uppercase; letter-spacing: .06em; font-size: 4cqw; padding: 0 2cqw; }
 /* The big title across the whole cover, each letter in one of four colours */
-.cover-title { position: absolute; top: 8%; left: 4.5%; right: 0; margin: 0; text-align: center;
-               font-family: var(--display); font-weight: 400; font-size: 15cqw; line-height: 1; letter-spacing: -.01em; }
-.cover-title span:nth-child(4n+1) { color: #2a7a78; }
-.cover-title span:nth-child(4n+2) { color: #c8592b; }
-.cover-title span:nth-child(4n+3) { color: #c4466b; }
-.cover-title span:nth-child(4n+4) { color: #a8781c; }
+.cover-title { position: absolute; top: 8%; left: 0; right: 0; margin: 0; text-align: center;
+               font-family: var(--display); font-weight: 400; font-size: 19cqw; line-height: 1; letter-spacing: -.01em; }
 .cover-credit { font-variant: small-caps; letter-spacing: .08em; font-size: .8rem; color: var(--ink-soft); margin: 8px 0 0; }
 .cover-next { display: block; text-align: center; margin-top: 18px; font-variant: small-caps;
               letter-spacing: .1em; text-decoration: none; }
