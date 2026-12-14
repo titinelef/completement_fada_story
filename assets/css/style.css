@@ -123,3 +123,10 @@ footer { max-width: 680px; margin: 100px auto 0; padding: 18px 16px 48px; border
 .game-image { display: block; max-width: 100%; max-height: 420px; margin: 0 auto 10px; }
 /* Copyright note under the game */
 .rights { font-size: .8rem; line-height: 1.5; color: var(--ink-soft); text-align: center; margin: 24px 0 0; }
+
+/* ---------- Newsbreaks: a real, odd caption and a dry comment ---------- */
+.newsbreak { max-width: 420px; margin: 64px auto; padding: 16px 0; text-align: center;
+             border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.newsbreak p { margin: 0; }
+.newsbreak-source { font-variant: small-caps; letter-spacing: .08em; font-size: .85rem; color: var(--ink-soft); }
+.newsbreak .newsbreak-comment { font-style: italic; margin-top: 10px; }

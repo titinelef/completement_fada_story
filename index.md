@@ -33,6 +33,12 @@ Over eight years, the contest has collected more than 2 million captions and alm
 
 </div>
 
+<aside class="newsbreak">
+  <p>“Test caption but not a funny caption”</p>
+  <p class="newsbreak-source">Contest 877</p>
+  <p class="newsbreak-comment">It beat 1,906 other captions.</p>
+</aside>
+
 <p class="rubric">Dept. of Wordplay</p>
 
 ## What makes a winning caption? {#part-1}
@@ -94,6 +100,12 @@ Some jokes split the room. A caption is divisive when it gets many "funny" and m
   <p class="caption">The most and least divisive topics found by BERTopic, with 95% intervals.</p>
 </div>
 
+<aside class="newsbreak">
+  <p>“My New Yorker caption is always the funniest, yet I never win!”</p>
+  <p class="newsbreak-source">Contest 658</p>
+  <p class="newsbreak-comment">It ranked 1,527th.</p>
+</aside>
+
 <p class="rubric">Dept. of Machines</p>
 
 ## How funny are modern language models? {#part-3}
@@ -126,7 +138,7 @@ But is our model simply fooled? A search that optimizes a score can learn to ple
 
 ## Human or machine? {#games}
 
-<p class="deck">One caption is a reader's, one is an AI's. Can you tell?</p>
+<p class="deck">On the Internet, nobody knows you're a machine.</p>
 
 <div id="game" class="game" data-rounds="{{ '/assets/game/rounds.json' | relative_url }}"
      data-cartoons="{{ '/assets/cartoons/' | relative_url }}">
@@ -144,6 +156,12 @@ But is our model simply fooled? A search that optimizes a score can learn to ple
   <button class="game-next" type="button" hidden>Next cartoon</button>
 </div>
 <script src="{{ '/assets/js/game.js' | relative_url }}"></script>
+
+<aside class="newsbreak">
+  <p>“Can you get me a hoagie?”</p>
+  <p class="newsbreak-source">Sent to 49 contests</p>
+  <p class="newsbreak-comment">Still no hoagie.</p>
+</aside>
 
 <p class="rights">The cartoons on this page come from the New Yorker Caption Contest dataset (<a href="https://arxiv.org/abs/2406.10522">Zhang et al., 2024</a>; <a href="https://arxiv.org/abs/2209.06293">Hessel et al., 2023</a>). They are © their artists and The New Yorker / Condé Nast, and are shown only for non-commercial teaching and research, as part of an EPFL course project. All rights remain with their owners.</p>
 
