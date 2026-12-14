@@ -9,13 +9,14 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
-  <!-- Cover: the first screen, like the front of a weekly magazine -->
-  <section class="cover">
-    <div class="cover-strip"><span>December 18, 2026</span><span>ADA · EPFL</span><span>Team completementfADA</span></div>
-    <h1 class="cover-title">{{ site.title }}</h1>
-    <div class="cover-art" role="img" aria-label="Cover illustration: a writer at night, stuck on a caption"
-         style="background-image: url('{{ '/assets/img/cover.jpg' | relative_url }}')"></div>
-    <p class="cover-credit">Cover illustration (provisional)</p>
+   <!-- Cover: a mosaic of the cartoons, with the title, the date and the author on it -->
+   <section class="cover">
+    <div class="cover-art" role="img" aria-label="Mosaic of 108 cartoons of the contest, from 2016 to 2024"
+         style="background-image: url('{{ '/assets/img/cover.jpg' | relative_url }}')">
+      <h1 class="cover-title"><span class="small">Who Gets the</span><span class="big">Last Laugh?</span></h1>
+      <p class="cover-meta"><span>December 18, 2026</span><span>By Team completementfADA</span></p>
+    </div>
+    <p class="cover-credit">Cover: 108 cartoons of the contest, one per tile, from 2016 (top left) to 2024 (bottom right). Cartoons © their artists and The New Yorker / Condé Nast.</p>
     <a class="cover-next" href="#intro">Read the issue &darr;</a>
   </section>
   <!-- Section links -->
