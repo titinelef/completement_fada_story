@@ -744,6 +744,99 @@
   ]
  },
  {
+  "contest_id": 597,
+  "description": null,
+  "human": [
+   "I’m allowed one suitcase and two personal items",
+   "I checked the fine print. There’s no fee for emotional baggage.",
+   "So, while I was in Rome, I picked up a little Italian",
+   "Actually, I did leave my bag unattended for a few minutes. Why?",
+   "Oh, we're not traveling. Our new health plan only covers X-rays done by TSA screening."
+  ],
+  "machine": [
+   {
+    "text": "It's the only way I can guarantee he won't wake up the person next to us.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "She breezed through security with one roller bag; I cleared with two kids, a stroller, and a pat-down so thorough it smelled like a spa treatment gone wrong",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I'm not checking him in, I'm just trying to get him through security.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "Two women, three kids, one stroller, and an unspoken custody agreement.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "She breezed through with one roller bag; I came through security with two kids, a stroller, and a pat-down so thorough I felt more processed than protected.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I know it looks like a carry-on, but technically he's a family member.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I’ve made peace with my past, but it still has to go through a metal detector.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "She sailed through security with her one roller bag; I got through with two kids, a stroller, and a pat-down so thorough I emerged smelling faintly of another passenger",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I’ve finally made peace with my past, but it still needs to go through security.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "I'm not checking him in, I'm just using him to test out the recliner.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I’ve finally made peace with my past, but it’s still being detained for questioning.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "I’ve finally made peace with my past, but it’s still going through security.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "Two moms, two toddlers, and a stroller they’re both pretending not to be pushing.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "She got through security with one carry-on and a serene smile. I got through with two kids, a stroller, and a bag I don’t dare open—",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I’ve finally made peace with my past, but it still won't clear security.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "Two moms, two kids, and a stroller they’re both pretending is theirs.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "Two adults, two toddlers, one stroller, zero children of their own.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "Two moms, two toddlers, one stroller, and a very confused TSA agent.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "At least on the plane he'll only have to answer the same question twice.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "She got through security with one carry-on and a serene smile. I got through with two kids, a stroller, and a bag I don’t dare open anymore.",
+    "model": "Inkling-2-Mini"
+   }
+  ]
+ },
+ {
   "contest_id": 604,
   "description": "A caveman is drawing a picture of an elephant on his cave wall. The elephant is standing by as a model.",
   "human": [
@@ -1856,6 +1949,1122 @@
    {
     "text": "I'm not a hamster, I just have a very demanding career.",
     "model": "Qwen3.8-27B"
+   }
+  ]
+ },
+ {
+  "contest_id": 769,
+  "description": null,
+  "human": [
+   "Trying to make it feel more like Amazon. I mean, the Amazon.",
+   "It's not really a book signing. More of an eat and greet.",
+   "His favorite book is A Farewell to Arms, so don't get too close.",
+   "…yeah, we ordered from the wrong Amazon.",
+   "His name's Readers Digest."
+  ],
+  "machine": [
+   {
+    "text": "I’ve found the alligator you were looking for — he’s been moved to the fiction section.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I'm not ignoring you, I'm just mentally cataloging you.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I’ve found the alligator you asked about — it’s checked out and hasn’t been returned since 1932.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "It included a cover, a spine, a bookmark—and the original binding.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I don't have bad credit, I just have a lot of leverage.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I've heard his reviews can be quite biting.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "You wanted the rare edition—looks like you got the one with teeth.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "The book is rare, valuable, and unmistakably dangerous to touch.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I heard his reviews are killer.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "I heard his reviews are brutal.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "I'm not ignoring you, I'm just working up to it.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I’ve found the alligator you were looking for — he’s been reclassified as a work of fiction.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "Can I interest you in something a little lighter on the books?",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I hear his reviews are brutal.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "Don't worry, it's harmless... unless you try to return it.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I'm not ignoring you, I just have a lot on my mind.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I’ve found the alligator you were looking for — he’s in the crocodile section, and he’s been reclassified as autobiography.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "The rare edition comes with a cover, a spine, and a bodyguard.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I heard his reviews can be quite scathing.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "The rare edition has a cover, a spine, and a bodyguard.",
+    "model": "Inkling-2-Mini"
+   }
+  ]
+ },
+ {
+  "contest_id": 773,
+  "description": null,
+  "human": [
+   "It appears the tables have turned.",
+   "„.dnos ǝɥʇ ɹǝpɹo ʇ’uoᗡ„",
+   "We should've ordered our drinks straight up.",
+   "I’m not sure you appreciate the gravity of the situation.",
+   "I guess I should have said \"cheers\" instead of \"bottoms up.\""
+  ],
+  "machine": [
+   {
+    "text": "I think we're just going through a phase.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "Good news: I fixed the leak. Bad news: I was the leak.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I got the floor clean. Now the floor gets me.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "Two roommates learn that “the upstairs neighbors” is not a metaphor.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "The date was going well—until the lighting joined in.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "Two roommates learn that “the upstairs apartment” is not a metaphor.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "The date was going well—until the lights literally fell in, twice.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I think we're finally losing it.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "Don't worry, it's just a phase.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "I fixed the leak. I was the leak.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "Good news, we found the source of the leak. Bad news, we're still leaking.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "Two roommates realize they’re living in the apartment above theirs.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "Good news, the leak is fixed. Bad news, it was a person the whole time.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I think we're just losing it.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "The plumber finished the job. Gravity filed a complaint.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "Let's stop calling it a problem and start calling it a feature.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "The date was going great—until the chandelier decided to join in.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "The date was going beautifully—until the lights dropped, literally.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I think we're just having a midlife crisis.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "The plumber fixed the leak. The physics department is still investigating.",
+    "model": "Muse-Glimmer-30B"
+   }
+  ]
+ },
+ {
+  "contest_id": 774,
+  "description": null,
+  "human": [
+   "O, hi Carol. I didn't expect it would be an ex that marked the spot.",
+   "You're a sight for a sore eye.",
+   "They said it was a reorganization. Then out came this plank.",
+   "Excuse me, ma'am, but our booty is buried directly under yours.",
+   "To be fair, you don't look like your profile picture either."
+  ],
+  "machine": [
+   {
+    "text": "He came ashore with a sword; she arrived with a chair, sunglasses, and a drink.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "A sunbather watches a pirate follow a map to the spot where he forgot his towel.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "The tide is the only thing in this town that actually shows up when it says it will.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "First, secure the perimeter. Second, never trust a man with a compass and no shirt.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "A beachgoer watches a pirate follow the map to the exact spot where he abandoned his towel.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "The tide is the only thing in this town that still arrives on schedule.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "He “liberated” the beach; she still owns the chair.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "A sunbather watches a pirate realize the “X” on the map is just where he left his towel.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "First, secure the perimeter. Second, trust no one with a compass.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "The tide is the only thing in this town that still follows a schedule.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "The tide is the only thing in this town that arrives on schedule.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "First, secure the perimeter. Second, never trust a man with a compass, a parrot, and that look in his eye.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "The tide is the only thing in this town that still shows up on time.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "A sunbather watches a pirate follow the map to the spot where he lost his towel.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I didn’t steal your beach chair—I took possession of it, the way one takes a throne.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "He seized the beach—she just rented the chair.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "A sunbather watches a pirate realize the X on the beach isn’t treasure, it’s her towel.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I didn't steal your spot—I found it and conquered it.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "First, secure the perimeter. Second, never trust anyone who can read a compass but still needs a guide.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "First, secure the perimeter. Second, never trust anyone who owns a compass.",
+    "model": "Qwen3.8-27B"
+   }
+  ]
+ },
+ {
+  "contest_id": 793,
+  "description": null,
+  "human": [
+   "It's an appetizer. I'm having people for dinner tonight.",
+   "Throw it to me. I want to say I caught it.",
+   "Could you toss it to me instead? I want to tell my wife I caught it.",
+   "This is so much easier. I wish I thought of it sooner.",
+   "Teach a bear to shop and he will never have to fish again."
+  ],
+  "machine": [
+   {
+    "text": "The bear came in for a coat; he left with dinner, a receipt, and a receipt for the receipt.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "The bear came in for a coat; he left with dinner, a receipt, and a receipt explaining the receipt.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "Is that wild-caught?",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "Welcome to the U.S. Here, we just call it a grizzly.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I don't sell fish, I sell the illusion of safety.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I’m not shopping, I’m just checking on my order.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I’m not a polar bear, I’m just here to pick up my online order.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "The bear came in for a coat; he left with dinner and a receipt that says, “Your request was received, but your threat level exceeded our expectations.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "Is it wild-caught?",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "I’m just here to pick up my online order — I’m not a polar bear.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "If you're going to bring a bear, at least bring a bear with a credit card.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I’m not buying the fish, I’m just here to pick up my online order.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I'll take the salmon, but I'm really just here for the atmosphere.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "Keep the receipt, I'm not planning on returning it.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "Is this wild-caught?",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "The bear came in for a coat; he left with a fish, a receipt, and the first honest answer he'd ever gotten about his order.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I’m just here to pick up my online order — I’m not a polar bear, I’m a very large customer.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I don't carry stock, I just create an illusion of abundance.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "The bear came in for a coat; he left with dinner, a receipt, and a new understanding of what he meant to say at the counter.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "It's the only time of year I get to enjoy some fresh fish.",
+    "model": "Qwen3.8-27B"
+   }
+  ]
+ },
+ {
+  "contest_id": 815,
+  "description": null,
+  "human": [
+   "Elbows on the table. Another reason I don't like broccoli.",
+   "Well, you did tell the waiter to serve the vegetables first.\"",
+   "Well, if I was going to spoil in a few days, I'd have steak too",
+   "This place is known for serving local produce.",
+   "Appears to be a food group ."
+  ],
+  "machine": [
+   {
+    "text": "I'm not here for the food; I'm here for the ambiance.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I think we're just at different points in our lifecycle.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "The broccoli’s on a date with the steak, the asparagus is mansplaining the wine list, and the tomato is mortified to be seen with either of them.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "They're not vegetables; they're the main course.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "The broccoli’s on a date with a steak, the asparagus is mansplaining the wine list, and the tomato is mortified to be seen with them",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I'm not here for the food; I'm here to see if the broccoli can handle the pressure.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "The broccoli’s on a first date with a steak, the asparagus is mansplaining the wine list, and the tomato is mortified to be seated with them.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "The artichoke finally found his fork, the asparagus kept his dignity, and the broccoli discovered why he’d always been the one acting like he could sit at that table.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "The artichoke showed up with his fork, the asparagus brought his own backbone, and the tomato... well, the tomato just wants to enjoy the view.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "The broccoli is on a date with the steak, the asparagus is mansplaining the wine list, and the tomato is mortified to be seen with either of them.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "The broccoli came with a fork—now the artichoke has to explain why he wore the little hat.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I'm not judging, I'm just checking if you're organic.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "The broccoli’s on a date with a steak, the asparagus is mansplaining the wine list, and the tomato’s embarrassed to be seen with them",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I think we're just at different points in our life cycles.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "I think we're just in different stages of ripeness.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "I think we're just in different stages of ripening.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "We're not the side dish; we're the entrée.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "The artichoke brought a fork, the asparagus brought his spine, and the tomato brought absolutely no expectations—which is exactly the energy awkward dinner dates need.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "The artichoke brought a fork, the asparagus brought his spine, and the tomato brought total calm—which is exactly why the artichoke kept suggesting they leave.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I think we're just at different stages of our life cycle.",
+    "model": "Gemma-4-26B-A4B"
+   }
+  ]
+ },
+ {
+  "contest_id": 816,
+  "description": null,
+  "human": [
+   "My ex-wife got most of the house.",
+   "It’s just a façade",
+   "You were more fun when you were plastered.",
+   "My last boyfriend had shingles.",
+   "So Mason, is that a family name?"
+  ],
+  "machine": [
+   {
+    "text": "I think I’m finally starting to let people in.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "It's really nice of you to sit here and pretend I'm a person.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "He skipped the small talk and went straight for the wall.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "He’s not emotionally unavailable, he’s structurally unavailable.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I told you I needed some space.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I’m finally starting to open up.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "I've been told I need to work on my communication skills.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I’m finally starting to let people see the real me.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "I'm finally starting to let people in.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "He built a wall and she’s still buying the coffee.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "He showed up with a wall; she showed up asking what’s behind it.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "He built a wall and then asked her out for coffee.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "He’s not emotionally unavailable, he’s load-bearing.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "He came in load-bearing; she came in ready to remodel.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I finally found a guy who really listens to my walls.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "He showed up with a wall; she showed up with her mouth full.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I love that I can sit here and just pretend I'm not a person.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "He came with a fortress; she came with a latte and nowhere to hide.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I’m slowly opening up.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "He came with construction; she came ready to comment.",
+    "model": "Inkling-2-Mini"
+   }
+  ]
+ },
+ {
+  "contest_id": 820,
+  "description": null,
+  "human": [
+   "You've got it upside down.",
+   "Who leaked that?",
+   "Am I a narcissist if I tell you I see myself in every one of these?",
+   "You are holding it upside down.",
+   "It's the only blot on my resume."
+  ],
+  "machine": [
+   {
+    "text": "The results came back: human, alive, and legally capable of suing the lab.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I'm afraid you've left a permanent mark.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "The lab achieved results; the patient reported headaches.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "Good to see you're finally opening up.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I’m afraid you’ve left a permanent impression.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "I'm afraid you've left a lasting impression.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "The problem isn’t the spill, it’s that you have no drop of empathy.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "The problem isn’t the spill, it’s that you’re leaking.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "The problem isn’t the spill, it’s that you’re not a good listener.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I’m afraid you’ve left an indelible mark.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "I see you’ve been having a little trouble keeping your mouth shut.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "It's nice to see you're finally opening up.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "The problem isn’t the spill; it’s that you keep dropping the whole bottle.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "It's good to see you're finally opening up.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "The lab recorded it as a cure; the patient registered it as concussion.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "The results came back: alive, human, and ready to sue.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "The results came back: human, alive, and threatening a deposition.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I'm afraid we'll need a wet signature.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I'm afraid you've left an indelible impression.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "We'll need a wet signature.",
+    "model": "Qwen3.8-27B"
+   }
+  ]
+ },
+ {
+  "contest_id": 836,
+  "description": null,
+  "human": [
+   "Let me get this straight, you're food, clothing and a beverage?",
+   "My wife insisted that I stop and ask for directions.",
+   "You're a Holstein? Do you know the Greenblatts from Jersey City?",
+   "This is not what I expected when I put Milky Way in the navigation system.",
+   "I find it hard to believe you jumped over anything."
+  ],
+  "machine": [
+   {
+    "text": "Is there an abduction, or are you just here for the samples?",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "Is this an abduction, or are you just doing fieldwork?",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "You’ve been abducting cows. We’ve been abducting your milk for years.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "You're the only one here who doesn't ask if I'm from out of town.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "You’ve been abducting cows. We’ve been abducting the milk.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "We make friends with aliens, but we still milk the cows.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "We make friends with aliens, but someone still has to bring in the milk.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "You’ve been abducting cows. We’ve been abducting you.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "We make friends with aliens, but the cow still knows when the milk comes.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "You’ve been abducting cows. We’ve been abducting your milk.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "Is this an abduction, or are you just here for the field research?",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "You're the only one here who doesn't want to see my passport.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "You’ve been abducting cows. We’ve been abducting your cows.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "You're the only one I trust not to ask how I got here.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "You're the only one here who can't demand I see my papers.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "We make friends with aliens, but the cow still knows what time the truck comes.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "Is this an abduction, or are you just checking our numbers?",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "You're the only creature here who won't ask for my papers.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "Is this an abduction, or are you just conducting a survey?",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "It looks like it's just passing through, but that udder has seen things you wouldn't believe.",
+    "model": "Inkling-2-Mini"
+   }
+  ]
+ },
+ {
+  "contest_id": 854,
+  "description": null,
+  "human": [
+   "It's either sync or swim.",
+   "Everyone on my call assumes it's a virtual background.",
+   "I’m usually naked in this dream.",
+   "Are you very satisfied, somewhat satisfied, or not at all satisfied with your pool experience?",
+   "The invite said to wear a suit."
+  ],
+  "machine": [
+   {
+    "text": "Everyone's swimming for their health—I'm swimming toward my deadline.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "The lifeguard's got the day job—the rest of us are just there to look like they're doing something.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I’m on a business trip; you’re just in the pool.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I can't leave. I'm on a video conference.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I'd help, but I'm in a Zoom meeting.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I'll be jumping in and out of meetings all afternoon.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "Everyone else is swimming toward fitness; I'm swimming toward submission.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I’ll be in and out of calls all afternoon.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "I’m in the pool to work. You’re in the pool to get wet.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I’ll be hopping in and out of meetings all afternoon.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "I’ll be dipping in and out of meetings all afternoon.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "I’m just taking a work call in the pool. You’re the one who’s actually swimming.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "Everyone else is exercising; I'm just swimming toward my deadline.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I’m in a meeting. You’re just doing laps.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I'd help you, but I'm in a work meeting.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I'd get out, but I'm in a meeting.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I'd help you, but I'm in a Zoom meeting.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I’m on a deadline; you’re just doing laps.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I’ll be in and out of meetings all afternoon.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "Everyone else is getting in shape—I'm just getting in from the deadline.",
+    "model": "Inkling-2-Mini"
+   }
+  ]
+ },
+ {
+  "contest_id": 857,
+  "description": null,
+  "human": [
+   "Ladies, ant, gentlemen, this is your captain speaking.",
+   "Family reunion picnic. And you?",
+   "That's nice. My husband is a carpenter too.",
+   "Sarah quickly learnt the difference between extra-leg room and extra leg-room",
+   "From way up here, the people on the ground look like... um, never mind."
+  ],
+  "machine": [
+   {
+    "text": "She got through security in seconds; he needed paperwork, clearance, and a seat assignment of his own.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "The woman in 24C says she’s been sitting here since takeoff. I’m the woman in 24C.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "She found a seat; he breezed through security because nobody suspects a bug.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "Excuse me, I'm pretty sure your antenna is in my seat, and your elbow is in the one behind you.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "She found a seat; he got through security with his whole life in his bags—literally.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "Excuse me, I think you're sitting on my arm.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "The man in 24C says he’s been sitting here since takeoff. I’m the man in 24C’s luggage.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I'm not being nosy, but I just need to know how many other people are sitting on you.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "We’re experiencing minor delays due to a bug in the system.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "She cleared security; he was scanned, flagged, and told to wait at the checkpoint until a specialist reviewed him.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "We're experiencing minor delays due to a bug.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "We’re experiencing minor delays due to a small bug in the system.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "Sir, I believe your elbow is in my seat. And your antenna is in the one behind me.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "The real horror is finding out who's sitting in the seat behind me.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "We’re experiencing minor delays due to an actual bug.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "We are experiencing minor delays due to a bug in the system.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "The woman in 24C says she’s been sitting there since takeoff. I’m the woman in 24C’s luggage.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "The man in 24C says he’s been sitting here since takeoff. I’m the man in 24C.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "She got through security with a carry-on; he cleared customs with a throne.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "The man in 24C says he’s been sitting there since takeoff. I’m the man in 24C.",
+    "model": "Muse-Glimmer-30B"
+   }
+  ]
+ },
+ {
+  "contest_id": 885,
+  "description": null,
+  "human": [
+   "Upset? I’m beside myself!",
+   "Give me a moment to collect myself.",
+   "Maybe warming up first wasn't such a good idea.",
+   "My whole life flashed before my eyes. Monday, Tuesday, all of it.",
+   "Oh my God! My butt is huge."
+  ],
+  "machine": [
+   {
+    "text": "Two snowmen go three rounds while their head is already on the canvas.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "Two snowmen continue their bout even though their umpire has already been knocked out.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "The snowmen brought the gloves; the unicorn brought the excuse.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "Look on the bright side, you're transitioning to a liquid state.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "The snowman brought the gloves; the unicorn brought the trumpet.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "Two snowmen go for the early knockout while the last guy’s head is still on the canvas.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I'd finish him off, but I'm legally required to keep him conscious.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "You're winning on points, I'm winning on the ground.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "The snowmen brought the gloves; the unicorn brought the story he told his trainer.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "Two snowmen settle an old score while their former head officiates from the canvas.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "Don't worry, it's just a phase.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "The snowmen brought the gloves; the unicorn brought the ringside cushion.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "You look down. I don't. You can go first.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "Two snowmen go for the early knockout while their partner’s head is still on the canvas.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I'm not admitting defeat, I'm just taking a timeout to reassemble the pieces.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "Look on the bright side, you're just undergoing a phase change.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "Stay positive, it's just a temporary state of matter.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "The snowmen brought the gloves; the unicorn brought the scarf—and a whole aura of “it wasn’t my fault.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "It’s not a meltdown, it’s just a phase.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "I'm not losing, I'm just going down.",
+    "model": "Qwen3.8-27B"
+   }
+  ]
+ },
+ {
+  "contest_id": 894,
+  "description": null,
+  "human": [
+   "It’s like a New Yorker cartoon. You have to pretend to get it.",
+   "Ever since I can remember, paintings of children have given me nightmares.",
+   "You throw a pie, it’s a joke. You throw paint, it’s art.",
+   "See how the nose seems to follow you?",
+   "Any Bozo could paint that."
+  ],
+  "machine": [
+   {
+    "text": "One clown is still the art; the other is just trying to enjoy the show.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I'm the one who actually works. She just stands here looking profound, which is basically what art does to you.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "The painting wants to be taken seriously; the clown is just hoping someone tightens his collar.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "One clown is the attraction; the other keeps trying to actually get a date.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I don't know, it just feels a bit cliché.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "I don't know, it just feels a little cliché.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "One clown’s the piece; the other’s trying to appreciate it.",
+    "model": "Inkling-2-Mini"
+   },
+   {
+    "text": "I love that the artist captured the moment we realized we’re the joke, not the critics.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I'm the performance artist; she's just here to collect the applause.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I love that the artist captured the exact moment we realized we were the punchline.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I love that the artist captured the exact moment we realized we’re the only exhibit people aren’t looking at.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I love that the artist captured the exact moment we realized we’re the only exhibit not being looked at.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "Don't look at me, I'm the artist. She's the one with the grant money.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I'm the one who has to work. She can just stand here and pretend she created this.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I love that the artist captured the exact moment we realized we’re the punchline.",
+    "model": "Muse-Glimmer-30B"
+   },
+   {
+    "text": "I'm the one who works for a living. She's the one who just stands there and lets the art do the talking.",
+    "model": "Qwen3.8-27B"
+   },
+   {
+    "text": "I don't know, it feels a little staged.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "I don't know, it just feels a little staged.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "I don't know, it just feels a little too literal.",
+    "model": "Gemma-4-26B-A4B"
+   },
+   {
+    "text": "One clown is the attraction; the other is the only one who can get past the doorman.",
+    "model": "Inkling-2-Mini"
    }
   ]
  }

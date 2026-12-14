@@ -108,3 +108,12 @@ footer { max-width: 680px; margin: 100px auto 0; padding: 18px 16px 48px; border
 .game-feedback { text-align: center; font-size: 1.15rem; min-height: 1.6em; margin: 18px 0 8px; }
 .game-next { display: block; margin: 0 auto; font: 1rem var(--text); font-variant: small-caps; letter-spacing: .1em;
              background: var(--ink); color: var(--paper); border: 0; padding: 10px 22px; cursor: pointer; }
+
+/* ---------- Cartoons: the drawing, centred, with a small credit line ---------- */
+.cartoon { text-align: center; margin: 36px auto; max-width: 560px; }
+.cartoon img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+.cartoon-credit { font-variant: small-caps; letter-spacing: .08em; font-size: .8rem; color: var(--ink-soft); margin: 8px 0 0; }
+/* In the game: the drawing inside the frame, at most 420 px high */
+.game-image { display: block; max-width: 100%; max-height: 420px; margin: 0 auto 10px; }
+/* Copyright note under the game */
+.rights { font-size: .8rem; line-height: 1.5; color: var(--ink-soft); text-align: center; margin: 24px 0 0; }

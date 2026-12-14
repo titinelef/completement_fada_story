@@ -1,4 +1,4 @@
-// "Human or machine?": the reader sees a cartoon description and two captions,
+// "Human or machine?": the reader sees a cartoon and two captions,
 // one written by a reader (among the 5 best of the contest) and one by an AI model
 // (FunSearch-lite), and guesses which one a human wrote. Data: assets/game/rounds.json.
 (function () {
@@ -19,8 +19,9 @@
     const human = { text: pick(cartoon.human), model: null };
     current = shuffle([human, machine]);        // random left/right
     el("progress").textContent = `Cartoon ${round + 1} of ${ROUNDS} · score ${score}`;
-    el("scene").textContent = cartoon.description;
-    el("contest").textContent = `Contest ${cartoon.contest_id}, as described by a reader`;
+    el("image").src = game.dataset.cartoons + cartoon.contest_id + ".jpg";
+    el("image").alt = cartoon.description || `Cartoon of contest ${cartoon.contest_id}`;
+    el("contest").textContent = `Cartoon of contest ${cartoon.contest_id}`;
     current.forEach((caption, i) => {
       choices[i].textContent = `“${caption.text}”`;
       choices[i].disabled = false;

@@ -11,6 +11,11 @@ layout: default
 
 <p class="lede">Every week, the New Yorker publishes a cartoon without a caption. Readers send a caption. Other readers vote: funny, somewhat funny, or not funny. Here are the five best captions of contest 651, ranked by the crowd.</p>
 
+<div class="cartoon">
+  <img src="{{ '/assets/cartoons/651.jpg' | relative_url }}" alt="The cartoon of contest 651">
+  <p class="cartoon-credit">Contest 651 · © The New Yorker / Condé Nast</p>
+</div>
+
 <ol class="top-captions">
   <li>"No need to panic: a reptile dysfunction is common for men of your age."<span class="score">score 1.77</span></li>
   <li>"I usually don't say this to men.....How far apart are the contractions?"<span class="score">score 1.77</span></li>
@@ -123,10 +128,11 @@ But is our model simply fooled? A search that optimizes a score can learn to ple
 
 <p class="deck">One caption is a reader's, one is an AI's. Can you tell?</p>
 
-<div id="game" class="game" data-rounds="{{ '/assets/game/rounds.json' | relative_url }}">
+<div id="game" class="game" data-rounds="{{ '/assets/game/rounds.json' | relative_url }}"
+     data-cartoons="{{ '/assets/cartoons/' | relative_url }}">
   <p class="game-progress"></p>
   <div class="game-cartoon">
-    <p class="game-scene"></p>
+    <img class="game-image" src="" alt="">
     <p class="game-contest"></p>
   </div>
   <p class="game-question">One caption was written by a reader, the other by an AI. Which one is human?</p>
@@ -138,4 +144,6 @@ But is our model simply fooled? A search that optimizes a score can learn to ple
   <button class="game-next" type="button" hidden>Next cartoon</button>
 </div>
 <script src="{{ '/assets/js/game.js' | relative_url }}"></script>
+
+<p class="rights">The cartoons on this page come from the New Yorker Caption Contest dataset (<a href="https://arxiv.org/abs/2406.10522">Zhang et al., 2024</a>; <a href="https://arxiv.org/abs/2209.06293">Hessel et al., 2023</a>). They are © their artists and The New Yorker / Condé Nast, and are shown only for non-commercial teaching and research, as part of an EPFL course project. All rights remain with their owners.</p>
 
