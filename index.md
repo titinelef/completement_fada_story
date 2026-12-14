@@ -4,7 +4,7 @@ layout: default
 
 <p class="rubric">The Opening</p>
 
-## One week, 9,250 people tried to be funny. Five of them had the same joke. {#intro}
+## One week, 9,250 captions. Four of the top five made the same joke. {#intro}
 
 <p class="deck">What eight years of crowd votes say about humor.</p>
 <p class="byline">By Team completementfADA</p>
