@@ -208,7 +208,7 @@ Over the 33 cartoons, the first attempts of the AI are about as funny as an aver
   <p class="caption">Funniness of AI captions as judged by our model, compared with the human captions of the same cartoon (0 = average human caption).</p>
 </div>
 
-<p class="rubric">Department of Corrections</p>
+<p class="rubric">A Critic at Large</p>
 
 ## Our Model Was Wrong {#corrections}
 
