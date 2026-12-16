@@ -6,6 +6,11 @@ layout: default
 
 ## A Crowd at the Window {#intro}
 
+<div class="notices">
+  <aside class="notice notice-left"><p class="notice-title">Weather</p><p>“I thought partly cloudy with a chance of rage was a typo.”</p><p class="notice-source">Contest 757, ranked 1st</p></aside>
+  <aside class="notice notice-right"><p class="notice-title">For Rent</p><p>“The AirBnB listing did say it was close to dining options.”</p><p class="notice-source">Contest 577, ranked 12th</p></aside>
+</div>
+
 <p class="deck">What eight years of crowd votes say about humor.</p>
 <p class="byline">By Team completementfADA</p>
 
@@ -14,6 +19,14 @@ layout: default
 <div class="cartoon">
   <img src="{{ '/assets/cartoons/691.jpg' | relative_url }}" alt="The cartoon of contest 691: a crowd of snowmen at the window of a living room">
   <p class="cartoon-credit">Contest 691 · © The New Yorker / Condé Nast</p>
+</div>
+
+<div class="vote" id="vote" hidden>
+  <p class="vote-question">Before you read on: which caption is the funniest?</p>
+  <button type="button" aria-pressed="false" data-who="Our model would be proud of you.">“We’re not snowed in; we’re the ones being snowed on.”</button>
+  <button type="button" aria-pressed="false" data-who="You agree with the editors.">“Great, now they all want a scarf.”</button>
+  <button type="button" aria-pressed="false" data-who="You agree with the crowd.">“See? Now they ALL want scarves.”</button>
+  <p class="vote-message" aria-live="polite"></p>
 </div>
 
 <p class="lede">Then other readers voted on each caption: funny, somewhat funny, or not funny. Here are the five best captions, ranked by the crowd.</p>
@@ -46,6 +59,11 @@ Over eight years, the contest has collected more than 2 million captions and alm
 <p class="rubric">A Reporter at Large</p>
 
 ## When the News Comes In {#part-2}
+
+<div class="notices">
+  <aside class="notice notice-left"><p class="notice-title">Health</p><p>“Publicly, we’re still saying there are no side effects.”</p><p class="notice-source">Contest 684, ranked 1st</p></aside>
+  <aside class="notice notice-right"><p class="notice-title">Elections</p><p>“Sorry, I know you just fell asleep, but they demand a recount.”</p><p class="notice-source">Contest 733, ranked 33rd</p></aside>
+</div>
 
 <p class="deck">The pandemic made readers write. Politics made them argue.</p>
 
@@ -114,11 +132,74 @@ The news sets the mood of the contest. But inside one contest, everyone faces th
 
 ## Same Joke, Different Fate {#part-1}
 
+<div class="notices">
+  <aside class="notice notice-left"><p class="notice-title">The Arts</p><p>“It’s like a New Yorker cartoon. You have to pretend to get it.”</p><p class="notice-source">Contest 894, ranked 2nd</p></aside>
+  <aside class="notice notice-right"><p class="notice-title">Restaurants</p><p>“Welcome back. The Chef enjoyed reading your pithy critique on Yelp.”</p><p class="notice-source">Contest 627, ranked 6th</p></aside>
+</div>
+
 <p class="deck">Simple rules can spot a weak caption. They cannot find the winner.</p>
 
 <div class="columns" markdown="1">
 
-Back to the snowmen. The winning caption was "See? Now they ALL want scarves." Other readers had the same idea. "I told you - make a scarf for one of them, they'd all want one." finished 27th. "I told you, if you made a scarf for one of them, they'd all want one." finished 77th. Same joke, other words, other ranks.
+Back to the snowmen. The winning caption was "See? Now they ALL want scarves." Other readers had the same idea. Did the crowd like their captions too?
+
+</div>
+
+<div class="crowd" id="crowd" data-captions="{{ '/assets/story/crowd.json' | relative_url }}" data-cartoon="{{ '/assets/cartoons/691.jpg' | relative_url }}">
+  <div class="crowd-frame">
+    <div class="crowd-head"><span>Contest 691</span><span>7,963 captions</span></div>
+    <div class="crowd-body">
+      <div class="crowd-plot">
+        <canvas role="img" aria-label="A moving picture made of 7,963 dots, one per caption. The dots print the cartoon of the snowmen, then line up from the best score to the lowest. The 45 versions of the scarf joke are spread from rank 1 to rank 6,752."></canvas>
+        <div class="crowd-tag"><b></b><i></i></div>
+        <div class="crowd-tag"><b></b><i></i></div>
+        <div class="crowd-tag"><b></b><i></i></div>
+        <div class="crowd-tag crowd-tip"><b></b><i></i></div>
+      </div>
+      <div class="crowd-side">
+        <div class="crowd-step">
+          <h3>Look closer.</h3>
+          <p>This picture is made of 7,963 dots. Each dot is a caption that a reader sent.</p>
+        </div>
+        <div class="crowd-step">
+          <h3>Then the crowd voted.</h3>
+          <p>The captions line up, from the best score to the lowest. The bigger the dot, the better the score.</p>
+          <p>In <mark>red</mark>, the crowd's five favourites.</p>
+        </div>
+        <div class="crowd-step">
+          <h3><mark>375</mark> mention a scarf.</h3>
+          <p>They are everywhere, from the headlines to the small print.</p>
+        </div>
+        <div class="crowd-step">
+          <h3><mark>45</mark> tell the same joke.</h3>
+          <p>Now they all want one. One version finished 1st. Another finished 6,752nd.</p>
+          <p>Same joke, other words, other fate.</p>
+        </div>
+        <div class="crowd-step">
+          <h3>And the editors?</h3>
+          <p>They picked a scarf joke too, but another version. The crowd had ranked it <mark>86th</mark>.</p>
+        </div>
+      </div>
+    </div>
+    <div class="crowd-controls">
+      <button class="crowd-toggle" type="button">Pause</button>
+      <div class="crowd-picks">
+        <button class="crowd-pick" type="button" aria-label="Step 1: the picture">1</button>
+        <button class="crowd-pick" type="button" aria-label="Step 2: the vote">2</button>
+        <button class="crowd-pick" type="button" aria-label="Step 3: the scarves">3</button>
+        <button class="crowd-pick" type="button" aria-label="Step 4: the same joke">4</button>
+        <button class="crowd-pick" type="button" aria-label="Step 5: the editors">5</button>
+      </div>
+    </div>
+  </div>
+  <p class="caption">The captions of contest 691. Point at a dot, or tap it, to read it. Most of them received fewer than 100 votes, so their exact rank is uncertain. "The same joke": the caption mentions a scarf and says that "they all want" one, or close to it.</p>
+  <details class="crowd-versions"><summary>Read the 45 versions</summary>
+    <table><thead><tr><th>Rank</th><th>Caption</th><th>Votes</th></tr></thead><tbody></tbody></table>
+  </details>
+</div>
+<script defer src="{{ '/assets/js/crowd.js' | relative_url }}"></script>
+
+<div class="columns" markdown="1">
 
 So what makes a caption win? Do typos cost points? Does length matter? We checked on 2.1 million captions. We only compared captions written for the same cartoon.
 
@@ -143,7 +224,7 @@ But all the features in the figure explain only 1.5% of the differences between 
 TODO Part 1, when the labels are ready: one paragraph on who speaks (section E.3) and one on the complexity of the cartoon (section E.4).
 {% endcomment %}
 
-<p class="pullquote">The editors also picked a scarf joke. The crowd had ranked it 86th.</p>
+<p class="pullquote">The crowd ranked it 86th. Then it won the final public vote.</p>
 
 <div class="columns" markdown="1">
 
@@ -168,6 +249,11 @@ So the length and the punctuation do not tell us who wins. Even the editors and 
 <p class="rubric">Profiles</p>
 
 ## The Machine That Wanted to Be Funny {#part-3}
+
+<div class="notices">
+  <aside class="notice notice-left"><p class="notice-title">Technology</p><p>“I would recommend skipping the latest software update.”</p><p class="notice-source">Contest 877, ranked 11th</p></aside>
+  <aside class="notice notice-right"><p class="notice-title">Help Wanted</p><p>“However, the 130 years of experience on your resume is admirable.”</p><p class="notice-source">Contest 762, ranked 12th</p></aside>
+</div>
 
 <p class="deck">Four AI models try to win the contest.</p>
 
@@ -212,6 +298,11 @@ Over the 33 cartoons, the first attempts of the AI are about as funny as an aver
 
 ## Our Model Was Wrong {#corrections}
 
+<div class="notices">
+  <aside class="notice notice-left"><p class="notice-title">Legal Notices</p><p>“If they come in peace, why did they bring their attorney?”</p><p class="notice-source">Contest 794, ranked 11th</p></aside>
+  <aside class="notice notice-right"><p class="notice-title">Sports</p><p>“Sir, this is the Met. The Mets are down the street.”</p><p class="notice-source">Contest 742, ranked 1st</p></aside>
+</div>
+
 <p class="deck">We judged the captions ourselves.</p>
 
 <div class="columns" markdown="1">
@@ -241,7 +332,19 @@ We are only five judges, and we know the project. Other people could choose diff
 
 ## So, who gets the last laugh? {#conclusion}
 
+<div class="notices">
+  <aside class="notice notice-left"><p class="notice-title">Horoscope</p><p>“Your horoscope says that something weighty will befall you.”</p><p class="notice-source">Contest 530, ranked 137th</p></aside>
+  <aside class="notice notice-right"><p class="notice-title">Obituaries</p><p>“His last words were ‘I hope this goes straight to her hips.’”</p><p class="notice-source">Contest 795, ranked 1st</p></aside>
+</div>
+
 <p class="deck">For now, the humans.</p>
+
+<dl class="judges">
+  <div><dt>The crowd</dt><dd>“See? Now they ALL want scarves.”</dd></div>
+  <div><dt>The editors</dt><dd>“Great, now they all want a scarf.”</dd></div>
+  <div><dt>Our model</dt><dd>“We’re not snowed in; we’re the ones being snowed on.”</dd></div>
+  <div class="judges-you" id="vote-you" hidden><dt>You</dt><dd></dd></div>
+</dl>
 
 <div class="columns" markdown="1">
 
@@ -286,6 +389,8 @@ So the last laugh goes to the readers. It is a small laugh, though. In 6 contest
   <p class="newsbreak-source">Sent to 49 contests</p>
   <p class="newsbreak-comment">Still no hoagie.</p>
 </aside>
+
+<p class="rights notices-note">The notices in the margins are real captions, sent by readers to other contests.</p>
 
 <p class="rights">The cartoons on this page come from the New Yorker Caption Contest dataset (<a href="https://arxiv.org/abs/2406.10522">Zhang et al., 2024</a>; <a href="https://arxiv.org/abs/2209.06293">Hessel et al., 2023</a>). They are © their artists and The New Yorker / Condé Nast, and are shown only for non-commercial teaching and research, as part of an EPFL course project. All rights remain with their owners.</p>
 
