@@ -5,16 +5,64 @@
 // Without JavaScript or data, the page shows the text of the steps and nothing else.
 (function () {
   // ---------- The reader's vote ----------
-  const vote = document.getElementById("vote"), you = document.getElementById("vote-you");
-  if (vote && you) {
-    const buttons = Array.from(vote.querySelectorAll("button"));
-    vote.hidden = false;
-    buttons.forEach((button) => button.addEventListener("click", () => {
-      buttons.forEach((other) => other.setAttribute("aria-pressed", String(other === button)));
-      vote.querySelector(".vote-message").textContent = "Noted. We will come back to it at the end.";
-      you.querySelector("dd").textContent = button.textContent + " " + button.dataset.who;
-      you.hidden = false;
-    }));
+  // Five captions, three buttons each. The votes of the crowd appear when all five have an answer, or with "skip".
+  const ballot = document.getElementById("ballot"), you = document.getElementById("vote-you");
+  if (ballot && you) {
+    const items = Array.from(ballot.querySelectorAll("li")), message = ballot.querySelector(".vote-message"), skip = ballot.querySelector(".ballot-skip");
+    const words = { no: "not funny", some: "somewhat funny", yes: "funny" };
+    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const wait = (time) => new Promise((done) => setTimeout(done, calm ? 0 : time));
+    // The captions glide together to their place in the crowd's ranking, the best one on top.
+    const rank = () => {
+      const from = items.map((item) => item.getBoundingClientRect().top);
+      items.sort((a, b) => a.dataset.rank - b.dataset.rank).forEach((item, i) => { item.style.zIndex = items.length - i; });
+      const before = new Map(Array.from(ballot.querySelectorAll("li")).map((item, i) => [item, from[i]]));
+      ballot.querySelector("ol").append(...items);
+      if (calm) return;
+      items.forEach((item) => item.animate(
+        [{ transform: `translateY(${before.get(item) - item.getBoundingClientRect().top}px)` }, { transform: "none" }],
+        { duration: 1700, easing: "cubic-bezier(.45, .05, .25, 1)" }));
+    };
+    const voted = () => items.filter((item) => item.dataset.mine);
+    let done = false;
+    const reveal = async () => {                          // first the captions move, then the votes appear, the winner last
+      if (done) return;
+      done = true;
+      const mine = voted();
+      mine.forEach((item) => { item.querySelector(".ballot-mine").textContent = " · you said " + words[item.dataset.mine]; });
+      ballot.querySelector(".vote-question").textContent = "The crowd’s ranking";
+      skip.style.visibility = "hidden";
+      message.textContent = "";
+      if (mine.length === items.length) {
+        const said = (place) => words[items.find((item) => item.dataset.rank === place).dataset.mine];
+        you.querySelector("dd").textContent = "The crowd’s favourite: " + said("1") + ". The editors’ choice: " + said("86") + ".";
+        you.hidden = false;
+      }
+      ballot.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
+      await wait(750);
+      rank();
+      await wait(2000);
+      for (const item of items.slice().reverse()) {
+        item.classList.add("is-shown");
+        if (!calm) item.querySelector(".split-bar").animate([{ clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0)" }], { duration: 1000, easing: "cubic-bezier(.3, 0, .2, 1)" });
+        await wait(420);
+      }
+      ballot.classList.add("is-ranked");
+      const same = mine.filter((item) => item.dataset.mine === item.dataset.most).length;
+      if (mine.length === items.length) message.textContent = "You gave the crowd’s most common answer for " + same + " of the 5 captions.";
+    };
+    ballot.classList.add("is-open");
+    ballot.querySelectorAll("[hidden]").forEach((part) => { part.hidden = false; });
+    message.textContent = "Vote on all five to see the results.";
+    skip.addEventListener("click", reveal);
+    items.forEach((item) => item.querySelectorAll("button").forEach((button) => button.addEventListener("click", () => {
+      if (done) return;
+      item.dataset.mine = button.dataset.vote;
+      item.querySelectorAll("button").forEach((other) => other.setAttribute("aria-pressed", String(other === button)));
+      const left = items.length - voted().length;
+      if (left) message.textContent = left === 1 ? "One caption to go." : left + " captions to go.";
+      else reveal();
+    })));
   }
 
   // ---------- The moving picture ----------
@@ -24,7 +72,7 @@
   const canvas = find("canvas"), pen = canvas.getContext("2d"), tip = find(".crowd-tip"), toggle = find(".crowd-toggle");
   const tags = all(".crowd-tag"), steps = all(".crowd-step"), picks = all(".crowd-pick");
   const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const INK = "#111111", RED = "#c4231a", GREY = "#cbc7bb", PINK = "#e3a099";
+  const INK = "#111111", RED = "#8c3a45", GREY = "#cbc7bb", PINK = "#cfa3a8";
   const SECONDS = 6;                                // how long each step stays on the screen
   const EDITORS = 85, MARGIN = 14;                  // position of the editors' pick (86th), empty border in pixels
   const number = (n) => n.toLocaleString("en-US");
@@ -36,7 +84,7 @@
   let rows = [], flakes = [], picture = [], pitch = 0, ratio = 1, prints = [], spots = [], jokes = [];
   let width = 0, height = 0, scene = 0, elapsed = 0, playing = !still, visible = false, running = false;
   let last = 0, clock = 0, hover = -1;
-  let printed = 0, lined = 0, glow = [0, 0, 0, 0];  // progress (0 to 1): picture printed, dots lined up, then scarves, jokes, editors, top five
+  let printed = 0, lined = 0, glow = [0, 0, 0];  // progress (0 to 1): picture printed, dots lined up, then scarves, jokes, editors
 
   // The cartoon as printed dots: a tilted grid, as fine as possible with exactly one dot per caption.
   function engrave(image, count) {
@@ -135,7 +183,7 @@
   }
   function draw() {
     if (!spots.length) return;
-    const [scarves, same, editors, best] = glow;
+    const [scarves, same, editors] = glow;
     pen.clearRect(0, 0, width + 2 * MARGIN, height + 2 * MARGIN);
     for (let layer = 0; layer < 3; layer++) {       // the red dots last, so that nothing covers them
       rows.forEach((row, i) => {
@@ -148,7 +196,6 @@
         else dot(x, y, Math.max(r + scarves * 0.6, same * 4) + same * 0.7 * Math.sin(clock * 2.2 + i), RED, scarves);   // alive
       });
     }
-    if (best) for (let i = 0; i < 5; i++) { const [x, y, r] = where(i); dot(x, y, r, RED, best); }
     if (editors) ring(spots[EDITORS][0], spots[EDITORS][1], spots[EDITORS][2] + 4 + 14 * (1 - editors));
     if (hover >= 0) ring(spots[hover][0], spots[hover][1], spots[hover][2] + 4);
     pen.globalAlpha = 1;
@@ -157,7 +204,7 @@
   function frame(now) {
     const step = Math.max(0, Math.min(0.05, (now - last) / 1000));
     const toward = (value, target, speed) => (still ? target : value < target ? Math.min(target, value + step * speed) : Math.max(target, value - step * speed));
-    const line = scene > 0 ? 1 : 0, lights = [scene > 1, scene > 2, scene > 3, scene === 1].map(Number);
+    const line = scene > 0 ? 1 : 0, lights = [scene > 1, scene > 2, scene > 3].map(Number);
     last = now;
     if (!still) clock += step;
     printed = toward(printed, 1, 0.75);

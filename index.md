@@ -21,27 +21,62 @@ layout: default
   <p class="cartoon-credit">Contest 691 · © The New Yorker / Condé Nast</p>
 </div>
 
-<div class="vote" id="vote" hidden>
-  <p class="vote-question">Before you read on: which caption is the funniest?</p>
-  <button type="button" aria-pressed="false" data-who="Our model would be proud of you.">“We’re not snowed in; we’re the ones being snowed on.”</button>
-  <button type="button" aria-pressed="false" data-who="You agree with the editors.">“Great, now they all want a scarf.”</button>
-  <button type="button" aria-pressed="false" data-who="You agree with the crowd.">“See? Now they ALL want scarves.”</button>
+<p class="lede">Then other readers voted on each caption: funny, somewhat funny, or not funny. Now it is your turn. Here are five of the captions.</p>
+
+<div class="ballot" id="ballot">
+  <p class="vote-question" hidden>What do you think of each one?</p>
+  <ol>
+    <li data-most="no" data-rank="269">
+      <p class="split-caption">“I guess I shouldn’t have bragged about our walk-in freezer.”</p>
+      <div class="ballot-row">
+        <div class="ballot-buttons" hidden><button type="button" aria-pressed="false" data-vote="no">not funny</button><button type="button" aria-pressed="false" data-vote="some">somewhat funny</button><button type="button" aria-pressed="false" data-vote="yes">funny</button></div>
+        <div class="split-bar"><span class="split-no" style="width: 71%">71%</span><span class="split-some" style="width: 21%">21%</span><span class="split-yes" style="width: 8%">8%</span></div>
+      </div>
+      <p class="ballot-rank">Ranked 269th · 333 votes<span class="ballot-mine"></span></p>
+    </li>
+    <li data-most="some" data-rank="2">
+      <p class="split-caption">“…because no one is paying any attention to our northern border.”</p>
+      <div class="ballot-row">
+        <div class="ballot-buttons" hidden><button type="button" aria-pressed="false" data-vote="no">not funny</button><button type="button" aria-pressed="false" data-vote="some">somewhat funny</button><button type="button" aria-pressed="false" data-vote="yes">funny</button></div>
+        <div class="split-bar"><span class="split-no" style="width: 30%">30%</span><span class="split-some" style="width: 37%">37%</span><span class="split-yes" style="width: 33%">33%</span></div>
+      </div>
+      <p class="ballot-rank">Ranked 2nd · 7,717 votes<span class="ballot-mine"></span></p>
+    </li>
+    <li data-most="no" data-rank="86">
+      <p class="split-caption">“Great, now they all want a scarf.”</p>
+      <div class="ballot-row">
+        <div class="ballot-buttons" hidden><button type="button" aria-pressed="false" data-vote="no">not funny</button><button type="button" aria-pressed="false" data-vote="some">somewhat funny</button><button type="button" aria-pressed="false" data-vote="yes">funny</button></div>
+        <div class="split-bar"><span class="split-no" style="width: 59%">59%</span><span class="split-some" style="width: 30%">30%</span><span class="split-yes" style="width: 11%">11%</span></div>
+      </div>
+      <p class="ballot-rank">Ranked 86th · 1,456 votes<span class="ballot-mine"></span></p>
+    </li>
+    <li data-most="no" data-rank="5376">
+      <p class="split-caption">“Wait them out and they will just melt away.”</p>
+      <div class="ballot-row">
+        <div class="ballot-buttons" hidden><button type="button" aria-pressed="false" data-vote="no">not funny</button><button type="button" aria-pressed="false" data-vote="some">somewhat funny</button><button type="button" aria-pressed="false" data-vote="yes">funny</button></div>
+        <div class="split-bar"><span class="split-no" style="width: 90%">90%</span><span class="split-some" style="width: 10%">10%</span></div>
+      </div>
+      <p class="ballot-rank">Ranked 5,376th · 62 votes<span class="ballot-mine"></span></p>
+    </li>
+    <li data-most="some" data-rank="1">
+      <p class="split-caption">“See? Now they ALL want scarves.”</p>
+      <div class="ballot-row">
+        <div class="ballot-buttons" hidden><button type="button" aria-pressed="false" data-vote="no">not funny</button><button type="button" aria-pressed="false" data-vote="some">somewhat funny</button><button type="button" aria-pressed="false" data-vote="yes">funny</button></div>
+        <div class="split-bar"><span class="split-no" style="width: 21%">21%</span><span class="split-some" style="width: 42%">42%</span><span class="split-yes" style="width: 36%">36%</span></div>
+      </div>
+      <p class="ballot-rank"><b>The crowd’s favourite</b>, ranked 1st · 4,202 votes<span class="ballot-mine"></span></p>
+    </li>
+  </ol>
+  <p class="split-key"><span class="split-no"></span>not funny <span class="split-some"></span>somewhat funny <span class="split-yes"></span>funny</p>
   <p class="vote-message" aria-live="polite"></p>
+  <button class="ballot-skip" type="button" hidden>Skip the vote, show the results</button>
 </div>
-
-<p class="lede">Then other readers voted on each caption: funny, somewhat funny, or not funny. Here are the five best captions, ranked by the crowd.</p>
-
-<ol class="top-captions">
-  <li>"See? Now they ALL want scarves."<span class="score">score 2.15</span></li>
-  <li>"…because no one is paying any attention to our northern border."<span class="score">score 2.03</span></li>
-  <li>"Why yes, I did accidentally back over our snowman. Why do you ask?"<span class="score">score 1.99</span></li>
-  <li>"Invite them in if you want to get rid of them."<span class="score">score 1.96</span></li>
-  <li>"I listed our freezer on Airbnb."<span class="score">score 1.95</span></li>
-</ol>
 
 <div class="columns" markdown="1">
 
-Even the winner did not convince everyone: 900 readers voted "not funny". This is normal. In 6 contests out of 10, the most common vote for the winning caption is "not funny".
+The crowd had its favourite: "See? Now they ALL want scarves." We will follow it through this story. Yet even the favourite did not convince everyone. It received 4,202 votes. Of these, 900 were "not funny". That is about one in five.
+
+And this is a good result. In 6 contests out of 10, the most common vote for the crowd's favourite is "not funny".
 
 So who decides what is funny? The crowd votes. The editors of the magazine pick the finalists. And now, machines write captions too.
 
@@ -52,7 +87,7 @@ Over eight years, the contest has collected more than 2 million captions and alm
 
 <aside class="newsbreak">
   <p>“Test caption but not a funny caption”</p>
-  <p class="newsbreak-source">Contest 877</p>
+  <p class="newsbreak-source">A real entry, sent to contest 877</p>
   <p class="newsbreak-comment">It beat 1,906 other captions.</p>
 </aside>
 
@@ -69,55 +104,84 @@ Over eight years, the contest has collected more than 2 million captions and alm
 
 <div class="columns" markdown="1">
 
-The snowmen arrived in the week before Christmas. Readers noticed the season. Of the 7,963 captions, 1,305 mention snow or a snowman, and 207 mention Christmas or Santa. Three months later, the pandemic began. We looked at eight years of contests to see how the outside world gets in.
+The snowmen arrived in the week before Christmas. Readers noticed the season. Of the 7,963 captions, 1,305 mention snow or a snowman. And 207 mention Christmas or Santa. Three months later, the pandemic began. How does the outside world get into the contest? We looked at eight years of captions.
 
-When the pandemic hit, readers started writing. In the 26 weeks after the WHO declared COVID-19 a pandemic, contests received 48% more captions than in the 26 weeks before, and the median went from about 5,200 to about 8,400 captions per contest. It is the largest change we see in eight years, although with few comparison dates we cannot fully rule out chance. No other event, not the elections and not ChatGPT, changed how many people took part.
+When the pandemic hit, readers started writing. Before it, a typical contest received about 5,000 captions. In the six months after, it received about 7,500. That is 48% more. It is the largest change we see in eight years. But we have few dates to compare it with. So we cannot fully rule out chance.
+
+No other event changed how many people took part. Not the elections. Not ChatGPT.
 
 </div>
 
 <div class="figure">
-  <iframe style="height: 480px" src="{{ '/assets/plots/part2_participation.html' | relative_url }}"></iframe>
-  <p class="caption">Captions submitted to each contest. Hover a dot to see the contest.</p>
+  <iframe scrolling="no" style="height: 496px" src="{{ '/assets/plots/part2_participation.html' | relative_url }}"></iframe>
+  <p class="caption">Captions submitted to each contest. The line is the median over 26 weeks. Press the button, or the red label, to zoom in on the pandemic: 26 weeks before and 26 weeks after March 11, 2020.</p>
 </div>
 
 <div class="columns" markdown="1">
 
-What readers joke about follows the news, with a delay. COVID captions follow Google searches for the virus, but outlast them. AI captions follow searches for ChatGPT about three months behind. Political captions, on the other hand, follow the president rather than the vote: they peak at Trump's inauguration in January 2017, not on election day.
+The new captions were not all about the virus. In the six months after March 11, 2020, no contest had more than 10% of its captions about it.
+
+Did the jokes come before the Google searches, or after? After. Searches for the virus peaked in March 2020. The jokes peaked in May. Then the searches fell fast. The jokes stayed for more than a year.
+
+AI followed the same order. Searches jumped in December 2022, just after the release of ChatGPT. The jokes took off in the spring of 2023. But this time the searches stayed high. The jokes came and went.
+
+Politics has its own clock. Political captions peak at Trump's inauguration in January 2017, not on election day.
 
 </div>
 
 <p class="pullquote">People stopped searching for the virus long before they stopped joking about masks, Zoom and vaccines.</p>
 
 <div class="figure">
-  <iframe style="height: 780px" src="{{ '/assets/plots/part2_trends.html' | relative_url }}"></iframe>
-  <p class="caption">Share of captions about each subject and Google searches for it, both as a percentage of their busiest month.</p>
+  <iframe scrolling="no" style="height: 600px" src="{{ '/assets/plots/part2_trends.html' | relative_url }}"></iframe>
+  <p class="caption">Share of captions about each subject and Google searches for it, month by month, as a percentage of their own peak. The dashed line is the month of the event. Cartoons that are themselves about the subject are left out.</p>
 </div>
 
 <div class="columns" markdown="1">
 
-The calendar gets into the captions too. Christmas is mentioned 13 times more often in December than in other months, and readers make Christmas, New Year, Valentine's Day and Halloween jokes even on cartoons that have nothing to do with the holiday. Snow, on the other hand, only appears when the editors publish a winter cartoon. And the crowd is a little kinder in spring: raters give more "funny" votes in April than in any other month.
+The calendar gets into the captions too. Christmas is mentioned 13 times more often in December than in other months. Readers do not need a Christmas cartoon for that. The same goes for New Year, Valentine's Day and Halloween. Snow is different. It only appears when the editors publish a winter cartoon.
+
+The crowd is also a little kinder in spring. April gets more "funny" votes than any other month.
 
 </div>
 
 <div class="figure">
-  <iframe style="height: 460px" src="{{ '/assets/plots/part2_seasons.html' | relative_url }}"></iframe>
-  <p class="caption">How often captions mention each seasonal subject, compared with an average month. The p-value is computed without the cartoons about the subject.</p>
+  <iframe scrolling="no" style="height: 448px" src="{{ '/assets/plots/part2_seasons.html' | relative_url }}"></iframe>
+  <p class="caption">How often captions mention each seasonal subject, compared with an average month. The darker the square, the more often. The top group stays seasonal when we leave out the cartoons about the subject.</p>
 </div>
 
 <div class="columns" markdown="1">
 
-Some jokes split the room. A caption is divisive when it gets many "funny" and many "not funny" votes at once. Jokes about the contest itself divide the crowd the most. Politics comes next: captions about Trump, immigration, vaccines or "fake news" get more extreme votes than captions of similar score. Everyday situations, like getting lost or cutting in line, are the least divisive: readers agree on what is funny. Politics is also a gamble: political captions land more often in the top 5% of their contest, but also in the bottom 5%.
+Some jokes split the room. These two captions were written for the same cartoon, and they got the same score.
+
+</div>
+
+<div class="split">
+  <p class="split-caption">“I met them at a Trump rally”</p>
+  <div class="split-bar"><span class="split-no" style="width: 51%">51%</span><span class="split-some" style="width: 26%">26%</span><span class="split-yes" style="width: 23%">23%</span></div>
+  <p class="split-caption">“They can reach places I can’t.”</p>
+  <div class="split-bar"><span class="split-no" style="width: 44%">44%</span><span class="split-some" style="width: 40%">40%</span><span class="split-yes" style="width: 16%">16%</span></div>
+  <p class="split-key"><span class="split-no"></span>not funny <span class="split-some"></span>somewhat funny <span class="split-yes"></span>funny</p>
+  <p class="caption">Votes for two captions of contest 671. Both have a score of 1.72.</p>
+</div>
+
+<div class="columns" markdown="1">
+
+The first one is divisive. It gets more "funny" votes, but also more "not funny" votes.
+
+Jokes about the contest itself divide the crowd the most. Politics comes next. Think of Trump, immigration, vaccines or "fake news". Everyday situations divide the least. Think of getting lost, or cutting in line.
+
+Politics is also a gamble. Political captions land more often in the top 5% of their contest. They also land more often in the bottom 5%.
 
 </div>
 
 <div class="figure">
-  <iframe style="height: 680px" src="{{ '/assets/plots/part2_polarization.html' | relative_url }}"></iframe>
-  <p class="caption">The most and least divisive topics found by BERTopic, with 95% intervals.</p>
+  <iframe scrolling="no" style="height: 450px" src="{{ '/assets/plots/part2_polarization.html' | relative_url }}"></iframe>
+  <p class="caption">The six most divisive topics and the four least divisive ones, among those with a clear difference. Extreme votes are “funny” and “not funny”, compared with captions of similar score. The topics were found by a model (BERTopic). The lines are 95% intervals.</p>
 </div>
 
 <div class="columns" markdown="1">
 
-The news sets the mood of the contest. But inside one contest, everyone faces the same cartoon in the same week. So why does one caption beat all the others?
+The news comes and goes. But inside one contest, everyone faces the same cartoon in the same week. So why does one caption beat all the others?
 {: .end}
 
 </div>
@@ -141,7 +205,7 @@ The news sets the mood of the contest. But inside one contest, everyone faces th
 
 <div class="columns" markdown="1">
 
-Back to the snowmen. The winning caption was "See? Now they ALL want scarves." Other readers had the same idea. Did the crowd like their captions too?
+Back to the snowmen. The crowd's favourite was "See? Now they ALL want scarves." Other readers had the same idea. Did the crowd like their captions too?
 
 </div>
 
@@ -164,7 +228,6 @@ Back to the snowmen. The winning caption was "See? Now they ALL want scarves." O
         <div class="crowd-step">
           <h3>Then the crowd voted.</h3>
           <p>The captions line up, from the best score to the lowest. The bigger the dot, the better the score.</p>
-          <p>In <mark>red</mark>, the crowd's five favourites.</p>
         </div>
         <div class="crowd-step">
           <h3><mark>375</mark> mention a scarf.</h3>
@@ -209,7 +272,7 @@ Captions with a typo or an unknown word score the lowest. Captions of 17 words o
 
 <div class="figure">
   <iframe scrolling="no" style="height: 540px" src="{{ '/assets/plots/part1_features.html' | relative_url }}"></iframe>
-  <p class="caption">Difference in score for captions with each feature, with 95% intervals. Lengths are compared with captions of 4 to 7 words.</p>
+  <p class="caption">Difference in score for captions with each feature, for the same cartoon, with 95% intervals. Lengths are compared with captions of 4 to 7 words.</p>
 </div>
 
 <div class="columns" markdown="1">
@@ -228,7 +291,7 @@ TODO Part 1, when the labels are ready: one paragraph on who speaks (section E.3
 
 <div class="columns" markdown="1">
 
-The crowd does not choose the winner alone. First, the editors of the magazine pick three finalists. For the snowmen, they did pick a scarf joke. But not the crowd's favourite. They chose "Great, now they all want a scarf." The crowd had ranked it 86th. Their two other picks were ranked 4th and 134th.
+The crowd does not choose the winner alone. First, the editors of the magazine pick three finalists. For the snowmen, they did pick a scarf joke. But not the crowd's favourite. They chose "Great, now they all want a scarf." The crowd had ranked it 86th. Their two other picks were ranked 4th and 134th. Then the public voted on the three finalists. The editors' scarf joke won the contest.
 
 This is common. The crowd's favourite is a finalist in only 13% of the contests. But the editors do not pick bad captions. Half of their finalists are in the crowd's top 23, out of thousands of captions.
 
@@ -290,8 +353,8 @@ Over the 33 cartoons, the first attempts of the AI are about as funny as an aver
 </div>
 
 <div class="figure">
-  <iframe style="height: 480px" src="{{ '/assets/plots/part3_search.html' | relative_url }}"></iframe>
-  <p class="caption">Funniness of AI captions as judged by our model, compared with the human captions of the same cartoon (0 = average human caption).</p>
+  <iframe scrolling="no" style="height: 480px" src="{{ '/assets/plots/part3_search.html' | relative_url }}"></iframe>
+  <p class="caption">Funniness of AI captions as judged by our model, compared with the human captions of the same cartoon. 0 is the average human caption.</p>
 </div>
 
 <p class="rubric">A Critic at Large</p>
@@ -342,21 +405,21 @@ We are only five judges, and we know the project. Other people could choose diff
 <dl class="judges">
   <div><dt>The crowd</dt><dd>“See? Now they ALL want scarves.”</dd></div>
   <div><dt>The editors</dt><dd>“Great, now they all want a scarf.”</dd></div>
-  <div><dt>Our model</dt><dd>“We’re not snowed in; we’re the ones being snowed on.”</dd></div>
+  <div><dt>Our model</dt><dd>“We’re not snowed in; we’re the ones being snowed on.” <span class="judges-note">Written by an AI.</span></dd></div>
   <div class="judges-you" id="vote-you" hidden><dt>You</dt><dd></dd></div>
 </dl>
 
 <div class="columns" markdown="1">
 
-Back to the window. Thousands of readers looked at the same snowmen. The crowd chose a scarf joke. The editors chose a scarf joke too, but in other words. Our model liked the AI's captions. We preferred the humans.
+Back to the window. Everyone looked at the same snowmen. But the crowd, the editors and our model each chose a different caption. The crowd and the editors liked the same joke, but not the same words. Our model liked the captions of the AI. When we judged them ourselves, we preferred the humans.
 
-Does the news change what we laugh at? Only a little. After the pandemic began, contests received 48% more captions. But most news comes and goes in a few months. And 98% of the captions mention none of the news subjects we followed.
+Does the news change what we laugh at? Only a little. When the pandemic began, readers wrote more. They also joked about the virus. But 98% of all the captions mention none of the news subjects we followed.
 
 What makes a caption win? We still do not know. Typos, long captions and exclamation marks go with lower scores. But these simple rules explain only 1.5% of the differences.
 
-Can a machine be funny? Sometimes. But most of the time, we preferred the human.
+Can a machine be funny? Sometimes. We chose its caption 47 times out of 251.
 
-So the last laugh goes to the readers. It is a small laugh, though. In 6 contests out of 10, the most common vote for the winning caption is still "not funny".
+So the last laugh goes to the readers. It is a small laugh, though. In 6 contests out of 10, the most common vote for the crowd's favourite is still "not funny".
 {: .end}
 
 </div>
