@@ -260,11 +260,11 @@ Back to the snowmen. The crowd's favorite was "See? Now they ALL want scarves." 
 
 What makes the crowd like a caption? Do typos hurt? Does length matter? We checked 2.1 million captions, comparing each only with others written for the same cartoon. Twelve simple rules turn out to explain almost nothing.
 
-We looked at twelve simple features. Four are lengths. Four are punctuation marks. Two are the words *I* and *you*. The last two are rare words, and words that our word list does not know. For each one, we asked the same question. Does a caption with this feature score higher or lower than the others of its contest?
+We looked at twelve simple features. Four are lengths. Four are punctuation marks. Two are the words *I* and *you*. The last two are rare words, and words that our word list does not know. For each one, we asked the same question. Does a caption with this feature earn a higher or lower rating than the others of its contest?
 
 We count the answer in steps. One step is the typical distance between a caption's score and the average of its contest (one standard deviation).
 
-Captions with an unknown word (whether a typo, a name, or wordplay) score the lowest, losing about a quarter of a step. Captions of 17 words or more suffer the same loss, followed by captions with an exclamation mark (about a fifth) and rare words (about a tenth).
+Captions with an unknown word (whether a typo, a name, or wordplay) receive the lowest ratings, losing about a quarter of a step. Captions of 17 words or more suffer the same loss, followed by captions with an exclamation mark (about a fifth) and rare words (about a tenth).
 
 </div>
 
@@ -279,7 +279,7 @@ Length has a sweet spot. Captions of 4 to 11 words do best. Captions of 1 to 3 w
 
 Captions that use "I" or "you" gain about 0.03 of a step. The em-dash makes no difference.
 
-Because the voting rules changed five times over the eight years, we reran the test in each of the six periods. Unknown words, long captions, and exclamation marks go with lower scores in all six. Only the size moves. For captions of 17 words or more, the loss goes from 0.16 to 0.38 of a step. Giving more weight to captions with more votes changes the numbers by less than 0.02.
+Because the voting rules changed five times over the eight years, we reran the test in each of the six periods. Unknown words, long captions, and exclamation marks go with lower scores in all six. Only the size of the effect changes. For captions of 17 words or more, the loss goes from 0.16 to 0.38 of a step. Giving more weight to captions with more votes changes the numbers by less than 0.02.
 
 </div>
 
@@ -293,9 +293,9 @@ None of these features cause a low score on their own. Deleting an exclamation m
 
 Should a caption say what is in the picture? For 216 contests, human annotators from an earlier study described each cartoon and explained what was odd about it. We checked whether captions reuse their words.
 
-Captions that name something in the scene score 0.07 of a step lower. About one caption in five does it. Maybe readers do not need to be told what they already see. We did not test this idea.
+Captions that name something in the scene average 0.07 of a step lower. About one caption in five does it. Maybe readers do not need to be told what they already see. We did not test this idea.
 
-Captions that name what is odd? We cannot say. They score 0.02 lower, but the real effect could be zero.
+Captions that name what is odd? We cannot say. They average 0.02 lower, but the real effect could be zero.
 
 </div>
 
