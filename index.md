@@ -100,7 +100,7 @@ Over eight years, the contest has collected more than 2 million captions and alm
 
 The snowmen arrived at Christmas, and readers noticed the season. Of the 7,963 captions, 1,305 mention snow or a snowman, and 207 mention Christmas or Santa. Three months later, a much larger outside event arrived with the pandemic. Across eight years of captions, real-world events reach the contest late and leave it slowly, and only the pandemic changed how many people took part.
 
-When the pandemic hit, more readers wrote in. A typical contest received about 5,000 captions before March 2020 and about 7,500 in the six months after, a 48% jump and the largest shift in eight years. Because we have few comparable events to measure it against, we cannot fully rule out chance.
+When the pandemic hit, more readers wrote in. A typical contest received about 5,000 captions before March 2020 and about 7,500 in the six months after, nearly half again as many and the largest shift in eight years. Because we have few comparable events to measure it against, we cannot fully rule out chance.
 
 Neither the elections nor the release of ChatGPT changed how many people took part.
 
@@ -108,7 +108,7 @@ Neither the elections nor the release of ChatGPT changed how many people took pa
 
 <div class="figure">
   <iframe scrolling="no" style="height: 496px" src="{{ '/assets/plots/part2_participation.html' | relative_url }}"></iframe>
-  <p class="caption">Captions submitted to each contest. The line is the median over 26 weeks. Press the button, or the red label, to zoom in on the 26 weeks before and after March 11, 2020.</p>
+  <p class="caption">Captions submitted to each contest. The line is the median over 26 weeks. Press the button, or the red label, to zoom in on the 26 weeks before and after March 11, 2020, when the WHO declared a pandemic.</p>
 </div>
 
 <div class="columns" markdown="1">
@@ -119,7 +119,7 @@ Did the jokes come before the Google searches, or after? After. Searches for the
 
 AI followed the same order. Searches jumped in December 2022, just after the release of ChatGPT. The jokes took off in the spring of 2023. But this time the searches stayed high. The jokes came and went.
 
-Politics has its own clock. Political captions peak at Trump's inauguration in January 2017, not on election day.
+Political jokes lag too. They peaked at Trump's inauguration in January 2017, two months after the election.
 
 </div>
 
@@ -318,7 +318,7 @@ The form of a caption tells us little. What it says about the drawing tells us l
 
 </div>
 
-<p class="pullquote">The crowd ranked it 86th. Then it won the final public vote.</p>
+<p class="pullquote">The crowd ranked the editors' scarf joke 86th. Then it won the contest.</p>
 
 <div class="columns" markdown="1">
 
@@ -418,7 +418,7 @@ The best human captions were not the only ones to win. Captions from the middle 
 
 And the evolutionary search? Our model loved it. We did not. Against the AI's simple first attempts, it got 33 wins, 34 losses and 32 ties. Against a plain search with the same 90 seconds, it lost 31 duels and won 15. The search pleased our model. It did not make us laugh more.
 
-Our model was a poor guide to our own taste. In each duel, it had a favorite caption. We chose that caption only 47% of the time.
+Our model was a poor guide to our own taste. In each duel, it had a favorite caption, yet we agreed with its pick less than half the time, no better than a coin flip.
 
 We are only five judges, and we know the project. Other people could choose differently.
 {: .end}
