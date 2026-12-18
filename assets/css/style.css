@@ -51,6 +51,10 @@ h3 { font-variant: small-caps; letter-spacing: .1em; font-weight: 400; font-size
 .cartoon p { font-style: italic; margin: 12px 0 0; }
 
 /* ---------- Opening: lede and the five best captions ---------- */
+.editors-note { max-width: 580px; margin: 0 auto 36px; padding: 12px 18px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+                font-size: .92rem; line-height: 1.6; color: var(--ink-soft); }
+.editors-note p { margin: 0; }
+.editors-note-label { font-variant: small-caps; letter-spacing: .12em; color: var(--ink); font-size: .82rem; margin-bottom: 4px !important; }
 .lede { font-size: 1.2rem; }
 .in-this-issue { display: none; }   /* the section links at the top already play this role */
 

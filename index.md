@@ -21,7 +21,7 @@ layout: default
   <p class="cartoon-credit">Contest 691 · © The New Yorker / Condé Nast</p>
 </div>
 
-<p class="lede">Every week, <em>The New Yorker</em> prints an uncaptioned cartoon and invites readers to write jokes. Thousands of people send captions, and other readers rate them online as “not funny”, “somewhat funny”, or “funny” (scored 1 to 3). From there, the magazine’s editors pick three finalists, and a final public vote chooses the winner. Now it’s your turn to join the crowd. Here are five captions from the snowmen contest.</p>
+<p class="lede">Then other readers voted on each caption: funny, somewhat funny, or not funny. Now it is your turn. Here are five of the captions.</p>
 
 <div class="ballot" id="ballot">
   <p class="vote-question" hidden>What do you think of each one?</p>
