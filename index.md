@@ -65,7 +65,7 @@ layout: default
         <div class="ballot-buttons" hidden><button type="button" aria-pressed="false" data-vote="no">not funny</button><button type="button" aria-pressed="false" data-vote="some">somewhat funny</button><button type="button" aria-pressed="false" data-vote="yes">funny</button></div>
         <div class="split-bar"><span class="split-no" style="width: 21%">21%</span><span class="split-some" style="width: 42%">42%</span><span class="split-yes" style="width: 36%">36%</span></div>
       </div>
-      <p class="ballot-rank"><b>The crowd’s favourite</b>, ranked 1st · 4,202 votes<span class="ballot-mine"></span></p>
+      <p class="ballot-rank"><b>The crowd’s favorite</b>, ranked 1st · 4,202 votes<span class="ballot-mine"></span></p>
     </li>
   </ol>
   <p class="vote-message" aria-live="polite"></p>
@@ -74,9 +74,9 @@ layout: default
 
 <div class="columns" markdown="1">
 
-The crowd had its favourite: "See? Now they ALL want scarves." We will come back to this cartoon, and to this caption, in each part of the story. Yet even the favourite did not convince everyone. It received 4,202 votes. Of these, 900 were "not funny". That is about one in five.
+The crowd had its favorite: "See? Now they ALL want scarves." We will come back to this cartoon, and to this caption, in each part of the story. Yet even the favorite did not convince everyone. It received 4,202 votes. Of these, 900 were "not funny". That is about one in five.
 
-And this is a good result. In 6 contests out of 10, the most common vote for the crowd's favourite is "not funny".
+And this is a good result. In 6 contests out of 10, the most common vote for the crowd's favorite is "not funny".
 
 Who decides what is funny? In this story, three judges answer. First, the crowd, who votes on every caption. Then the editors, who pick three finalists. Last, a machine, which writes captions and rates them.
 
@@ -199,7 +199,7 @@ The news comes and goes. But inside one contest, everyone faces the same cartoon
 
 <div class="columns" markdown="1">
 
-Back to the snowmen. The crowd's favourite was "See? Now they ALL want scarves." Other readers had the same idea. Did the crowd like their captions too?
+Back to the snowmen. The crowd's favorite was "See? Now they ALL want scarves." Other readers had the same idea. Did the crowd like their captions too?
 
 </div>
 
@@ -312,7 +312,7 @@ The two measures overlap. A caption close to the scene is often close to the odd
 
 Two warnings. Descriptions exist for only 216 contests, mostly early ones. And naming the right thing is not the same as being funny. Our measures see words and meaning. They do not see the joke.
 
-Who is speaking? A caption can be a line said by a character. Or it can be a comment from outside the picture. Four AI models labelled 2,124 captions. Then we labelled 100 of them by hand. We agreed with the models on only half of them. So we cannot answer this question.
+Who is speaking? A caption can be a line said by a character. Or it can be a comment from outside the picture. Four AI models labeled 2,124 captions. Then we labeled 100 of them by hand. We agreed with the models on only half of them. So we cannot answer this question.
 
 Do busy cartoons get funnier captions? We counted the characters and the objects in each cartoon. We found no link with the scores. All the correlations are below 0.1.
 
@@ -324,15 +324,15 @@ So the form of a caption tells us little. What it says about the drawing tells u
 
 <div class="columns" markdown="1">
 
-The crowd does not choose the winner alone. First, the editors of the magazine pick three finalists. For the snowmen, they did pick a scarf joke. But not the crowd's favourite. They chose "Great, now they all want a scarf." The crowd had ranked it 86th. Their two other picks were ranked 4th and 134th. Then the public voted on the three finalists. The editors' scarf joke won the contest.
+The crowd does not choose the winner alone. First, the editors of the magazine pick three finalists. For the snowmen, they did pick a scarf joke. But not the crowd's favorite. They chose "Great, now they all want a scarf." The crowd had ranked it 86th. Their two other picks were ranked 4th and 134th. Then the public voted on the three finalists. The editors' scarf joke won the contest.
 
-This is common. The crowd's favourite is a finalist in only 13% of the contests. But the editors do not pick bad captions. Half of their finalists are in the crowd's top 23, out of thousands of captions.
+This is common. The crowd's favorite is a finalist in only 13% of the contests. But the editors do not pick bad captions. Half of their finalists are in the crowd's top 23, out of thousands of captions.
 
 </div>
 
 <div class="figure">
   <iframe scrolling="no" style="height: 406px" src="{{ '/assets/plots/part1_finalists.html' | relative_url }}"></iframe>
-  <p class="caption">Crowd rank of 774 finalists from 269 contests. Rank 1 is the crowd's favourite. The groups do not have the same size.</p>
+  <p class="caption">Crowd rank of 774 finalists from 269 contests. Rank 1 is the crowd's favorite. The groups do not have the same size.</p>
 </div>
 
 <div class="columns" markdown="1">
@@ -420,7 +420,7 @@ The best human captions were not the only ones to win. Captions from the middle 
 
 And the evolutionary search? Our model loved it. We did not. Against the AI's simple first attempts, it got 33 wins, 34 losses and 32 ties. Against a plain search with the same 90 seconds, it lost 31 duels and won 15. The search pleased our model. It did not make us laugh more.
 
-Our model was a poor guide to our own taste. In each duel, it had a favourite caption. We chose that caption only 47% of the time.
+Our model was a poor guide to our own taste. In each duel, it had a favorite caption. We chose that caption only 47% of the time.
 
 We are only five judges, and we know the project. Other people could choose differently.
 {: .end}
@@ -455,7 +455,7 @@ What makes a caption win? We still do not know. Unknown words, long captions and
 
 Can a machine be funny? Sometimes. We chose its caption 47 times out of 251.
 
-So the last laugh goes to the readers. It is a small laugh, though. In 6 contests out of 10, the most common vote for the crowd's favourite is still "not funny".
+So the last laugh goes to the readers. It is a small laugh, though. In 6 contests out of 10, the most common vote for the crowd's favorite is still "not funny".
 {: .end}
 
 </div>

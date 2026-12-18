@@ -35,7 +35,7 @@
       message.textContent = "";
       if (mine.length === items.length) {
         const said = (place) => words[items.find((item) => item.dataset.rank === place).dataset.mine];
-        you.querySelector("dd").textContent = "The crowd’s favourite: " + said("1") + ". The editors’ choice: " + said("86") + ".";
+        you.querySelector("dd").textContent = "The crowd’s favorite: " + said("1") + ". The editors’ choice: " + said("86") + ".";
         you.hidden = false;
       }
       ballot.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
@@ -249,7 +249,7 @@
   function label() {
     if (!spots.length) return;
     const worst = jokes[jokes.length - 1];
-    write(tags[0], 0, "1st: the crowd’s favourite", scene === 1 || scene === 3);
+    write(tags[0], 0, "1st: the crowd’s favorite", scene === 1 || scene === 3);
     write(tags[1], worst, place(worst), scene === 3);
     write(tags[2], EDITORS, "86th: the editors’ pick", scene === 4);
   }
