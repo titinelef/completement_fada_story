@@ -21,10 +21,11 @@ layout: default
   <p class="cartoon-credit">Contest 691 · © The New Yorker / Condé Nast</p>
 </div>
 
-<p class="lede">Then other readers voted on each caption: funny, somewhat funny, or not funny. Now it is your turn. Here are five of the captions.</p>
+<p class="lede">Every week, <em>The New Yorker</em> prints an uncaptioned cartoon and invites readers to write jokes. Thousands of people send captions, and other readers rate them online as “not funny”, “somewhat funny”, or “funny” (scored 1 to 3). From there, the magazine’s editors pick three finalists, and a final public vote chooses the winner. Now it’s your turn to join the crowd. Here are five captions from the snowmen contest.</p>
 
 <div class="ballot" id="ballot">
   <p class="vote-question" hidden>What do you think of each one?</p>
+  <p class="split-key"><span class="split-no"></span>not funny <span class="split-some"></span>somewhat funny <span class="split-yes"></span>funny</p>
   <ol>
     <li data-most="no" data-rank="269">
       <p class="split-caption">“I guess I shouldn’t have bragged about our walk-in freezer.”</p>
@@ -67,7 +68,6 @@ layout: default
       <p class="ballot-rank"><b>The crowd’s favourite</b>, ranked 1st · 4,202 votes<span class="ballot-mine"></span></p>
     </li>
   </ol>
-  <p class="split-key"><span class="split-no"></span>not funny <span class="split-some"></span>somewhat funny <span class="split-yes"></span>funny</p>
   <p class="vote-message" aria-live="polite"></p>
   <button class="ballot-skip" type="button" hidden>Skip the vote, show the results</button>
 </div>

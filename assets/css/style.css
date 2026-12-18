@@ -145,13 +145,14 @@ footer { max-width: 680px; margin: 100px auto 0; padding: 18px 16px 48px; border
 .ballot-rank b { color: var(--accent); }
 .ballot-buttons { transition: opacity .6s, visibility .6s; }
 .ballot-rank, .ballot .split-key { transition: opacity .8s; }
+.ballot .split-key { margin: 0 0 12px; text-align: center; }
 .ballot .split-bar { position: relative; }
 .ballot li.is-shown .ballot-buttons { opacity: 0; visibility: hidden; }
 .ballot.is-open li:not(.is-shown) .split-bar { visibility: hidden; }
 .ballot.is-open li:not(.is-shown) .ballot-rank, .ballot.is-open:not(.is-ranked) .split-key { opacity: 0; }
 .ballot .ballot-skip { display: block; margin: 8px auto 0; border: 0; text-decoration: underline; }
 .ballot .ballot-skip[hidden] { display: none; }
-.vote-question { text-align: center; font-size: 1.2rem; margin: 0 0 14px; }
+.vote-question { text-align: center; font-size: 1.2rem; margin: 0 0 6px; }
 .vote-message { text-align: center; font-style: italic; min-height: 1.75em; margin: 10px 0 0; }
 .judges { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); margin: 32px 0 40px; }
 .judges div { display: grid; grid-template-columns: 140px 1fr; gap: 4px 18px; padding: 14px 0; }

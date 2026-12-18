@@ -42,12 +42,12 @@
       await wait(750);
       rank();
       await wait(2000);
+      ballot.classList.add("is-ranked");
       for (const item of items.slice().reverse()) {
         item.classList.add("is-shown");
         if (!calm) item.querySelector(".split-bar").animate([{ clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0)" }], { duration: 1000, easing: "cubic-bezier(.3, 0, .2, 1)" });
         await wait(420);
       }
-      ballot.classList.add("is-ranked");
       const same = mine.filter((item) => item.dataset.mine === item.dataset.most).length;
       if (mine.length === items.length) message.textContent = "You gave the crowd’s most common answer for " + same + " of the 5 captions.";
     };
