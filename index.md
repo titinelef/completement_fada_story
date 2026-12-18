@@ -80,7 +80,7 @@ And this is a good result. In 6 contests out of 10, the most common vote for the
 
 Who decides what is funny? In this story, three judges answer. First, the crowd, who votes on every caption. Then the editors, who pick three finalists. Last, a judge model we trained to rate captions.
 
-Over eight years, the contest has collected more than 2 million captions and almost 300 million votes. We follow the snowmen through three questions. Does the news change what we laugh at? What makes a caption win? And can a machine be funny?
+Over eight years, the contest has collected more than 2 million captions and almost 300 million votes. We follow the snowmen through three questions. Does the news change what we laugh at? What makes the crowd like a caption? And can a machine be funny?
 {: .end}
 
 </div>
@@ -195,7 +195,7 @@ The news comes and goes. But inside one contest, everyone faces the same cartoon
   <aside class="notice notice-right"><p class="notice-title">Restaurants</p><p>“Welcome back. The Chef enjoyed reading your pithy critique on Yelp.”</p><p class="notice-source">Contest 627, ranked 6th</p></aside>
 </div>
 
-<p class="deck">Simple rules explain very little. They cannot find the winner.</p>
+<p class="deck">Simple rules explain very little. They cannot predict what the crowd likes.</p>
 
 <div class="columns" markdown="1">
 
@@ -258,7 +258,7 @@ Back to the snowmen. The crowd's favorite was "See? Now they ALL want scarves." 
 
 <div class="columns" markdown="1">
 
-So what makes a caption win? Do typos cost points? Does length matter? We checked on 2.1 million captions. We only compared captions written for the same cartoon.
+So what makes the crowd like a caption? Do typos cost points? Does length matter? We checked on 2.1 million captions. We only compared captions written for the same cartoon.
 
 We looked at twelve simple features. Four are lengths. Four are punctuation marks. Two are the words *I* and *you*. The last two are rare words, and words that our word list does not know. For each one, we asked the same question. Does a caption with this feature score higher or lower than the others of its contest?
 
@@ -337,7 +337,7 @@ This is common. The crowd's favorite is a finalist in only 13% of the contests. 
 
 <div class="columns" markdown="1">
 
-So the length and the punctuation do not tell us who wins. Even the editors and the crowd disagree. Can a machine see what our rules miss?
+So length and punctuation do not tell us what the crowd likes. Even the editors and the crowd disagree. Can a machine see what our rules miss?
 {: .end}
 
 </div>
@@ -451,7 +451,7 @@ Back to the window. Everyone looked at the same snowmen. But the crowd, the edit
 
 Does the news change what we laugh at? Only a little. When the pandemic began, readers wrote more. They also joked about the virus. But 98% of all the captions mention none of the news subjects we followed.
 
-What makes a caption win? We still do not know. Unknown words, long captions and exclamation marks go with lower scores. But these simple rules explain only 1.5% of the differences.
+What makes the crowd like a caption? We still do not know. Unknown words, long captions and exclamation marks go with lower scores. But these simple rules explain only 1.5% of the differences.
 
 Can a machine be funny? Sometimes. We chose its caption 47 times out of 251.
 
