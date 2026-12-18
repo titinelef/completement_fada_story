@@ -291,7 +291,7 @@ Our twelve features cannot see what impacts the other 98.5%, and the largest pen
 
 None of these features cause a low score on their own. Deleting an exclamation mark will not make a caption funnier, and we see only the captions that reached the public vote.
 
-Should a caption say what is in the picture? For 216 contests, workers described each cartoon. Others explained what was odd about it. We checked if a caption reuses their words.
+Should a caption say what is in the picture? For 216 contests, human annotators from an earlier study described each cartoon and explained what was odd about it. We checked whether captions reuse their words.
 
 Captions that name something in the scene score 0.07 of a step lower. About one caption in five does it. Maybe readers do not need to be told what they already see. We did not test this idea.
 
