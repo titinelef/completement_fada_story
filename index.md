@@ -98,7 +98,7 @@ Over eight years, the contest has collected more than 2 million captions and alm
 
 <div class="columns" markdown="1">
 
-The snowmen arrived in the week before Christmas. Readers noticed the season. Of the 7,963 captions, 1,305 mention snow or a snowman. And 207 mention Christmas or Santa. Three months later, the pandemic began. How does the outside world get into the contest? We looked at eight years of captions.
+The snowmen arrived at Christmas, and readers noticed the season. Of the 7,963 captions, 1,305 mention snow or a snowman, and 207 mention Christmas or Santa. Three months later, a much larger outside event arrived with the pandemic. Across eight years of captions, real-world events reach the contest late and leave it slowly, and only the pandemic changed how many people took part.
 
 When the pandemic hit, readers started writing. Before it, a typical contest received about 5,000 captions. In the six months after, it received about 7,500. That is 48% more. It is the largest change we see in eight years. But we have few dates to compare it with. So we cannot fully rule out chance.
 
@@ -312,9 +312,7 @@ The two measures overlap. A caption close to the scene is often close to the odd
 
 Two warnings. Descriptions exist for only 216 contests, mostly early ones. And naming the right thing is not the same as being funny. Our measures see words and meaning. They do not see the joke.
 
-Who is speaking? A caption can be a line said by a character. Or it can be a comment from outside the picture. Four AI models labeled 2,124 captions. Then we labeled 100 of them by hand. We agreed with the models on only half of them. So we cannot answer this question.
-
-Do busy cartoons get funnier captions? We counted the characters and the objects in each cartoon. We found no link with the scores. All the correlations are below 0.1.
+Other plausible clues also came up empty. Counting the characters and objects in each cartoon showed no link with caption scores, with every correlation below 0.1. We also tried to separate lines spoken by a character from comments made from outside the picture, but when we checked 100 of the 2,124 captions labeled by four AI models, we agreed with them only half the time, so we dropped the question.
 
 So the form of a caption tells us little. What it says about the drawing tells us little too. Who, then, picks the winner?
 
@@ -379,7 +377,7 @@ Can a machine tell what makes us laugh? We trained a judge model on the crowd's 
 
 <div class="columns" markdown="1">
 
-Then four open-source large language models (LLMs), different from our judge, wrote captions for 33 new cartoons. Anyone can download these LLMs. The snowmen were one of the cartoons. For them, the LLMs wrote "The remote was working, but the signal was freezing." and "We're not snowed in; we're the ones being snowed on." Our judge liked both a lot.
+Rating jokes is one thing, and writing them is another. We asked four open-source large language models (LLMs), different from our judge and free for anyone to download, to write captions for 33 cartoons our judge had never seen in training, including the snowmen. For them, the LLMs wrote "The remote was working, but the signal was freezing." and "We're not snowed in; we're the ones being snowed on." Our judge liked both a lot.
 
 Over the 33 cartoons, an LLM's first try is about as funny as an average human caption, according to our judge. Then we gave each LLM 90 seconds per cartoon. In that time, it wrote hundreds of captions, and our judge kept the best ones. Their score climbed well above average. We also tried an evolutionary search. It keeps rewriting the best captions. With it, the best LLM reached the level of the top 5% of human captions. Again, this is according to our judge.
 {: .end}
