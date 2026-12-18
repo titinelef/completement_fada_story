@@ -76,7 +76,7 @@ layout: default
 
 The crowd had its favorite: "See? Now they ALL want scarves." We will come back to this cartoon, and to this caption, in each part of the story. Yet even the favorite did not convince everyone. It received 4,202 votes. Of these, 900 were "not funny". That is about one in five.
 
-And this is a good result. In 6 contests out of 10, the most common vote for the crowd's favorite is "not funny".
+That counts as a good result. In 6 contests out of 10, the most common vote for the crowd's favorite is "not funny".
 
 If thousands of readers cannot agree on a joke, it is hard to say what makes one work, and harder still to teach a machine to judge one. Three judges weigh in across this story: the crowd, which votes on every caption, the editors, who pick three finalists, and a judge model we trained to rate captions.
 
@@ -100,9 +100,9 @@ Over eight years, the contest has collected more than 2 million captions and alm
 
 The snowmen arrived at Christmas, and readers noticed the season. Of the 7,963 captions, 1,305 mention snow or a snowman, and 207 mention Christmas or Santa. Three months later, a much larger outside event arrived with the pandemic. Across eight years of captions, real-world events reach the contest late and leave it slowly, and only the pandemic changed how many people took part.
 
-When the pandemic hit, readers started writing. Before it, a typical contest received about 5,000 captions. In the six months after, it received about 7,500. That is 48% more. It is the largest change we see in eight years. But we have few dates to compare it with. So we cannot fully rule out chance.
+When the pandemic hit, more readers wrote in. A typical contest received about 5,000 captions before March 2020 and about 7,500 in the six months after, a 48% jump and the largest shift in eight years. Because we have few comparable events to measure it against, we cannot fully rule out chance.
 
-No other event changed how many people took part. Not the elections. Not ChatGPT.
+Neither the elections nor the release of ChatGPT changed how many people took part.
 
 </div>
 
@@ -258,13 +258,13 @@ Back to the snowmen. The crowd's favorite was "See? Now they ALL want scarves." 
 
 <div class="columns" markdown="1">
 
-So what makes the crowd like a caption? Do typos cost points? Does length matter? We checked on 2.1 million captions. We only compared captions written for the same cartoon.
+What makes the crowd like a caption? Do typos cost points? Does length matter? We checked on 2.1 million captions. We only compared captions written for the same cartoon.
 
 We looked at twelve simple features. Four are lengths. Four are punctuation marks. Two are the words *I* and *you*. The last two are rare words, and words that our word list does not know. For each one, we asked the same question. Does a caption with this feature score higher or lower than the others of its contest?
 
 We count the answer in steps. One step is the typical distance between a caption's score and the average of its contest (one standard deviation).
 
-Captions with an unknown word score the lowest. Some are typos. Others are names or wordplay. They lose about a quarter of a step. Captions of 17 words or more come next, with the same loss. Then come captions with an exclamation mark, which lose about a fifth. Rare words cost about a tenth.
+Captions with an unknown word (whether a typo, a name, or wordplay) score the lowest, losing about a quarter of a step. Captions of 17 words or more suffer the same loss, followed by captions with an exclamation mark (about a fifth) and rare words (about a tenth).
 
 </div>
 
@@ -279,7 +279,7 @@ Length has a sweet spot. Captions of 4 to 11 words do best. Captions of 1 to 3 w
 
 Speaking as "I" or "you" helps, but barely. These captions gain about 0.03 of a step. The em-dash has no link with the score at all.
 
-The voting rules changed over the years. So we ran the test again in each of the six periods. The pattern held every time. Unknown words, long captions and exclamation marks go with lower scores in all six. Only the size moves. For captions of 17 words or more, the loss goes from 0.16 to 0.38 of a step. Giving more weight to captions with more votes changes the numbers by less than 0.02.
+Because the voting rules changed five times over the eight years, we reran the test in each of the six periods. Unknown words, long captions, and exclamation marks go with lower scores in all six. Only the size moves. For captions of 17 words or more, the loss goes from 0.16 to 0.38 of a step. Giving more weight to captions with more votes changes the numbers by less than 0.02.
 
 </div>
 
@@ -287,9 +287,9 @@ The voting rules changed over the years. So we ran the test again in each of the
 
 <div class="columns" markdown="1">
 
-The other 98.5% is somewhere else. And the biggest effects touch few captions. Only 3% have an unknown word. 9% have 17 words or more. 13% have an exclamation mark.
+Our twelve features cannot see what impacts the other 98.5%, and the largest penalties affect few captions: 3% contain an unknown word, 9% have 17 words or more, and 13% have an exclamation mark.
 
-These are links, not causes. Deleting an exclamation mark will not make a caption funnier. And we only see captions that reached the vote.
+None of these features cause a low score on their own. Deleting an exclamation mark will not make a caption funnier, and we see only the captions that reached the public vote.
 
 Should a caption say what is in the picture? For 216 contests, workers described each cartoon. Others explained what was odd about it. We checked if a caption reuses their words.
 
@@ -306,15 +306,15 @@ Captions that name what is odd? We cannot say. They score 0.02 lower, but the re
 
 <div class="columns" markdown="1">
 
-A caption can also be close to the picture without using its words. So we asked a model that reads meaning to compare each caption with the two descriptions. The answer is a shrug. Being close to the scene, or to what is odd, moves the score by less than 0.01 of a step. Both could be zero.
+A caption can also be close to the picture without using its words. We asked a model that reads meaning to compare each caption with the two descriptions. The answer is a shrug. Being close to the scene, or to what is odd, moves the score by less than 0.01 of a step. Both could be zero.
 
-The two measures overlap. A caption close to the scene is often close to the odd part too. So we cannot pull them apart.
+The two measures overlap. A caption close to the scene is often close to the odd part too. We cannot pull them apart.
 
 Two warnings. Descriptions exist for only 216 contests, mostly early ones. And naming the right thing is not the same as being funny. Our measures see words and meaning. They do not see the joke.
 
 Other plausible clues also came up empty. Counting the characters and objects in each cartoon showed no link with caption scores, with every correlation below 0.1. We also tried to separate lines spoken by a character from comments made from outside the picture, but when we checked 100 of the 2,124 captions labeled by four AI models, we agreed with them only half the time, so we dropped the question.
 
-So the form of a caption tells us little. What it says about the drawing tells us little too. Who, then, picks the winner?
+The form of a caption tells us little. What it says about the drawing tells us little too. Who, then, picks the winner?
 
 </div>
 
@@ -322,7 +322,7 @@ So the form of a caption tells us little. What it says about the drawing tells u
 
 <div class="columns" markdown="1">
 
-The crowd does not choose the winner alone. First, the editors of the magazine pick three finalists. For the snowmen, they did pick a scarf joke. But not the crowd's favorite. They chose "Great, now they all want a scarf." The crowd had ranked it 86th. Their two other picks were ranked 4th and 134th. Then the public voted on the three finalists. The editors' scarf joke won the contest.
+The crowd does not choose the winner alone. First, the magazine's editors pick three finalists. For the snowmen, they picked a scarf joke too, though not the crowd's favorite: they chose "Great, now they all want a scarf," which the crowd had ranked 86th, alongside entries ranked 4th and 134th. When the public voted on those three finalists, the editors' scarf joke won.
 
 This is common. The crowd's favorite is a finalist in only 13% of the contests. But the editors do not pick bad captions. Half of their finalists are in the crowd's top 23, out of thousands of captions.
 
@@ -335,7 +335,7 @@ This is common. The crowd's favorite is a finalist in only 13% of the contests. 
 
 <div class="columns" markdown="1">
 
-So length and punctuation do not tell us what the crowd likes. Even the editors and the crowd disagree. Can a machine see what our rules miss?
+Length and punctuation do not tell us what the crowd likes. Even the editors and the crowd disagree. Can a machine see what our rules miss?
 {: .end}
 
 </div>
@@ -404,7 +404,7 @@ Over the 33 cartoons, an LLM's first try is about as funny as an average human c
 
 But was our model fooled? A search can learn to please the judge instead of being funny. So we became the judges.
 
-Five of us compared captions in pairs, for the same 33 cartoons. We did not know who wrote them. In 251 pairs, a human caption faced an AI caption. We chose the human one 159 times. We chose the AI one 47 times. The other 45 were ties.
+Five of us compared pairs of captions for the same 33 cartoons without knowing who wrote them. Across 251 human-versus-AI matchups, we chose the human caption 159 times, chose the AI caption 47 times, and called 45 a tie.
 
 </div>
 
