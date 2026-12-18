@@ -113,7 +113,7 @@ Neither the elections nor the release of ChatGPT changed how many people took pa
 
 <div class="columns" markdown="1">
 
-The new captions were not all about the virus. In the six months after March 11, 2020, no contest had more than 10% of its captions about it.
+Most of the new captions ignored the virus. In the six months after March 11, 2020, no contest had more than 10% of its captions about it, and across all eight years, 98% of captions mention none of the news subjects we tracked.
 
 Did the jokes come before the Google searches, or after? After. Searches for the virus peaked in March 2020. The jokes peaked in May. Then the searches fell fast. The jokes stayed for more than a year.
 
@@ -258,7 +258,7 @@ Back to the snowmen. The crowd's favorite was "See? Now they ALL want scarves." 
 
 <div class="columns" markdown="1">
 
-What makes the crowd like a caption? Do typos hurt? Does length matter? We checked on 2.1 million captions. We only compared captions written for the same cartoon.
+What makes the crowd like a caption? Do typos hurt? Does length matter? We checked 2.1 million captions, comparing each only with others written for the same cartoon. Twelve simple rules turn out to explain almost nothing.
 
 We looked at twelve simple features. Four are lengths. Four are punctuation marks. Two are the words *I* and *you*. The last two are rare words, and words that our word list does not know. For each one, we asked the same question. Does a caption with this feature score higher or lower than the others of its contest?
 
