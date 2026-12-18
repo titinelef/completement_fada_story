@@ -64,7 +64,9 @@
   }
 
   function restart() {
-    order = shuffle(cartoons.map((_, i) => i)).slice(0, ROUNDS);
+    const snowmen = cartoons.findIndex((cartoon) => cartoon.contest_id === 691);   // the cartoon of the story comes first
+    const others = shuffle(cartoons.map((_, i) => i).filter((i) => i !== snowmen));
+    order = (snowmen >= 0 ? [snowmen, ...others] : others).slice(0, ROUNDS);
     round = 0; score = 0;
     choices.forEach((c) => { c.hidden = false; });
     el("cartoon").hidden = false;

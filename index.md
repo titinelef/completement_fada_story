@@ -74,22 +74,16 @@ layout: default
 
 <div class="columns" markdown="1">
 
-The crowd had its favourite: "See? Now they ALL want scarves." We will follow it through this story. Yet even the favourite did not convince everyone. It received 4,202 votes. Of these, 900 were "not funny". That is about one in five.
+The crowd had its favourite: "See? Now they ALL want scarves." We will come back to this cartoon, and to this caption, in each part of the story. Yet even the favourite did not convince everyone. It received 4,202 votes. Of these, 900 were "not funny". That is about one in five.
 
 And this is a good result. In 6 contests out of 10, the most common vote for the crowd's favourite is "not funny".
 
-So who decides what is funny? The crowd votes. The editors of the magazine pick the finalists. And now, machines write captions too.
+Who decides what is funny? In this story, three judges answer. First, the crowd, who votes on every caption. Then the editors, who pick three finalists. Last, a machine, which writes captions and rates them.
 
 Over eight years, the contest has collected more than 2 million captions and almost 300 million votes. We follow the snowmen through three questions. Does the news change what we laugh at? What makes a caption win? And can a machine be funny?
 {: .end}
 
 </div>
-
-<aside class="newsbreak">
-  <p>“Test caption but not a funny caption”</p>
-  <p class="newsbreak-source">A real entry, sent to contest 877</p>
-  <p class="newsbreak-comment">It beat 1,906 other captions.</p>
-</aside>
 
 <p class="rubric">A Reporter at Large</p>
 
@@ -245,7 +239,7 @@ Back to the snowmen. The crowd's favourite was "See? Now they ALL want scarves."
       </div>
     </div>
     <div class="crowd-controls">
-      <button class="crowd-toggle" type="button">Pause</button>
+      <div><button class="crowd-toggle" type="button">Pause</button><button class="crowd-replay" type="button">Replay</button></div>
       <div class="crowd-picks">
         <button class="crowd-pick" type="button" aria-label="Step 1: the picture">1</button>
         <button class="crowd-pick" type="button" aria-label="Step 2: the vote">2</button>
@@ -361,7 +355,7 @@ So the length and the punctuation do not tell us who wins. Even the editors and 
 
 <div class="columns" markdown="1">
 
-Can a machine tell what makes us laugh? We trained a model on the crowd's votes. Then we showed it two captions for a cartoon it had never seen. It picked the crowd's choice 62% of the time. When the crowd clearly preferred one caption, it was right 75% of the time. That is better than chance, but far from perfect.
+Can a machine tell what makes us laugh? We trained a model on the crowd's votes. Then we showed it two captions for a cartoon it had never seen. It picked the crowd's choice 62% of the time. When the crowd clearly preferred one caption, it was right 75% of the time. That is better than chance, but far from perfect. Can you do better than 62%? Try it below.
 
 </div>
 

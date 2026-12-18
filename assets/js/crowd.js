@@ -290,6 +290,10 @@
     if (still) printed = 1;
     picks.forEach((pick, k) => pick.addEventListener("click", () => { play(false); show(k); }));
     toggle.addEventListener("click", () => play(!playing));
+    find(".crowd-replay").addEventListener("click", () => {   // start again: print the picture, then step 1
+      printed = still ? 1 : 0; lined = 0; glow = [0, 0, 0]; clock = 0;
+      show(0); play(!still);
+    });
     canvas.addEventListener("pointermove", point);
     canvas.addEventListener("pointerdown", point);
     canvas.addEventListener("pointerleave", leave);

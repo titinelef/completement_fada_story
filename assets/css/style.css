@@ -186,7 +186,7 @@ footer { max-width: 680px; margin: 100px auto 0; padding: 18px 16px 48px; border
 .crowd-controls button { font: 1rem var(--text); color: var(--ink); background: none; border: 0; min-width: 38px; min-height: 38px; padding: 6px 10px; cursor: pointer; }
 .crowd-controls button:hover { background: #f3f0e8; }
 .crowd-controls button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-.crowd-toggle { font-variant: small-caps !important; letter-spacing: .08em; }
+.crowd-toggle, .crowd-replay { font-variant: small-caps !important; letter-spacing: .08em; }
 .crowd-pick { border-bottom: 2px solid #d9d5ca !important; }
 .crowd-pick[aria-current] { color: var(--accent); border-image: linear-gradient(to right, var(--accent) calc(var(--done, 0) * 100%), #d9d5ca 0) 1; }
 .crowd-tag { position: absolute; left: 0; top: 0; width: max-content; max-width: min(250px, 64%); box-sizing: border-box; padding: 7px 11px; font-size: .86rem;
