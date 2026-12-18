@@ -127,14 +127,14 @@ Political jokes lag too. They peaked at Trump's inauguration in January 2017, tw
 
 <div class="figure">
   <iframe scrolling="no" style="height: 600px" src="{{ '/assets/plots/part2_trends.html' | relative_url }}"></iframe>
-  <p class="caption">Share of captions about each subject and Google searches for it, month by month, as a percentage of their own peak. The dashed line is the month of the event. Cartoons that are themselves about the subject are left out.</p>
+  <p class="caption">Share of captions about each subject and Google searches for it, month by month, as a percentage of their own peak. The dashed line is the month of the event. We excluded cartoons whose drawings are themselves about the subject.</p>
 </div>
 
 <div class="columns" markdown="1">
 
-The calendar gets into the captions too. Christmas is mentioned 13 times more often in December than in other months. Readers do not need a Christmas cartoon for that. The same goes for New Year, Valentine's Day and Halloween. Snow is different. It only appears when the editors publish a winter cartoon.
+The calendar gets into the captions too. Readers mention Christmas 13 times more often in December than in other months. Readers do not need a Christmas cartoon for that. The same goes for New Year, Valentine's Day and Halloween. Snow is different. It only appears when the editors publish a winter cartoon.
 
-The crowd is also a little kinder in spring. April gets more "funny" votes than any other month.
+The crowd is also a little kinder in April, which gets more "funny" votes than any other month.
 
 </div>
 
@@ -289,7 +289,7 @@ Because the voting rules changed five times over the eight years, we reran the t
 
 Our twelve features cannot see what impacts the other 98.5%, and the largest penalties affect few captions: 3% contain an unknown word, 9% have 17 words or more, and 13% have an exclamation mark.
 
-None of these features cause a low score on their own. Deleting an exclamation mark will not make a caption funnier, and we see only the captions that reached the public vote.
+None of these features cause a low score on their own. Deleting an exclamation mark will not make a caption funnier, and we see only the captions that reached the public vote, not the ones filtered out before it.
 
 Should a caption say what is in the picture? For 216 contests, human annotators from an earlier study described each cartoon and explained what was odd about it. We checked whether captions reuse their words.
 
@@ -301,7 +301,7 @@ Captions that name what is odd? We cannot say. They average 0.02 lower, but the 
 
 <div class="figure">
   <iframe scrolling="no" style="height: 328px" src="{{ '/assets/plots/part1_scene.html' | relative_url }}"></iframe>
-  <p class="caption">Difference in score (in steps) for captions that name the scene, or are closer to it in meaning, for the same cartoon. The first two rows compare captions that reuse words from the descriptions with the others. The last two show a caption one step closer in meaning than average. Red bars mark effects whose 95% interval does not include 0. Descriptions exist for 216 contests. Meaning was measured on 300 captions per contest.</p>
+  <p class="caption">Difference in score (in steps) for captions that name the scene, or are closer to it in meaning, for the same cartoon. The first two rows compare captions that reuse words from the descriptions with the others. The last two show a caption one step closer in meaning than average. Red bars mark effects whose 95% interval does not include 0. Descriptions exist for 216 contests. We measured similarity in meaning on 300 captions per contest.</p>
 </div>
 
 <div class="columns" markdown="1">
@@ -353,7 +353,7 @@ Length and punctuation do not tell us what the crowd likes. Even the editors and
 
 <div class="columns" markdown="1">
 
-To see whether a machine can tell what makes us laugh, we trained a judge model on the crowd's votes. Then we showed it two captions for a cartoon it had never seen. It picked the crowd's choice 62% of the time. When the crowd clearly preferred one caption, it was right 75% of the time. Chance would be 50%. Can you do better than 62%? Try it below.
+To see whether a machine can tell what makes us laugh, we trained a judge model on the crowd's votes. Then we showed it two captions for a cartoon it had never seen. It picked the crowd's choice 62% of the time. When the crowd clearly preferred one caption, our judge was right 75% of the time. Chance would be 50%. Can you do better than 62%? Try it below.
 
 </div>
 
@@ -379,7 +379,7 @@ To see whether a machine can tell what makes us laugh, we trained a judge model 
 
 Rating jokes is one thing, and writing them is another. We asked four open-source large language models (LLMs), different from our judge and free for anyone to download, to write captions for 33 cartoons our judge had never seen in training, including the snowmen. For them, the LLMs wrote "The remote was working, but the signal was freezing." and "We're not snowed in; we're the ones being snowed on." Our judge rated both near the top.
 
-Over the 33 cartoons, an LLM's first try is about as funny as an average human caption, according to our judge. Then we gave each LLM 90 seconds per cartoon. In that time, it wrote hundreds of captions, and our judge kept the best ones. Their scores rose above average. We also tried an evolutionary search. It keeps rewriting the best captions. With it, the best LLM reached the level of the top 5% of human captions. Again, this is according to our judge.
+Over the 33 cartoons, our judge rated an LLM's first try about as funny as an average human caption. Then we gave each LLM 90 seconds per cartoon. In that time, it wrote hundreds of captions, and our judge kept the best ones. Their scores rose above average. We also tried an evolutionary search. It keeps rewriting the best captions. With it, the best LLM reached the level of the top 5% of human captions. Again, this is according to our judge.
 {: .end}
 
 </div>
@@ -416,7 +416,7 @@ For the snowmen, one of us had to choose between "We're not snowed in; we're the
 
 The best human captions were not the only ones to win. Captions from the middle of the crowd's ranking also beat the AI, with 33 wins, 12 losses, and 14 ties.
 
-And the evolutionary search? Our model loved it. We did not. Against the AI's simple first attempts, it got 33 wins, 34 losses and 32 ties. Against a plain search with the same 90 seconds, it lost 31 duels and won 15. The search pleased our model. It did not make us laugh more.
+And the evolutionary search? Our model loved it. We did not. Against the AI's simple first attempts, it got 33 wins, 34 losses and 32 ties. Against a plain search with the same 90 seconds, it won 15 duels and lost 31. The search pleased our model. It did not make us laugh more.
 
 Our model was a poor guide to our own taste. In each duel, it had a favorite caption, yet we agreed with its pick less than half the time, no better than a coin flip.
 
