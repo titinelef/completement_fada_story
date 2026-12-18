@@ -262,7 +262,7 @@ So what makes a caption win? Do typos cost points? Does length matter? We checke
 
 We looked at twelve simple features. Four are lengths. Four are punctuation marks. Two are the words *I* and *you*. The last two are rare words, and words that our word list does not know. For each one, we asked the same question. Does a caption with this feature score higher or lower than the others of its contest?
 
-We count the answer in steps. One step is the typical distance between a caption's score and the average of its contest.
+We count the answer in steps. One step is the typical distance between a caption's score and the average of its contest (one standard deviation).
 
 Captions with an unknown word score the lowest. Some are typos. Others are names or wordplay. They lose about a quarter of a step. Captions of 17 words or more come next, with the same loss. Then come captions with an exclamation mark, which lose about a fifth. Rare words cost about a tenth.
 
@@ -270,7 +270,7 @@ Captions with an unknown word score the lowest. Some are typos. Others are names
 
 <div class="figure">
   <iframe scrolling="no" style="height: 540px" src="{{ '/assets/plots/part1_features.html' | relative_url }}"></iframe>
-  <p class="caption">Difference in score for captions with each feature, for the same cartoon, with 95% intervals. Lengths are compared with captions of 4 to 7 words. "Unknown word" also covers names and wordplay, not only typos.</p>
+  <p class="caption">Difference in score (in steps) for captions with each feature, for the same cartoon, with 95% intervals. Lengths are compared with captions of 4 to 7 words. "Unknown word" also covers names and wordplay, not only typos.</p>
 </div>
 
 <div class="columns" markdown="1">
@@ -301,7 +301,7 @@ Captions that name what is odd? We cannot say. They score 0.02 lower, but the re
 
 <div class="figure">
   <iframe scrolling="no" style="height: 328px" src="{{ '/assets/plots/part1_scene.html' | relative_url }}"></iframe>
-  <p class="caption">Difference in score for captions that name the scene, or are closer to it in meaning, for the same cartoon. The first two rows compare captions that reuse words from the descriptions with the others. The last two show a caption one standard deviation closer in meaning than average. Red: the 95% interval does not include 0. Descriptions exist for 216 contests. Meaning was measured on 300 captions per contest.</p>
+  <p class="caption">Difference in score (in steps) for captions that name the scene, or are closer to it in meaning, for the same cartoon. The first two rows compare captions that reuse words from the descriptions with the others. The last two show a caption one step closer in meaning than average. Red: the 95% interval does not include 0. Descriptions exist for 216 contests. Meaning was measured on 300 captions per contest.</p>
 </div>
 
 <div class="columns" markdown="1">
@@ -388,7 +388,7 @@ Over the 33 cartoons, the first try of the AI is about as funny as an average hu
 
 <div class="figure">
   <iframe scrolling="no" style="height: 480px" src="{{ '/assets/plots/part3_search.html' | relative_url }}"></iframe>
-  <p class="caption">Funniness of AI captions as judged by our model, compared with the human captions of the same cartoon. 0 is the average human caption.</p>
+  <p class="caption">Funniness of AI captions as judged by our model, in steps relative to the human captions of the same cartoon (0 is the average human caption).</p>
 </div>
 
 <p class="rubric">A Critic at Large</p>
