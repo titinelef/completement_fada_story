@@ -201,7 +201,7 @@ The news comes and goes. But inside one contest, everyone faces the same cartoon
   <aside class="notice notice-right"><p class="notice-title">Restaurants</p><p>“Welcome back. The Chef enjoyed reading your pithy critique on Yelp.”</p><p class="notice-source">Contest 627, ranked 6th</p></aside>
 </div>
 
-<p class="deck">Simple rules can spot a weak caption. They cannot find the winner.</p>
+<p class="deck">Simple rules explain very little. They cannot find the winner.</p>
 
 <div class="columns" markdown="1">
 
@@ -266,26 +266,65 @@ Back to the snowmen. The crowd's favourite was "See? Now they ALL want scarves."
 
 So what makes a caption win? Do typos cost points? Does length matter? We checked on 2.1 million captions. We only compared captions written for the same cartoon.
 
-Captions with a typo or an unknown word score the lowest. Captions of 17 words or more come next. Then come captions with an exclamation mark. On average, captions of 4 to 11 words score the highest.
+We looked at twelve simple features. Four are lengths. Four are punctuation marks. Two are the words *I* and *you*. The last two are rare words, and words that our word list does not know. For each one, we asked the same question. Does a caption with this feature score higher or lower than the others of its contest?
+
+We count the answer in steps. One step is the typical distance between a caption's score and the average of its contest.
+
+Captions with an unknown word score the lowest. Some are typos. Others are names or wordplay. They lose about a quarter of a step. Captions of 17 words or more come next, with the same loss. Then come captions with an exclamation mark, which lose about a fifth. Rare words cost about a tenth.
 
 </div>
 
 <div class="figure">
   <iframe scrolling="no" style="height: 540px" src="{{ '/assets/plots/part1_features.html' | relative_url }}"></iframe>
-  <p class="caption">Difference in score for captions with each feature, for the same cartoon, with 95% intervals. Lengths are compared with captions of 4 to 7 words.</p>
+  <p class="caption">Difference in score for captions with each feature, for the same cartoon, with 95% intervals. Lengths are compared with captions of 4 to 7 words. "Unknown word" also covers names and wordplay, not only typos.</p>
 </div>
 
 <div class="columns" markdown="1">
 
-Naming what is in the cartoon does not help either. These captions score lower than the others. Maybe readers do not need to be told what they already see.
+Length has a sweet spot. Captions of 4 to 11 words do best. Captions of 1 to 3 words lose a little, and so do those of 12 to 16 words. Question marks and quotation marks cost a little too, 0.07 of a step at most.
 
-But all the features in the figure explain only 1.5% of the differences between captions of the same contest. The other 98.5% is somewhere else.
+Speaking as "I" or "you" helps, but barely. These captions gain about 0.03 of a step. The em-dash has no link with the score at all.
+
+The voting rules changed over the years. So we ran the test again in each of the six periods. The pattern held every time. Unknown words, long captions and exclamation marks go with lower scores in all six. Only the size moves. For captions of 17 words or more, the loss goes from 0.16 to 0.38 of a step. Giving more weight to captions with more votes changes the numbers by less than 0.02.
 
 </div>
 
-{% comment %}
-TODO Part 1, when the labels are ready: one paragraph on who speaks (section E.3) and one on the complexity of the cartoon (section E.4).
-{% endcomment %}
+<p class="pullquote">Twelve features explain 1.5% of the differences between captions of the same contest.</p>
+
+<div class="columns" markdown="1">
+
+The other 98.5% is somewhere else. And the biggest effects touch few captions. Only 3% have an unknown word. 9% have 17 words or more. 13% have an exclamation mark.
+
+These are links, not causes. Deleting an exclamation mark will not make a caption funnier. And we only see captions that reached the vote.
+
+Should a caption say what is in the picture? For 216 contests, workers described each cartoon. Others explained what was odd about it. We checked if a caption reuses their words.
+
+Captions that name something in the scene score 0.07 of a step lower. About one caption in five does it. Maybe readers do not need to be told what they already see. We did not test this idea.
+
+Captions that name what is odd? We cannot say. They score 0.02 lower, but the real effect could be zero.
+
+</div>
+
+<div class="figure">
+  <iframe scrolling="no" style="height: 328px" src="{{ '/assets/plots/part1_scene.html' | relative_url }}"></iframe>
+  <p class="caption">Difference in score for captions that name the scene, or are closer to it in meaning, for the same cartoon. The first two rows compare captions that reuse words from the descriptions with the others. The last two show a caption one standard deviation closer in meaning than average. Red: the 95% interval does not include 0. Descriptions exist for 216 contests. Meaning was measured on 300 captions per contest.</p>
+</div>
+
+<div class="columns" markdown="1">
+
+A caption can also be close to the picture without using its words. So we asked a model that reads meaning to compare each caption with the two descriptions. The answer is a shrug. Being close to the scene, or to what is odd, moves the score by less than 0.01 of a step. Both could be zero.
+
+The two measures overlap. A caption close to the scene is often close to the odd part too. So we cannot pull them apart.
+
+Two warnings. Descriptions exist for only 216 contests, mostly early ones. And naming the right thing is not the same as being funny. Our measures see words and meaning. They do not see the joke.
+
+Who is speaking? A caption can be a line said by a character. Or it can be a comment from outside the picture. Four AI models labelled 2,124 captions. Then we labelled 100 of them by hand. We agreed with the models on only half of them. So we cannot answer this question.
+
+Do busy cartoons get funnier captions? We counted the characters and the objects in each cartoon. We found no link with the scores. All the correlations are below 0.1.
+
+So the form of a caption tells us little. What it says about the drawing tells us little too. Who, then, picks the winner?
+
+</div>
 
 <p class="pullquote">The crowd ranked it 86th. Then it won the final public vote.</p>
 
@@ -322,7 +361,7 @@ So the length and the punctuation do not tell us who wins. Even the editors and 
 
 <div class="columns" markdown="1">
 
-Can a machine tell what makes us laugh? We trained a model on the crowd's votes, then showed it two captions for a cartoon it had never seen. It picks the one the crowd preferred 62% of the time, and 75% of the time when the crowd's verdict was clear-cut. Far from perfect, but humor is hard: even the crowd rarely agrees.
+Can a machine tell what makes us laugh? We trained a model on the crowd's votes. Then we showed it two captions for a cartoon it had never seen. It picked the crowd's choice 62% of the time. When the crowd clearly preferred one caption, it was right 75% of the time. That is better than chance, but far from perfect.
 
 </div>
 
@@ -346,9 +385,10 @@ Can a machine tell what makes us laugh? We trained a model on the crowd's votes,
 
 <div class="columns" markdown="1">
 
-We then asked four open AI models to write captions for 33 new cartoons. The snowmen were one of them. For this cartoon, the AI wrote "The remote was working, but the signal was freezing." and "We're not snowed in; we're the ones being snowed on." Both were among the captions that our model liked best.
+Then four AI models wrote captions for 33 new cartoons. Anyone can download these models. The snowmen were one of the cartoons. For them, the AI wrote "The remote was working, but the signal was freezing." It also wrote "We're not snowed in; we're the ones being snowed on." Our model liked both a lot.
 
-Over the 33 cartoons, the first attempts of the AI are about as funny as an average human caption. Given 90 seconds to write hundreds of captions and keep the best ones according to our model, they climb well above average. With an evolutionary search that keeps rewriting the best captions, the best model reaches, on average, the level of the top 5% of human captions, according to our model.
+Over the 33 cartoons, the first try of the AI is about as funny as an average human caption, according to our model. Then we gave each AI 90 seconds per cartoon. In that time, it wrote hundreds of captions, and our model kept the best ones. Their score climbed well above average. We also tried an evolutionary search. It keeps rewriting the best captions. With it, the best AI reached the level of the top 5% of human captions. Again, this is according to our model.
+{: .end}
 
 </div>
 
@@ -384,7 +424,9 @@ For the snowmen, one of us had to choose between "We're not snowed in; we're the
 
 The best human captions were not the only ones to win. Captions from the middle of the crowd's ranking also beat the AI: 33 wins, 12 losses and 14 ties.
 
-And the evolutionary search? Our model loved it. We did not. Against the AI's simple first attempts, it got 33 wins, 34 losses and 32 ties. The search pleased our model. It did not make us laugh more.
+And the evolutionary search? Our model loved it. We did not. Against the AI's simple first attempts, it got 33 wins, 34 losses and 32 ties. Against a plain search with the same 90 seconds, it lost 31 duels and won 15. The search pleased our model. It did not make us laugh more.
+
+Our model was a poor guide to our own taste. In each duel, it had a favourite caption. We chose that caption only 47% of the time.
 
 We are only five judges, and we know the project. Other people could choose differently.
 {: .end}
@@ -415,7 +457,7 @@ Back to the window. Everyone looked at the same snowmen. But the crowd, the edit
 
 Does the news change what we laugh at? Only a little. When the pandemic began, readers wrote more. They also joked about the virus. But 98% of all the captions mention none of the news subjects we followed.
 
-What makes a caption win? We still do not know. Typos, long captions and exclamation marks go with lower scores. But these simple rules explain only 1.5% of the differences.
+What makes a caption win? We still do not know. Unknown words, long captions and exclamation marks go with lower scores. But these simple rules explain only 1.5% of the differences.
 
 Can a machine be funny? Sometimes. We chose its caption 47 times out of 251.
 
