@@ -487,6 +487,32 @@ So the last laugh goes to the readers. It is a small laugh, though. In 6 contest
   <p class="newsbreak-comment">Still no hoagie.</p>
 </aside>
 
+<section class="contributors" id="contributors" aria-labelledby="contributors-title">
+  <p class="contributors-rubric" id="contributors-title">Contributors</p>
+  <dl class="contributors-list">
+    <div>
+      <dt>Karolina Sadownik<span class="contributors-dept">The Critics</span></dt>
+      <dd>Studied what makes a caption appeal to the crowd, and served as a judge in the blind duels.</dd>
+    </div>
+    <div>
+      <dt>Léontine Lefranc<span class="contributors-dept">A Reporter at Large · The Critics</span></dt>
+      <dd>Investigated news cycles and winning captions, designed this issue’s website, and served as a judge in the blind duels.</dd>
+    </div>
+    <div>
+      <dt>Rémy Mühlethaler<span class="contributors-dept">A Reporter at Large</span></dt>
+      <dd>Tracked how world events, seasons, and polarizing topics enter the contest, and served as a judge in the blind duels.</dd>
+    </div>
+    <div>
+      <dt>Justin Deschenaux<span class="contributors-dept">Profiles · A Critic at Large</span></dt>
+      <dd>Cleaned the eight-year archive, built the judge model and LLM search experiments, and served as a judge in the blind duels.</dd>
+    </div>
+    <div>
+      <dt>Adrien Deschenaux<span class="contributors-dept">The Talk of the Town · Profiles · A Critic at Large</span></dt>
+      <dd>Explored the archive, built the judge model and LLM search experiments, and served as a judge in the blind duels.</dd>
+    </div>
+  </dl>
+</section>
+
 <p class="rights notices-note">The notices in the margins are real captions, sent by readers to other contests.</p>
 
 <p class="rights">The cartoons on this page come from the New Yorker Caption Contest dataset (<a href="https://arxiv.org/abs/2406.10522">Zhang et al., 2024</a>; <a href="https://arxiv.org/abs/2209.06293">Hessel et al., 2023</a>). They are © their artists and The New Yorker / Condé Nast, and are shown only for non-commercial teaching and research, as part of an EPFL course project. All rights remain with their owners.</p>
