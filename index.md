@@ -132,7 +132,7 @@ Political jokes lag too. They peaked at Trump's inauguration in January 2017, tw
 
 <div class="columns" markdown="1">
 
-The calendar gets into the captions too. Readers mention Christmas 13 times more often in December than in other months. Readers do not need a Christmas cartoon for that. The same goes for New Year, Valentine's Day, and Halloween. Snow is different. It only appears when the editors publish a winter cartoon.
+The calendar gets into the captions too. Readers mention Christmas 13 times more often in December than in other months. Readers do not need a Christmas cartoon for that. The same goes for New Year, Valentine's Day, and Halloween. Snow is different. It appears only when the editors publish a winter cartoon.
 
 The crowd is also a little kinder in April, which gets more "funny" votes than any other month.
 
@@ -279,7 +279,7 @@ Length has a sweet spot. Captions of 4 to 11 words do best. Captions of 1 to 3 w
 
 Captions that use "I" or "you" gain about 0.03 of a step. The em-dash makes no difference.
 
-Because the voting rules changed five times over the eight years, we reran the test in each of the six periods. Unknown words, long captions, and exclamation marks go with lower scores in all six. Only the size of the effect changes. For captions of 17 words or more, the loss goes from 0.16 to 0.38 of a step. Giving more weight to captions with more votes changes the numbers by less than 0.02.
+Because the voting rules changed five times over the eight years, we reran the test in each of the six periods. Unknown words, long captions, and exclamation marks go with lower scores in all six. Only the size of the effect changes. For captions of 17 words or more, the loss goes from 0.16 to 0.38 of a step. When we weight captions by their number of votes, the numbers change by less than 0.02.
 
 </div>
 
@@ -460,7 +460,7 @@ So the last laugh goes to the readers. It is a small laugh, though. In 6 contest
 
 <p class="rubric">Puzzles &amp; Games Dept.</p>
 
-## Human or machine? {#games}
+## Human or Machine? {#games}
 
 <p class="deck">On the Internet, nobody knows you're a machine.</p>
 
