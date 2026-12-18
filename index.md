@@ -74,7 +74,7 @@ layout: default
 
 <div class="columns" markdown="1">
 
-The crowd had its favorite: "See? Now they ALL want scarves." We will come back to this cartoon, and to this caption, in each part of the story. Yet even the favorite did not convince everyone. It received 4,202 votes. Of these, 900 were "not funny". That is about one in five.
+The crowd's favorite was "See? Now they ALL want scarves." We will come back to this cartoon, and to this caption, in each part of the story. Yet even the favorite did not convince everyone. It received 4,202 votes. Of these, 900 were "not funny". That is about one in five.
 
 That counts as a good result. In 6 contests out of 10, the most common vote for the crowd's favorite is "not funny".
 
@@ -108,7 +108,7 @@ Neither the elections nor the release of ChatGPT changed how many people took pa
 
 <div class="figure">
   <iframe scrolling="no" style="height: 496px" src="{{ '/assets/plots/part2_participation.html' | relative_url }}"></iframe>
-  <p class="caption">Captions submitted to each contest. The line is the median over 26 weeks. Press the button, or the red label, to zoom in on the pandemic: 26 weeks before and 26 weeks after March 11, 2020.</p>
+  <p class="caption">Captions submitted to each contest. The line is the median over 26 weeks. Press the button, or the red label, to zoom in on the 26 weeks before and after March 11, 2020.</p>
 </div>
 
 <div class="columns" markdown="1">
@@ -164,7 +164,7 @@ The first one is divisive. It gets more "funny" votes, but also more "not funny"
 
 Jokes about the contest itself divide the crowd the most. Politics comes next. Think of Trump, immigration, vaccines or "fake news". Everyday situations divide the least. Think of getting lost, or cutting in line.
 
-Politics is also a gamble. Political captions land more often in the top 5% of their contest. They also land more often in the bottom 5%.
+Politics is also a gamble. Political captions finish more often in the top 5% of their contest, and more often in the bottom 5% as well.
 
 </div>
 
@@ -216,19 +216,19 @@ Back to the snowmen. The crowd's favorite was "See? Now they ALL want scarves." 
       </div>
       <div class="crowd-side">
         <div class="crowd-step">
-          <h3>Look closer.</h3>
+          <h3>Look closer</h3>
           <p>This picture is made of 7,963 dots. Each dot is a caption that a reader sent.</p>
         </div>
         <div class="crowd-step">
-          <h3>Then the crowd voted.</h3>
+          <h3>Then the crowd voted</h3>
           <p>The captions line up, from the best score to the lowest. The bigger the dot, the better the score.</p>
         </div>
         <div class="crowd-step">
-          <h3><mark>375</mark> mention a scarf.</h3>
+          <h3><mark>375</mark> mention a scarf</h3>
           <p>They are everywhere, from the headlines to the small print.</p>
         </div>
         <div class="crowd-step">
-          <h3><mark>45</mark> tell the same joke.</h3>
+          <h3><mark>45</mark> tell the same joke</h3>
           <p>Now they all want one. One version finished 1st. Another finished 6,752nd.</p>
           <p>Same joke, other words, other fate.</p>
         </div>
@@ -249,7 +249,7 @@ Back to the snowmen. The crowd's favorite was "See? Now they ALL want scarves." 
       </div>
     </div>
   </div>
-  <p class="caption">The captions of contest 691. Point at a dot, or tap it, to read it. Most of them received fewer than 100 votes, so their exact rank is uncertain. "The same joke": the caption mentions a scarf and says that "they all want" one, or close to it.</p>
+  <p class="caption">The captions of contest 691. Point at a dot, or tap it, to read it. Most of them received fewer than 100 votes, so their exact rank is uncertain. A caption counts as "the same joke" if it mentions a scarf and says that "they all want" one, or something close to it.</p>
   <details class="crowd-versions"><summary>Read the 45 versions</summary>
     <table><thead><tr><th>Rank</th><th>Caption</th><th>Votes</th></tr></thead><tbody></tbody></table>
   </details>
@@ -258,7 +258,7 @@ Back to the snowmen. The crowd's favorite was "See? Now they ALL want scarves." 
 
 <div class="columns" markdown="1">
 
-What makes the crowd like a caption? Do typos cost points? Does length matter? We checked on 2.1 million captions. We only compared captions written for the same cartoon.
+What makes the crowd like a caption? Do typos hurt? Does length matter? We checked on 2.1 million captions. We only compared captions written for the same cartoon.
 
 We looked at twelve simple features. Four are lengths. Four are punctuation marks. Two are the words *I* and *you*. The last two are rare words, and words that our word list does not know. For each one, we asked the same question. Does a caption with this feature score higher or lower than the others of its contest?
 
@@ -301,7 +301,7 @@ Captions that name what is odd? We cannot say. They score 0.02 lower, but the re
 
 <div class="figure">
   <iframe scrolling="no" style="height: 328px" src="{{ '/assets/plots/part1_scene.html' | relative_url }}"></iframe>
-  <p class="caption">Difference in score (in steps) for captions that name the scene, or are closer to it in meaning, for the same cartoon. The first two rows compare captions that reuse words from the descriptions with the others. The last two show a caption one step closer in meaning than average. Red: the 95% interval does not include 0. Descriptions exist for 216 contests. Meaning was measured on 300 captions per contest.</p>
+  <p class="caption">Difference in score (in steps) for captions that name the scene, or are closer to it in meaning, for the same cartoon. The first two rows compare captions that reuse words from the descriptions with the others. The last two show a caption one step closer in meaning than average. Red bars mark effects whose 95% interval does not include 0. Descriptions exist for 216 contests. Meaning was measured on 300 captions per contest.</p>
 </div>
 
 <div class="columns" markdown="1">
@@ -353,7 +353,7 @@ Length and punctuation do not tell us what the crowd likes. Even the editors and
 
 <div class="columns" markdown="1">
 
-Can a machine tell what makes us laugh? We trained a judge model on the crowd's votes. Then we showed it two captions for a cartoon it had never seen. It picked the crowd's choice 62% of the time. When the crowd clearly preferred one caption, it was right 75% of the time. That is better than chance, but far from perfect. Can you do better than 62%? Try it below.
+Can a machine tell what makes us laugh? We trained a judge model on the crowd's votes. Then we showed it two captions for a cartoon it had never seen. It picked the crowd's choice 62% of the time. When the crowd clearly preferred one caption, it was right 75% of the time. Chance would be 50%. Can you do better than 62%? Try it below.
 
 </div>
 
@@ -377,9 +377,9 @@ Can a machine tell what makes us laugh? We trained a judge model on the crowd's 
 
 <div class="columns" markdown="1">
 
-Rating jokes is one thing, and writing them is another. We asked four open-source large language models (LLMs), different from our judge and free for anyone to download, to write captions for 33 cartoons our judge had never seen in training, including the snowmen. For them, the LLMs wrote "The remote was working, but the signal was freezing." and "We're not snowed in; we're the ones being snowed on." Our judge liked both a lot.
+Rating jokes is one thing, and writing them is another. We asked four open-source large language models (LLMs), different from our judge and free for anyone to download, to write captions for 33 cartoons our judge had never seen in training, including the snowmen. For them, the LLMs wrote "The remote was working, but the signal was freezing." and "We're not snowed in; we're the ones being snowed on." Our judge rated both near the top.
 
-Over the 33 cartoons, an LLM's first try is about as funny as an average human caption, according to our judge. Then we gave each LLM 90 seconds per cartoon. In that time, it wrote hundreds of captions, and our judge kept the best ones. Their score climbed well above average. We also tried an evolutionary search. It keeps rewriting the best captions. With it, the best LLM reached the level of the top 5% of human captions. Again, this is according to our judge.
+Over the 33 cartoons, an LLM's first try is about as funny as an average human caption, according to our judge. Then we gave each LLM 90 seconds per cartoon. In that time, it wrote hundreds of captions, and our judge kept the best ones. Their scores rose above average. We also tried an evolutionary search. It keeps rewriting the best captions. With it, the best LLM reached the level of the top 5% of human captions. Again, this is according to our judge.
 {: .end}
 
 </div>
@@ -414,7 +414,7 @@ Five of us compared pairs of captions for the same 33 cartoons without knowing w
 
 For the snowmen, one of us had to choose between "We're not snowed in; we're the ones being snowed on." and "Why yes, I did accidentally back over our snowman. Why do you ask?" The human caption won.
 
-The best human captions were not the only ones to win. Captions from the middle of the crowd's ranking also beat the AI: 33 wins, 12 losses and 14 ties.
+The best human captions were not the only ones to win. Captions from the middle of the crowd's ranking also beat the AI, with 33 wins, 12 losses, and 14 ties.
 
 And the evolutionary search? Our model loved it. We did not. Against the AI's simple first attempts, it got 33 wins, 34 losses and 32 ties. Against a plain search with the same 90 seconds, it lost 31 duels and won 15. The search pleased our model. It did not make us laugh more.
 
