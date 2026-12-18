@@ -451,7 +451,7 @@ Does the news change what we laugh at? Only a little. When the pandemic began, r
 
 What makes the crowd like a caption? We still do not know. Unknown words, long captions and exclamation marks go with lower scores. But these simple rules explain only 1.5% of the differences.
 
-Can a machine be funny? Sometimes. We chose its caption 47 times out of 251.
+Can a machine be funny? Sometimes. We chose its caption 47 times out of 251. Optimizing harder against our judge only taught the LLMs to please the judge, not people.
 
 So the last laugh goes to the readers. It is a small laugh, though. In 6 contests out of 10, the most common vote for the crowd's favorite is still "not funny".
 {: .end}
