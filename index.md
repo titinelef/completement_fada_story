@@ -78,7 +78,7 @@ The crowd had its favorite: "See? Now they ALL want scarves." We will come back 
 
 And this is a good result. In 6 contests out of 10, the most common vote for the crowd's favorite is "not funny".
 
-Who decides what is funny? In this story, three judges answer. First, the crowd, who votes on every caption. Then the editors, who pick three finalists. Last, a judge model we trained to rate captions.
+If thousands of readers cannot agree on a joke, it is hard to say what makes one work, and harder still to teach a machine to judge one. Three judges weigh in across this story: the crowd, which votes on every caption, the editors, who pick three finalists, and a judge model we trained to rate captions.
 
 Over eight years, the contest has collected more than 2 million captions and almost 300 million votes. We follow the snowmen through three questions. Does the news change what we laugh at? What makes the crowd like a caption? And can a machine be funny?
 {: .end}
