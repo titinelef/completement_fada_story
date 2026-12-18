@@ -78,7 +78,7 @@ The crowd had its favorite: "See? Now they ALL want scarves." We will come back 
 
 And this is a good result. In 6 contests out of 10, the most common vote for the crowd's favorite is "not funny".
 
-Who decides what is funny? In this story, three judges answer. First, the crowd, who votes on every caption. Then the editors, who pick three finalists. Last, a machine, which writes captions and rates them.
+Who decides what is funny? In this story, three judges answer. First, the crowd, who votes on every caption. Then the editors, who pick three finalists. Last, a judge model we trained to rate captions.
 
 Over eight years, the contest has collected more than 2 million captions and almost 300 million votes. We follow the snowmen through three questions. Does the news change what we laugh at? What makes a caption win? And can a machine be funny?
 {: .end}
@@ -351,11 +351,11 @@ So the length and the punctuation do not tell us who wins. Even the editors and 
   <aside class="notice notice-right"><p class="notice-title">Help Wanted</p><p>“However, the 130 years of experience on your resume is admirable.”</p><p class="notice-source">Contest 762, ranked 12th</p></aside>
 </div>
 
-<p class="deck">Four AI models try to win the contest.</p>
+<p class="deck">Four open-source LLMs try to win the contest.</p>
 
 <div class="columns" markdown="1">
 
-Can a machine tell what makes us laugh? We trained a model on the crowd's votes. Then we showed it two captions for a cartoon it had never seen. It picked the crowd's choice 62% of the time. When the crowd clearly preferred one caption, it was right 75% of the time. That is better than chance, but far from perfect. Can you do better than 62%? Try it below.
+Can a machine tell what makes us laugh? We trained a judge model on the crowd's votes. Then we showed it two captions for a cartoon it had never seen. It picked the crowd's choice 62% of the time. When the crowd clearly preferred one caption, it was right 75% of the time. That is better than chance, but far from perfect. Can you do better than 62%? Try it below.
 
 </div>
 
@@ -379,16 +379,16 @@ Can a machine tell what makes us laugh? We trained a model on the crowd's votes.
 
 <div class="columns" markdown="1">
 
-Then four AI models wrote captions for 33 new cartoons. Anyone can download these models. The snowmen were one of the cartoons. For them, the AI wrote "The remote was working, but the signal was freezing." It also wrote "We're not snowed in; we're the ones being snowed on." Our model liked both a lot.
+Then four open-source large language models (LLMs), different from our judge, wrote captions for 33 new cartoons. Anyone can download these LLMs. The snowmen were one of the cartoons. For them, the LLMs wrote "The remote was working, but the signal was freezing." and "We're not snowed in; we're the ones being snowed on." Our judge liked both a lot.
 
-Over the 33 cartoons, the first try of the AI is about as funny as an average human caption, according to our model. Then we gave each AI 90 seconds per cartoon. In that time, it wrote hundreds of captions, and our model kept the best ones. Their score climbed well above average. We also tried an evolutionary search. It keeps rewriting the best captions. With it, the best AI reached the level of the top 5% of human captions. Again, this is according to our model.
+Over the 33 cartoons, an LLM's first try is about as funny as an average human caption, according to our judge. Then we gave each LLM 90 seconds per cartoon. In that time, it wrote hundreds of captions, and our judge kept the best ones. Their score climbed well above average. We also tried an evolutionary search. It keeps rewriting the best captions. With it, the best LLM reached the level of the top 5% of human captions. Again, this is according to our judge.
 {: .end}
 
 </div>
 
 <div class="figure">
   <iframe scrolling="no" style="height: 480px" src="{{ '/assets/plots/part3_search.html' | relative_url }}"></iframe>
-  <p class="caption">Funniness of AI captions as judged by our model, in steps relative to the human captions of the same cartoon (0 is the average human caption).</p>
+  <p class="caption">Funniness of LLM captions as judged by our judge model, in steps relative to the human captions of the same cartoon (0 is the average human caption).</p>
 </div>
 
 <p class="rubric">A Critic at Large</p>
@@ -441,13 +441,13 @@ We are only five judges, and we know the project. Other people could choose diff
 <dl class="judges">
   <div><dt>The crowd</dt><dd>“See? Now they ALL want scarves.”</dd></div>
   <div><dt>The editors</dt><dd>“Great, now they all want a scarf.”</dd></div>
-  <div><dt>Our model</dt><dd>“We’re not snowed in; we’re the ones being snowed on.” <span class="judges-note">Written by an AI.</span></dd></div>
+  <div><dt>Our judge</dt><dd>“We’re not snowed in; we’re the ones being snowed on.” <span class="judges-note">Written by an LLM.</span></dd></div>
   <div class="judges-you" id="vote-you" hidden><dt>You</dt><dd></dd></div>
 </dl>
 
 <div class="columns" markdown="1">
 
-Back to the window. Everyone looked at the same snowmen. But the crowd, the editors and our model each chose a different caption. The crowd and the editors liked the same joke, but not the same words. Our model liked the captions of the AI. When we judged them ourselves, we preferred the humans.
+Back to the window. Everyone looked at the same snowmen. But the crowd, the editors and our judge each chose a different caption. The crowd and the editors liked the same joke, but not the same words. Our judge liked the captions of the LLMs. When we judged them ourselves, we preferred the humans.
 
 Does the news change what we laugh at? Only a little. When the pandemic began, readers wrote more. They also joked about the virus. But 98% of all the captions mention none of the news subjects we followed.
 
