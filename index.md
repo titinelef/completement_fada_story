@@ -11,7 +11,7 @@ layout: default
   <aside class="notice notice-right"><p class="notice-title">For Rent</p><p>“The AirBnB listing did say it was close to dining options.”</p><p class="notice-source">Contest 577, ranked 12th</p></aside>
 </div>
 
-<p class="deck">What eight years of crowd votes say about humor.</p>
+<p class="deck">What eight years of crowd votes say about humor</p>
 <p class="byline">By Team completementfADA</p>
 
 <p class="lede">It happened in the week before Christmas, 2019. A couple sat in their living room. She was knitting. He was on his laptop. Outside, a crowd of snowmen pressed against the window. The cartoon had no caption. That week, readers sent 7,963 of them.</p>
@@ -117,7 +117,7 @@ Most of the new captions ignored the virus. In the six months after March 11, 20
 
 Did the jokes come before the Google searches, or after? After. Searches for the virus peaked in March 2020. The jokes peaked in May. Then the searches fell fast. The jokes stayed for more than a year.
 
-AI followed the same order. Searches jumped in December 2022, just after the release of ChatGPT. The jokes took off in the spring of 2023. But this time the searches stayed high. The jokes came and went.
+Jokes about AI followed the same order. Searches jumped in December 2022, just after the release of ChatGPT. The jokes took off in the spring of 2023. But this time the searches stayed high. The jokes came and went.
 
 Political jokes lag too. They peaked at Trump's inauguration in January 2017, two months after the election.
 
@@ -162,7 +162,7 @@ Some jokes split the room. These two captions were written for the same cartoon,
 
 The first one is divisive. It gets more "funny" votes, but also more "not funny" votes.
 
-Jokes about the contest itself divide the crowd the most. Politics comes next. Think of Trump, immigration, vaccines or "fake news". Everyday situations divide the least. Think of getting lost, or cutting in line.
+Jokes about the contest itself divide the crowd the most. Politics comes next, with Trump, immigration, vaccines, and "fake news." Everyday situations, like getting lost or cutting in line, divide the crowd least.
 
 Politics is also a gamble. Political captions finish more often in the top 5% of their contest, and more often in the bottom 5% as well.
 
@@ -195,7 +195,7 @@ The news comes and goes. But inside one contest, everyone faces the same cartoon
   <aside class="notice notice-right"><p class="notice-title">Restaurants</p><p>“Welcome back. The Chef enjoyed reading your pithy critique on Yelp.”</p><p class="notice-source">Contest 627, ranked 6th</p></aside>
 </div>
 
-<p class="deck">Simple rules explain very little. They cannot predict what the crowd likes.</p>
+<p class="deck">Simple rules explain 1.5% of a caption's score. They cannot predict what the crowd likes.</p>
 
 <div class="columns" markdown="1">
 
@@ -277,7 +277,7 @@ Captions with an unknown word (whether a typo, a name, or wordplay) score the lo
 
 Length has a sweet spot. Captions of 4 to 11 words do best. Captions of 1 to 3 words lose a little, and so do those of 12 to 16 words. Question marks and quotation marks cost a little too, 0.07 of a step at most.
 
-Speaking as "I" or "you" helps, but barely. These captions gain about 0.03 of a step. The em-dash has no link with the score at all.
+Captions that use "I" or "you" gain about 0.03 of a step. The em-dash makes no difference.
 
 Because the voting rules changed five times over the eight years, we reran the test in each of the six periods. Unknown words, long captions, and exclamation marks go with lower scores in all six. Only the size moves. For captions of 17 words or more, the loss goes from 0.16 to 0.38 of a step. Giving more weight to captions with more votes changes the numbers by less than 0.02.
 
@@ -306,7 +306,7 @@ Captions that name what is odd? We cannot say. They score 0.02 lower, but the re
 
 <div class="columns" markdown="1">
 
-A caption can also be close to the picture without using its words. We asked a model that reads meaning to compare each caption with the two descriptions. The answer is a shrug. Being close to the scene, or to what is odd, moves the score by less than 0.01 of a step. Both could be zero.
+A caption can also be close to the picture without using its words. We used a language model that measures similarity in meaning to compare each caption with the two descriptions. The answer is a shrug. Being close to the scene, or to what is odd, moves the score by less than 0.01 of a step. Both could be zero.
 
 The two measures overlap. A caption close to the scene is often close to the odd part too. We cannot pull them apart.
 
@@ -353,7 +353,7 @@ Length and punctuation do not tell us what the crowd likes. Even the editors and
 
 <div class="columns" markdown="1">
 
-Can a machine tell what makes us laugh? We trained a judge model on the crowd's votes. Then we showed it two captions for a cartoon it had never seen. It picked the crowd's choice 62% of the time. When the crowd clearly preferred one caption, it was right 75% of the time. Chance would be 50%. Can you do better than 62%? Try it below.
+To see whether a machine can tell what makes us laugh, we trained a judge model on the crowd's votes. Then we showed it two captions for a cartoon it had never seen. It picked the crowd's choice 62% of the time. When the crowd clearly preferred one caption, it was right 75% of the time. Chance would be 50%. Can you do better than 62%? Try it below.
 
 </div>
 
