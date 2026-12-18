@@ -74,9 +74,9 @@ layout: default
 
 <div class="columns" markdown="1">
 
-The crowd's favorite was "See? Now they ALL want scarves." We will come back to this cartoon, and to this caption, in each part of the story. Yet even the favorite did not convince everyone. It received 4,202 votes. Of these, 900 were "not funny". That is about one in five.
+The crowd's favorite was "See? Now they ALL want scarves." We will come back to this cartoon, and to this caption, in each part of the story. Yet even the favorite did not convince everyone. It received 4,202 votes. Of these, 900 were "not funny." That is about one in five.
 
-That counts as a good result. In 6 contests out of 10, the most common vote for the crowd's favorite is "not funny".
+That counts as a good result. In 6 contests out of 10, the most common vote for the crowd's favorite is "not funny."
 
 If thousands of readers cannot agree on a joke, it is hard to say what makes one work, and harder still to teach a machine to judge one. Three judges weigh in across this story: the crowd, which votes on every caption, the editors, who pick three finalists, and a judge model we trained to rate captions.
 
@@ -123,7 +123,7 @@ Political jokes lag too. They peaked at Trump's inauguration in January 2017, tw
 
 </div>
 
-<p class="pullquote">People stopped searching for the virus long before they stopped joking about masks, Zoom and vaccines.</p>
+<p class="pullquote">People stopped searching for the virus long before they stopped joking about masks, Zoom, and vaccines.</p>
 
 <div class="figure">
   <iframe scrolling="no" style="height: 600px" src="{{ '/assets/plots/part2_trends.html' | relative_url }}"></iframe>
@@ -132,7 +132,7 @@ Political jokes lag too. They peaked at Trump's inauguration in January 2017, tw
 
 <div class="columns" markdown="1">
 
-The calendar gets into the captions too. Readers mention Christmas 13 times more often in December than in other months. Readers do not need a Christmas cartoon for that. The same goes for New Year, Valentine's Day and Halloween. Snow is different. It only appears when the editors publish a winter cartoon.
+The calendar gets into the captions too. Readers mention Christmas 13 times more often in December than in other months. Readers do not need a Christmas cartoon for that. The same goes for New Year, Valentine's Day, and Halloween. Snow is different. It only appears when the editors publish a winter cartoon.
 
 The crowd is also a little kinder in April, which gets more "funny" votes than any other month.
 
@@ -170,7 +170,7 @@ Politics is also a gamble. Political captions finish more often in the top 5% of
 
 <div class="figure">
   <iframe scrolling="no" style="height: 450px" src="{{ '/assets/plots/part2_polarization.html' | relative_url }}"></iframe>
-  <p class="caption">The six most divisive topics and the four least divisive ones, among those with a clear difference. Extreme votes are “funny” and “not funny”, compared with captions of similar score. The topics were found by a model (BERTopic). The lines are 95% intervals.</p>
+  <p class="caption">The six most divisive topics and the four least divisive ones, among those with a clear difference. Extreme votes are “funny” and “not funny,” compared with captions of similar score. The topics were found by a model (BERTopic). The lines are 95% intervals.</p>
 </div>
 
 <div class="columns" markdown="1">
@@ -412,11 +412,11 @@ Five of us compared pairs of captions for the same 33 cartoons without knowing w
 
 <div class="columns" markdown="1">
 
-For the snowmen, one of us had to choose between "We're not snowed in; we're the ones being snowed on." and "Why yes, I did accidentally back over our snowman. Why do you ask?" The human caption won.
+For the snowmen, one of us had to choose between "We're not snowed in; we're the ones being snowed on" and "Why yes, I did accidentally back over our snowman. Why do you ask?" The human caption won.
 
 The best human captions were not the only ones to win. Captions from the middle of the crowd's ranking also beat the AI, with 33 wins, 12 losses, and 14 ties.
 
-And the evolutionary search? Our model loved it. We did not. Against the AI's simple first attempts, it got 33 wins, 34 losses and 32 ties. Against a plain search with the same 90 seconds, it won 15 duels and lost 31. The search pleased our model. It did not make us laugh more.
+And the evolutionary search? Our model loved it. We did not. Against the AI's simple first attempts, it got 33 wins, 34 losses, and 32 ties. Against a plain search with the same 90 seconds, it won 15 duels and lost 31. The search pleased our model. It did not make us laugh more.
 
 Our model was a poor guide to our own taste. In each duel, it had a favorite caption, yet we agreed with its pick less than half the time, no better than a coin flip.
 
@@ -445,15 +445,15 @@ We are only five judges, and we know the project. Other people could choose diff
 
 <div class="columns" markdown="1">
 
-Back to the window. Everyone looked at the same snowmen. But the crowd, the editors and our judge each chose a different caption. The crowd and the editors liked the same joke, but not the same words. Our judge liked the captions of the LLMs. When we judged them ourselves, we preferred the humans.
+Back to the window. Everyone looked at the same snowmen. But the crowd, the editors, and our judge each chose a different caption. The crowd and the editors liked the same joke, but not the same words. Our judge liked the captions of the LLMs. When we judged them ourselves, we preferred the humans.
 
 Does the news change what we laugh at? Only a little. When the pandemic began, readers wrote more. They also joked about the virus. But 98% of all the captions mention none of the news subjects we followed.
 
-What makes the crowd like a caption? We still do not know. Unknown words, long captions and exclamation marks go with lower scores. But these simple rules explain only 1.5% of the differences.
+What makes the crowd like a caption? We still do not know. Unknown words, long captions, and exclamation marks go with lower scores. But these simple rules explain only 1.5% of the differences.
 
 Can a machine be funny? Sometimes. We chose its caption 47 times out of 251. Optimizing harder against our judge only taught the LLMs to please the judge, not people.
 
-So the last laugh goes to the readers. It is a small laugh, though. In 6 contests out of 10, the most common vote for the crowd's favorite is still "not funny".
+So the last laugh goes to the readers. It is a small laugh, though. In 6 contests out of 10, the most common vote for the crowd's favorite is still "not funny."
 {: .end}
 
 </div>
